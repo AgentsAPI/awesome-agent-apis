@@ -11,7 +11,7 @@
     "id": "sSuwVmyjxzabXcoMh",
     "name": "Sherlock",
     "description": "🔎 Hunt down social media accounts by username across social networks using open-source project https://github.com/sherlock-project/sherlock",
-    "rating": 4.799781553484593,
+    "rating": 4.799781553484594,
     "rating_count": 85,
     "url": "https://apify.com/misceres/sherlock?fpr=hs6s8"
   },
@@ -35,7 +35,7 @@
     "id": "3ox4R101TgZz67sLr",
     "name": "RAG Web Browser",
     "description": "Web search and fetch tool for AI agents and RAG pipelines. It queries Google Search, scrapes the top N pages using a full web browser, and returns their content as clean Markdown for further processing by an LLM. Can also fetch individual URLs.",
-    "rating": 4.663712957202662,
+    "rating": 4.663712957202661,
     "rating_count": 35,
     "url": "https://apify.com/apify/rag-web-browser?fpr=hs6s8"
   },
@@ -43,7 +43,7 @@
     "id": "YJCnS9qogi9XxDgLB",
     "name": "Puppeteer Scraper",
     "description": "Crawls websites with the headless Chrome and Puppeteer library using a provided server-side Node.js code. This crawler is an alternative to apify/web-scraper that gives you finer control over the process. Supports both recursive crawling and list of URLs. Supports login to website.",
-    "rating": 4.992680656011557,
+    "rating": 4.992680656011558,
     "rating_count": 26,
     "url": "https://apify.com/apify/puppeteer-scraper?fpr=hs6s8"
   },
@@ -67,7 +67,7 @@
     "id": "rGCyoaKTKhyMiiTvS",
     "name": "Website Screenshot Generator",
     "description": "Create a screenshot of a website based on a specified URL. The screenshot is stored as the output in a key-value store. It can be used to monitor web changes regularly after setting up the scheduler.",
-    "rating": 3.878393288583987,
+    "rating": 3.878393288583986,
     "rating_count": 20,
     "url": "https://apify.com/apify/screenshot-url?fpr=hs6s8"
   },
@@ -115,7 +115,7 @@
     "id": "PsHRUvw5ETmwNomF0",
     "name": "Link Prospecting Tool",
     "description": "Monitor your brand visibility across AI and organic search platforms (ChatGPT, Google AI Mode, Google AI Overviews, and Perplexity). Check if quoted sources include your brand, and find link outreach opportunities.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 8,
     "url": "https://apify.com/apify/link-prospecting-tool?fpr=hs6s8"
   },
@@ -187,7 +187,7 @@
     "id": "ZKUmhJ8g57q9YYZwe",
     "name": "LinkedIn Profile Scraper (No Cookies)",
     "description": "Extract detailed information from LinkedIn profiles in bulk, including complete work experience, education history, skills and more. No cookies or account required.",
-    "rating": 4.999999999999999,
+    "rating": 5.000000000000001,
     "rating_count": 6,
     "url": "https://apify.com/baseball/Social-Url-AP?fpr=hs6s8"
   },
@@ -203,7 +203,7 @@
     "id": "KtitP9qXCTZkJ5Wm4",
     "name": "Algolia Website Indexer",
     "description": "The Indexer crawls recursively a website using the Puppeteer browser (headless Chrome) and indexes the selected pages to the Algolia index.",
-    "rating": 4.99526121991941,
+    "rating": 4.995261219919411,
     "rating_count": 6,
     "url": "https://apify.com/apify/algolia-website-indexer?fpr=hs6s8"
   },
@@ -235,7 +235,7 @@
     "id": "Z2B65CMPn2aEXnfFk",
     "name": "Firestore Import",
     "description": "Seamlessly import data from Apify datasets into Firebase Firestore database. This integration allows full control over document IDs, conflict resolution (overwrite, merge, skip), and data transformation using a custom JavaScript function.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/apify/firestore-import?fpr=hs6s8"
   },
@@ -243,7 +243,7 @@
     "id": "NqprxYBdYagEPp7Za",
     "name": "Proxy Test",
     "description": "This actor simply tests given array of URLs against selected proxy URLs or Apify proxy groups.",
-    "rating": 4.997442752160673,
+    "rating": 4.997442752160674,
     "rating_count": 5,
     "url": "https://apify.com/apify/proxy-test?fpr=hs6s8"
   },
@@ -259,7 +259,7 @@
     "id": "E2jjCZBezvAZnX8Rb",
     "name": "Hello World Example",
     "description": "The simplest Actor you will see today. It takes a greeting message on input, prints it, and stores a new message as the output. That's all.",
-    "rating": 4.993766306863053,
+    "rating": 4.993766306863051,
     "rating_count": 5,
     "url": "https://apify.com/apify/hello-world?fpr=hs6s8"
   },
@@ -267,7 +267,7 @@
     "id": "eXdpn9RZfxEhkHHHr",
     "name": "Image Difference Generator",
     "description": "Returns a difference of two given images as JPEG or PNG image.",
-    "rating": 4.992248971276194,
+    "rating": 4.992248971276193,
     "rating_count": 5,
     "url": "https://apify.com/apify/image-diff?fpr=hs6s8"
   },
@@ -363,7 +363,7 @@
     "id": "DNuIixWm0Mm3iwwhG",
     "name": "Weaviate Integration",
     "description": "This integration transfers data from Apify Actors to a Weaviate and is a good starting point for a question-answering, search, or RAG use case.",
-    "rating": 4.993744583555695,
+    "rating": 4.993744583555694,
     "rating_count": 4,
     "url": "https://apify.com/apify/weaviate-integration?fpr=hs6s8"
   },
@@ -403,7 +403,7 @@
     "id": "2WwuYWu2yan9JpNju",
     "name": "Example Call",
     "description": "A simple example showing how to call another actor from an actor. Note that this actor doesn't accept any input and doesn't generate any output.",
-    "rating": 4.466848248865457,
+    "rating": 4.466848248865458,
     "rating_count": 4,
     "url": "https://apify.com/apify/example-call?fpr=hs6s8"
   },
@@ -411,7 +411,7 @@
     "id": "5bOWSIsdbIyA6X7F4",
     "name": "Pinecone Integration",
     "description": "This integration transfers data from Apify Actors to a Pinecone and is a good starting point for a question-answering, search, or RAG use case.",
-    "rating": 3.20912444442914,
+    "rating": 3.209124444429139,
     "rating_count": 6,
     "url": "https://apify.com/apify/pinecone-integration?fpr=hs6s8"
   },
@@ -456,18 +456,10 @@
     "url": "https://apify.com/apify/example-selenium?fpr=hs6s8"
   },
   {
-    "id": "TCZgliqsdbWeVYdq6",
-    "name": "Automate WhatsApp in One API",
-    "description": "Unlock WhatsApp automation in minutes: connect once via QR, then run messaging, media sends, number verification, chat exports, backups, and job tracking from one production-ready Control Center + API. Built for CRM, support, sales, and ops teams that need speed, reliability, and scale.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/leadsbrary/automate-whatsapp-in-one-api?fpr=hs6s8"
-  },
-  {
     "id": "y7trvJ7NMqMGYH87q",
     "name": "Anon Lab",
     "description": "Anon Lab is an open research workspace that transforms anonymity and privacy papers into readable explanations and executable code. Built on the Free Haven Anonymity Bibliography, it makes decades of privacy research interactive, reproducible, and usable for developers and researchers.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/bikrambiswas/anon-lab?fpr=hs6s8"
   },
@@ -480,10 +472,18 @@
     "url": "https://apify.com/dormic/apify-scrappey?fpr=hs6s8"
   },
   {
+    "id": "TCZgliqsdbWeVYdq6",
+    "name": "Automate WhatsApp in One API",
+    "description": "Unlock WhatsApp automation in minutes: connect once via QR, then run messaging, media sends, number verification, chat exports, backups, and job tracking from one production-ready Control Center + API. Built for CRM, support, sales, and ops teams that need speed, reliability, and scale.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/leadsbrary/automate-whatsapp-in-one-api?fpr=hs6s8"
+  },
+  {
     "id": "RQvGxA7iQm9ZF8htk",
     "name": "Milvus Integration",
     "description": "This integration transfers data from Apify Actors to a Milvus/Zilliz database and is a good starting point for a question-answering, search, or RAG use case.",
-    "rating": 4.994615474920306,
+    "rating": 4.994615474920307,
     "rating_count": 3,
     "url": "https://apify.com/apify/milvus-integration?fpr=hs6s8"
   },
@@ -507,7 +507,7 @@
     "id": "dMRHnB0XHbnV9Cifh",
     "name": "Camoufox Scraper",
     "description": "Crawls websites with stealthy Camoufox browser and Playwright library using a provided server-side Node.js code. Supports both recursive crawling and a list of URLs. Supports login to a website.",
-    "rating": 4.7101110131145,
+    "rating": 4.710111013114499,
     "rating_count": 3,
     "url": "https://apify.com/apify/camoufox-scraper?fpr=hs6s8"
   },
@@ -531,7 +531,7 @@
     "id": "ZCOxiMur0V1uSt8qE",
     "name": "HTML to PDF converter",
     "description": "Convert HTML string to A4 PDF.",
-    "rating": 4.333333333333333,
+    "rating": 4.333333333333334,
     "rating_count": 3,
     "url": "https://apify.com/apify/html-to-pdf-converter?fpr=hs6s8"
   },
@@ -563,7 +563,7 @@
     "id": "jjjNZa4tG4SzDEFcp",
     "name": "SEO Audit Tool",
     "description": "Search Engine Optimization tool to carry out an SEO audit on any website. Finds broken links, missing images, and provides information about possible page improvements.",
-    "rating": 3.81215872727978,
+    "rating": 3.812158727279779,
     "rating_count": 3,
     "url": "https://apify.com/misceres/seo-audit-tool?fpr=hs6s8"
   },
@@ -571,9 +571,25 @@
     "id": "4GTGBCOGLfgrUhcb3",
     "name": "YouTube To Transcript",
     "description": "Extract YouTube transcripts from public video URLs",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 2,
     "url": "https://apify.com/hexa-api/youtube-to-transcript?fpr=hs6s8"
+  },
+  {
+    "id": "sh0sjNMKZyhplAsQW",
+    "name": "MercadoLibre Scraper - Best Sellers, Prices & Products",
+    "description": "Track what sells this Christmas on MercadoLibre: best-seller rankings by category with rank, price, rating and units sold, plus full product detail (attributes, variations, stock, seller reputation, reviews, images). Export JSON, CSV, Excel.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/scrapers_lat/mercadolibre-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "SdlcUciRgXdRUxNBA",
+    "name": "Omni Jobs Board Scraper ~$2 per 500 results",
+    "description": "Scrape job listings from Indeed, Reed, Totaljobs, CV-Library, Adzuna, RemoteOK, Arbeitnow and more across the UK, US and Europe. Export title, company, location, salary, description and apply URL. Filter by keyword and location. CSV, JSON, Excel.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/doggo/uk-jobs-board-scraper?fpr=hs6s8"
   },
   {
     "id": "bNLFHqgWro6XnB9h7",
@@ -608,14 +624,6 @@
     "url": "https://apify.com/silo/glassdoor-jobs-scraper?fpr=hs6s8"
   },
   {
-    "id": "sh0sjNMKZyhplAsQW",
-    "name": "MercadoLibre Scraper - Best Sellers, Prices & Products",
-    "description": "Track what sells this Christmas on MercadoLibre: best-seller rankings by category with rank, price, rating and units sold, plus full product detail (attributes, variations, stock, seller reputation, reviews, images). Export JSON, CSV, Excel.",
-    "rating": 5,
-    "rating_count": 2,
-    "url": "https://apify.com/scrapers_lat/mercadolibre-scraper?fpr=hs6s8"
-  },
-  {
     "id": "gPXO7vSp7cy15YJHA",
     "name": "Upload to Web3",
     "description": "Bulk upload files to the decentralized web (IPFS) - backup images, PDFs, videos, and any file type to permanent, censorship-resistant storage. Uses Pinata API and IPFS pinning for fast, reliable Web3 file uploads and more.",
@@ -643,23 +651,15 @@
     "id": "UE49UoVO31wJe4yW5",
     "name": "Market Mind AI",
     "description": "Analyze real-time news and social media stock sentiment to uncover key market trends and investor interest. It provides a market summary with top discussions and emerging opportunities. With personalized insights based on your profile, it helps you make data-driven investment decisions",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/katzino/market-mind-ai?fpr=hs6s8"
-  },
-  {
-    "id": "SdlcUciRgXdRUxNBA",
-    "name": "Omni Jobs Board Scraper ~$2 per 500 results",
-    "description": "Scrape job listings from Indeed, Reed, Totaljobs, CV-Library, Adzuna, RemoteOK, Arbeitnow and more across the UK, US and Europe. Export title, company, location, salary, description and apply URL. Filter by keyword and location. CSV, JSON, Excel.",
-    "rating": 4.999999999999999,
-    "rating_count": 2,
-    "url": "https://apify.com/doggo/uk-jobs-board-scraper?fpr=hs6s8"
   },
   {
     "id": "3tgBSCvGEXMjuHQDM",
     "name": "Browserbase MCP Server",
     "description": "A Model Context Protocol (MCP) server that provides browser automation capabilities using Browserbase.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/agentify/browserbase-mcp-server?fpr=hs6s8"
   },
@@ -667,7 +667,7 @@
     "id": "5sC0wri0mEuKLqQvG",
     "name": "Pinterest Ads Scraper",
     "description": "Scrape Pinterest ads to extract trending product insights, campaign performance, and audience data. Ideal for market research, competitor tracking, and digital marketing optimization. Fast, structured, and customizable ad data.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/lexis-solutions/pinterest-ads-scraper?fpr=hs6s8"
   },
@@ -675,7 +675,7 @@
     "id": "HwCRQdx9zLlfM59cO",
     "name": "AmiAmi Product Search",
     "description": "Search AmiAmi by keyword, optionally scrape product page (section.item-about) with Playwright.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/emt_getdataforu/amiami-product-search?fpr=hs6s8"
   },
@@ -691,7 +691,7 @@
     "id": "fgCg268Rg9Yrvrx24",
     "name": "Keywords Extractor",
     "description": "Use our free website keyword extractor to crawl any website and extract keyword counts on each page.",
-    "rating": 4.781511805944948,
+    "rating": 4.781511805944947,
     "rating_count": 2,
     "url": "https://apify.com/lukaskrivka/keywords-extractor?fpr=hs6s8"
   },
@@ -843,7 +843,7 @@
     "id": "kMFja3BjKqZiO7pGc",
     "name": "Dataset(s) To Schema",
     "description": "Takes a Dataset ID(s) and outputs a JSON schema of the contents of the dataset into key value store.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/zuzka/dataset-to-schema?fpr=hs6s8"
   },
@@ -947,7 +947,7 @@
     "id": "E5lODlO4y8zDZQJJF",
     "name": "FincaRaiz Colombia Scraper — Delta Mode + Estrato Filter",
     "description": "Extract Colombia real estate listings with price/m², stratum filter (1-6),\nWhatsApp flag, and incremental delta to detect new listings and price changes.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/don.eich/fincaraiz-colombia-scraper?fpr=hs6s8"
   },
@@ -987,7 +987,7 @@
     "id": "SzZ919qxlmNknI7uU",
     "name": "Create Mini Actor",
     "description": "",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/valek.josef/create-mini-actor?fpr=hs6s8"
   },
@@ -1035,7 +1035,7 @@
     "id": "zYTA2Pu5GgQ4HhTr6",
     "name": "Email Verifier | 13 Verdicts, Spamtrap Detection | $0.15/1k",
     "description": "Email verification against 150M spamtraps, 70M complainers, 1M spambots and bot clickers, 3,500+ disposable domains monitored daily. 13 verdicts incl. typo and catch-all. From $0.15/1k, unknown results free, 25 free credits daily. Paste emails or a CSV URL. Bring your own SMTPing API key.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/smtping/email-verifier?fpr=hs6s8"
   },
@@ -1099,7 +1099,7 @@
     "id": "5lngKwZTb2YvJNNhW",
     "name": "Actor Testing",
     "description": "Test your actors with varying inputs and expected outputs, duplicates, bad output fields, or unexpected log messages using Jasmine",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/pocesar/actor-testing?fpr=hs6s8"
   },
@@ -11482,7 +11482,7 @@
   {
     "id": "ulEzdEALhgqUHuZHI",
     "name": "Open Food Facts Scraper: Products, Nutrition, Labels | $1/1K",
-    "description": "Open Food Facts products: barcode, name, brand, Nutri-Score, NOVA, nutrition per 100 g, ingredients, allergens, labels and images. Filter by category, brand or country, or look up barcodes. No key. $1 per 1,000 results, platform usage included.",
+    "description": "Open Food Facts products: barcode, name, brand, Nutri-Score, NOVA, nutrition per 100 g, ingredients, allergens, labels and images. Filter by category, brand or country, or look up barcodes. No key. From $1 per 1,000 results, platform usage included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/one_dollar_store/open-food-facts-products-scraper?fpr=hs6s8"
@@ -11746,7 +11746,7 @@
   {
     "id": "IpdCaDTlWrCmke5uC",
     "name": "crates.io Scraper: Rust Crates, Downloads, Versions | $1/1K",
-    "description": "Rust crates from the official crates.io API: downloads, recent downloads, versions, license, Rust version, keywords, categories, links. Search, filter by category or keyword, or look up crates by name. No key. $1 per 1,000 results, platform usage included.",
+    "description": "Rust crates from the official crates.io API: downloads, recent downloads, versions, license, Rust version, keywords, categories, links. Search, filter by category or keyword, or look up crates by name. No key. From $1 per 1,000 results, platform usage included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/one_dollar_store/crates-io-packages-scraper?fpr=hs6s8"
@@ -11898,7 +11898,7 @@
   {
     "id": "xEFLt9vp3b3lqYWZR",
     "name": "WordPress Plugin Directory Scraper: Installs, Ratings | $1/1K",
-    "description": "WordPress.org plugins: active installs, rating, ratings count, version, tested up to, required WordPress and PHP, last updated, tags, links. Search, author, tag, popular, new, updated, or plugin slugs. $1 per 1,000 results, platform usage included.",
+    "description": "WordPress.org plugins: active installs, rating, ratings count, version, tested up to, required WordPress and PHP, last updated, tags, links. Search, author, tag, popular, new, updated, or plugin slugs. From $1 per 1,000 results, platform usage included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/one_dollar_store/wordpress-plugin-directory-scraper?fpr=hs6s8"
@@ -13178,7 +13178,7 @@
   {
     "id": "iMUWXDMBgOyI2GPdI",
     "name": "Internet Archive Scraper: Items and Metadata, No Login",
-    "description": "Items from archive.org (books, video, audio, images, software, web) via its official search and metadata APIs: title, creator, dates, downloads, size, formats, files. Search, filter or list by identifier. No key. $1 per 1,000 results, platform usage included.",
+    "description": "Items from archive.org (books, video, audio, images, software, web) via its official search and metadata APIs: title, creator, dates, downloads, size, formats, files. Search, filter or list by identifier. No key. From $1 per 1,000 results, platform usage included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/one_dollar_store/internet-archive-items-scraper?fpr=hs6s8"
@@ -13706,7 +13706,7 @@
   {
     "id": "BwLucmx5vijC5eOBl",
     "name": "GitHub Scraper: Repo Search, Issues, Releases",
-    "description": "GitHub scraper: repository search by phrase, topic and language, most starred repositories of the last N days, repository details with optional README, issues, releases and account repositories. Optional: only what is new since your last run. No e-mail addresses. USD 0.0008 per result row.",
+    "description": "GitHub scraper without login: search repositories by phrase, topic and language, list the most starred new repositories of the last N days, read repository details, README, issues, releases and a user's or organisation's repositories. Only-new mode. USD 0.0008 per result row.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/bardach_technologies/github-repository-data-scraper?fpr=hs6s8"
@@ -13746,7 +13746,7 @@
   {
     "id": "jz5ado4FXX7lyweJK",
     "name": "France Bridge Days, Leave Windows and School Holidays",
-    "description": "French long weekends, bridge days (ponts) and the longest breaks for 1 to 10 days of leave, 2020-2030, with overlap against school vacations of zones A, B and C and the term-time days a parent would miss. Public holidays x school calendar. Pay per record.",
+    "description": "Use this tool when you need to know which French bridge days turn the fewest leave days into the longest break each year to 2030, and which school zones they overlap.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/phonic_lily/france-bridge-days-and-school-holidays?fpr=hs6s8"
@@ -13830,5 +13830,141 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/trusted_tech_spot/packagist-php-packages-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "vmf5D1EraKhan3Ku5",
+    "name": "U.S. Airline Monthly Operational Reliability & Cancellation",
+    "description": "Monthly carrier reliability rollup measuring cancellation rates, arrival delay rates, and total scheduled capacity per public airline.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-bts-airline-monthly-reliability-scorecard?fpr=hs6s8"
+  },
+  {
+    "id": "szxfsXvSg0pLsCaef",
+    "name": "West Texas Cotton, West Africa Cocoa & Vietnam Robusta Weather",
+    "description": "Daily root-zone soil wetness, extreme heat, and precipitation panel for West Texas upland cotton (Lubbock), Ivory Coast/Ghana cocoa, and Vietnam Central Highlands Robusta coffee.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-agriculture-global-cotton-cocoa-robusta-panel?fpr=hs6s8"
+  },
+  {
+    "id": "q7Th3TEjfIqcZpiq5",
+    "name": "GBIF Biodiversity Species & Taxonomic Occurrences Scraper",
+    "description": "Search Global Biodiversity Information Facility (GBIF) species taxonomy or geo-referenced specimen occurrences: scientific names, taxonomic hierarchy, common names, GPS coordinates, and conservation institutions.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/gbif-biodiversity-species-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "oA1uVWHiPFAIfem55",
+    "name": "Open Food Facts Nutrition, Barcodes & Ingredients Scraper",
+    "description": "Search Open Food Facts or look up EAN/UPC barcodes to extract product names, brands, Nutri-Score, NOVA processing group, Eco-Score, full nutrition facts per 100g, ingredients, and allergens.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/openfoodfacts-nutrition-products-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "lGVYd765i8WJpwuWH",
+    "name": "Global API & Data Host Provenance Trust Grade Firewall",
+    "description": "Host-level institutional trust grading across 27,245 web & API domains breaking down official government (Tier-1), university (Tier-2), verified institutional (Tier-3), unvetted UGC, and primary jurisdiction.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-ai-api-host-reputation-firewall?fpr=hs6s8"
+  },
+  {
+    "id": "gnvbBISHJGFXtBfde",
+    "name": "NuGet .NET Packages, Downloads & Dependencies Scraper",
+    "description": "Extract .NET and C# packages from NuGet.org: latest versions, total download counts, verified publisher flags, licenses, target frameworks, and NuGet dependencies.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/nuget-dotnet-packages-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "S7RoR2OcJqTWipOWR",
+    "name": "Commerce BIS Denied Persons & Export Control Entity List",
+    "description": "Live U.S. Department of Commerce Bureau of Industry and Security (BIS) Denied Persons List (1,596 DPL records) and Export Control Entity List / Unverified / MEU parties ingested directly from the official ITA Consolidated Screening List CSV for KYB, export-control, and sanctions screening.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-bis-denied-persons-export-control?fpr=hs6s8"
+  },
+  {
+    "id": "S1gP5pIWAkl3bFTnV",
+    "name": "ORCID Researchers, Affiliations & Publications Scraper",
+    "description": "Search and extract researcher profiles from ORCID.org: ORCID iDs, names, institutions, employments, educations, biographies, keywords, and scholarly works with DOIs.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/orcid-researchers-works-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "NbUJHbzDmskObWBGv",
+    "name": "BTS Airline Severe Disruption & Meltdown Event Days",
+    "description": "Airline operating days with >= 3% cancellations or >= 30 min mean arrival delay for operational shock and travel insurance analytics.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-bts-airline-disruption-spike-days?fpr=hs6s8"
+  },
+  {
+    "id": "3hJkv9buJmp7rff92",
+    "name": "Brazil Minas Gerais Coffee & Sao Paulo Sugar Drought Telemetry",
+    "description": "Daily satellite root-zone moisture stress, rainfall deficit, and heat index tracking Brazil Arabica coffee (Minas Gerais) and Center-South sugarcane (Sao Paulo).",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-agriculture-brazil-coffee-sugar-drought?fpr=hs6s8"
+  },
+  {
+    "id": "1k4tUOqiTVPkm6O92",
+    "name": "Global Crop Belt Root-Zone Soil Moisture, Temp & Rainfall Panel",
+    "description": "Daily NASA POWER root-zone soil wetness (GWETROOT), 14-day rolling average, 10-year climatology z-scores, max temperature, and precipitation across Brazil Coffee, Brazil Sugar, West Texas Cotton, West Africa Cocoa, and Vietnam Robusta.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-agriculture-global-crop-soil-moisture?fpr=hs6s8"
+  },
+  {
+    "id": "BPqTkKj3BOcaIZKBC",
+    "name": "PubChem Chemical Compounds, SMILES & Properties Scraper",
+    "description": "Extract NCBI PubChem chemical compound records by name, CID, SMILES, or molecular formula: IUPAC names, molecular formulas, weights, SMILES, InChIKey, XLogP, TPSA, H-bond counts, and synonyms.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/pubchem-chemical-compounds-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "9Vkkrk65AYZesY5kS",
+    "name": "Terraform Registry Modules, Downloads & Providers Scraper",
+    "description": "Search and extract Infrastructure-as-Code modules from the official Terraform Registry: download counts, verified status, providers, inputs, outputs, submodules, and GitHub source URLs.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/terraform-registry-modules-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "8d7JZacTyaUcEgAZP",
+    "name": "Weekly B2B Risk & GovCon Displacement Dossiers",
+    "description": "Multi-signal B2B risk and federal contractor displacement dossiers joining USASpending FY25-26 awards/deobligations, WARN layoffs, FDA recalls, SEC 8-K/dilution filings, EPA enforcement, NHTSA surges, Form D offerings, and county hail exposure.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-b2b-risk-dossiers?fpr=hs6s8"
+  },
+  {
+    "id": "8cbQeXZ2tnXwOVEpu",
+    "name": "Wikidata Entities, Claims & Knowledge Graph Scraper",
+    "description": "Search and extract Wikidata knowledge graph entities (Q-items & P-properties): labels, descriptions, aliases, structured claims, official websites, identifiers, and Wikipedia links.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/wikidata-entities-knowledge-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "7nj9svY5lN9Id7kxD",
+    "name": "EPA Persistent Non-Compliance & Penalties × Federal Litigation",
+    "description": "Identifies public issuers accumulating chronic EPA Significant Non-Compliance (SNC) facility streaks and formal enforcement penalties alongside federal court dockets and SEC NT late-filing alerts.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/jamesrshinn/shinn-epa-snc-liability-x-sec-dockets-stack?fpr=hs6s8"
+  },
+  {
+    "id": "1bH5XfbHx980VM9uR",
+    "name": "Google Summer of Code Organizations & Projects Directory",
+    "description": "Extract every Google Summer of Code organization and successful project from the official archive, 2016 onward. Search by year, technology, topic, category or keyword; get contacts, ideas links, mentors, abstracts and code URLs.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/crawlyth-forge/google-summer-of-code?fpr=hs6s8"
   }
 ]
