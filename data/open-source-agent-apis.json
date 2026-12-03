@@ -67,7 +67,7 @@
     "id": "rGCyoaKTKhyMiiTvS",
     "name": "Website Screenshot Generator",
     "description": "Create a screenshot of a website based on a specified URL. The screenshot is stored as the output in a key-value store. It can be used to monitor web changes regularly after setting up the scheduler.",
-    "rating": 3.878393288583987,
+    "rating": 3.878393288583986,
     "rating_count": 20,
     "url": "https://apify.com/apify/screenshot-url?fpr=hs6s8"
   },
@@ -96,6 +96,14 @@
     "url": "https://apify.com/harvestapi/linkedin-company?fpr=hs6s8"
   },
   {
+    "id": "dLXH5Ia8gLsNjieKV",
+    "name": "AI Web Agent",
+    "description": "Use natural language prompts to browse the web, click on elements, fill and submit forms, extract data, and take screenshots using the OpenAI API.",
+    "rating": 4.991397443111327,
+    "rating_count": 10,
+    "url": "https://apify.com/apify/ai-web-agent?fpr=hs6s8"
+  },
+  {
     "id": "rYbjZxrCaAR9K4Xax",
     "name": "Bing Ads Scraper",
     "description": "Find and scrape current and past ads on Bing. Get ad copy, shown dates and locations, impressions, and more. Download and analyze data from the Microsoft Ad Library for competitive analysis.",
@@ -104,18 +112,10 @@
     "url": "https://apify.com/lexis-solutions/bing-ads-scraper?fpr=hs6s8"
   },
   {
-    "id": "dLXH5Ia8gLsNjieKV",
-    "name": "AI Web Agent",
-    "description": "Use natural language prompts to browse the web, click on elements, fill and submit forms, extract data, and take screenshots using the OpenAI API.",
-    "rating": 4.978091839095462,
-    "rating_count": 9,
-    "url": "https://apify.com/apify/ai-web-agent?fpr=hs6s8"
-  },
-  {
     "id": "PsHRUvw5ETmwNomF0",
     "name": "Link Prospecting Tool",
     "description": "Monitor your brand visibility across AI and organic search platforms (ChatGPT, Google AI Mode, Google AI Overviews, and Perplexity). Check if quoted sources include your brand, and find link outreach opportunities.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 8,
     "url": "https://apify.com/apify/link-prospecting-tool?fpr=hs6s8"
   },
@@ -147,7 +147,7 @@
     "id": "ieE93iX1KrRdL6FB8",
     "name": "BeautifulSoup Scraper",
     "description": "Crawls websites using raw HTTP requests. It parses the HTML with the BeautifulSoup library and extracts data from the pages using Python code. Supports both recursive crawling and lists of URLs. This Actor is a Python alternative to Cheerio Scraper.",
-    "rating": 4.749949678642983,
+    "rating": 4.749949678642984,
     "rating_count": 8,
     "url": "https://apify.com/apify/beautifulsoup-scraper?fpr=hs6s8"
   },
@@ -171,7 +171,7 @@
     "id": "uCbMx3aLeKZLuDKvH",
     "name": "Google Sheets Import & Export",
     "description": "Import data from datasets or JSON files to Google Sheets. Programmatically process data in Sheets. Easier and faster than the official Google Sheets API and perfect for importing data from scraping.",
-    "rating": 4.810587299890248,
+    "rating": 4.810587299890249,
     "rating_count": 7,
     "url": "https://apify.com/lukaskrivka/google-sheets?fpr=hs6s8"
   },
@@ -227,7 +227,7 @@
     "id": "9doUWrGx8wuXIw7Jy",
     "name": "Apify Run Queue",
     "description": "Apify utility to queue runs until memory is available. Workaround to memory exceeded errors on Apify. This actor will retry starting actor starts with a delay. Open source and free!",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 5,
     "url": "https://apify.com/lexis-solutions/apify-run-queue?fpr=hs6s8"
   },
@@ -251,7 +251,7 @@
     "id": "anC7yL6vXWmaXdKim",
     "name": "Example Php",
     "description": "Example act using PHP as the main language.",
-    "rating": 4.995655648247098,
+    "rating": 4.995655648247097,
     "rating_count": 5,
     "url": "https://apify.com/apify/example-php?fpr=hs6s8"
   },
@@ -267,7 +267,7 @@
     "id": "eXdpn9RZfxEhkHHHr",
     "name": "Image Difference Generator",
     "description": "Returns a difference of two given images as JPEG or PNG image.",
-    "rating": 4.992248971276194,
+    "rating": 4.992248971276193,
     "rating_count": 5,
     "url": "https://apify.com/apify/image-diff?fpr=hs6s8"
   },
@@ -291,7 +291,7 @@
     "id": "FWdvK8wduoktWgTJp",
     "name": "OpenAI Vector Store Integration",
     "description": "This integration uploads data from Apify Actors to the OpenAI Vector Store linked to OpenAI Assistant.",
-    "rating": 4.8,
+    "rating": 4.800000000000001,
     "rating_count": 5,
     "url": "https://apify.com/jiri.spilka/openai-vector-store-integration?fpr=hs6s8"
   },
@@ -307,7 +307,7 @@
     "id": "vYhZNvISh70s4czXl",
     "name": "Dataset Query Engine",
     "description": "Use natural language queries to retrieve results from an Apify dataset.  \nThis Actor provides a query engine that loads a dataset, executes SQL queries, and synthesizes results.",
-    "rating": 4.625,
+    "rating": 4.625000000000001,
     "rating_count": 5,
     "url": "https://apify.com/jiri.spilka/dataset-query-engine?fpr=hs6s8"
   },
@@ -347,7 +347,7 @@
     "id": "xHO1LblYgRy8mTob5",
     "name": "AI Sandbox",
     "description": "Provides a secure execution environment for code generated by AI agents. Interact with the sandbox through web shell, REST API, or MCP. Supports Python and Node.js runtimes, Claude Code, Codex CLI, and OpenCode coding agents, and persists state.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/apify/ai-sandbox?fpr=hs6s8"
   },
@@ -363,7 +363,7 @@
     "id": "DNuIixWm0Mm3iwwhG",
     "name": "Weaviate Integration",
     "description": "This integration transfers data from Apify Actors to a Weaviate and is a good starting point for a question-answering, search, or RAG use case.",
-    "rating": 4.993744583555695,
+    "rating": 4.993744583555694,
     "rating_count": 4,
     "url": "https://apify.com/apify/weaviate-integration?fpr=hs6s8"
   },
@@ -419,7 +419,7 @@
     "id": "cGnGvob9maz6I9Ohr",
     "name": "Google Hotels Scraper",
     "description": "Google Hotels Scraper is an actor for extracting prices from Google search results.",
-    "rating": 3.635233547803034,
+    "rating": 3.635233547803033,
     "rating_count": 5,
     "url": "https://apify.com/martin.forejt/google-hotels-scraper?fpr=hs6s8"
   },
@@ -435,7 +435,7 @@
     "id": "zzTXgEQSjEwxnJjMn",
     "name": "Example using GitHub Gist",
     "description": "Example of an Apify actor with source code hosted in a GitHub Gist. For example, this is useful if you want to have public code examples accompanied by a working API that anyone can try straight away.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 3,
     "url": "https://apify.com/apify/example-github-gist?fpr=hs6s8"
   },
@@ -579,7 +579,7 @@
     "id": "sh0sjNMKZyhplAsQW",
     "name": "MercadoLibre Scraper - Best Sellers, Prices & Products",
     "description": "Track what sells this Christmas on MercadoLibre: best-seller rankings by category with rank, price, rating and units sold, plus full product detail (attributes, variations, stock, seller reputation, reviews, images). Export JSON, CSV, Excel.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/scrapers_lat/mercadolibre-scraper?fpr=hs6s8"
   },
@@ -587,7 +587,7 @@
     "id": "SdlcUciRgXdRUxNBA",
     "name": "Omni Jobs Board Scraper ~$2 per 500 results",
     "description": "Scrape job listings from Indeed, Reed, Totaljobs, CV-Library, Adzuna, RemoteOK, Arbeitnow and more across the UK, US and Europe. Export title, company, location, salary, description and apply URL. Filter by keyword and location. CSV, JSON, Excel.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/doggo/uk-jobs-board-scraper?fpr=hs6s8"
   },
@@ -595,7 +595,7 @@
     "id": "bNLFHqgWro6XnB9h7",
     "name": "Natural Language Dataset Query",
     "description": "Use natural language queries to retrieve results from an Apify dataset. This Actor provides a query engine that loads a dataset, executes SQL queries, and synthesizes results. It works as an MCP (Model Context Protocol) server or REST API in Actor standby mode.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/apify/natural-language-dataset-query?fpr=hs6s8"
   },
@@ -627,7 +627,7 @@
     "id": "gPXO7vSp7cy15YJHA",
     "name": "Upload to Web3",
     "description": "Bulk upload files to the decentralized web (IPFS) - backup images, PDFs, videos, and any file type to permanent, censorship-resistant storage. Uses Pinata API and IPFS pinning for fast, reliable Web3 file uploads and more.",
-    "rating": 4.999999999999999,
+    "rating": 5.000000000000001,
     "rating_count": 2,
     "url": "https://apify.com/onescales/upload-to-web3?fpr=hs6s8"
   },
@@ -643,7 +643,7 @@
     "id": "ou2buPCN9hYdGLVdT",
     "name": "Merge, Dedup & Transform Datasets",
     "description": "The ultimate dataset processor. Extremely fast merging, deduplications & transformations all in a single run.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 2,
     "url": "https://apify.com/lukaskrivka/dedup-datasets?fpr=hs6s8"
   },
@@ -651,7 +651,7 @@
     "id": "UE49UoVO31wJe4yW5",
     "name": "Market Mind AI",
     "description": "Analyze real-time news and social media stock sentiment to uncover key market trends and investor interest. It provides a market summary with top discussions and emerging opportunities. With personalized insights based on your profile, it helps you make data-driven investment decisions",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/katzino/market-mind-ai?fpr=hs6s8"
   },
@@ -659,7 +659,7 @@
     "id": "3tgBSCvGEXMjuHQDM",
     "name": "Browserbase MCP Server",
     "description": "A Model Context Protocol (MCP) server that provides browser automation capabilities using Browserbase.",
-    "rating": 4.999999999999999,
+    "rating": 5.000000000000001,
     "rating_count": 2,
     "url": "https://apify.com/agentify/browserbase-mcp-server?fpr=hs6s8"
   },
@@ -675,7 +675,7 @@
     "id": "HwCRQdx9zLlfM59cO",
     "name": "AmiAmi Product Search",
     "description": "Search AmiAmi by keyword, optionally scrape product page (section.item-about) with Playwright.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 2,
     "url": "https://apify.com/emt_getdataforu/amiami-product-search?fpr=hs6s8"
   },
@@ -731,7 +731,7 @@
     "id": "73JZk4CeKcDsWoJQu",
     "name": "Telegram Channel Scraper",
     "description": "Telegram channel Scraper for getting public messages without login, phone number, or Telegram app. In the message supported forward and telegram reply URLs.",
-    "rating": 3.0,
+    "rating": 3,
     "rating_count": 2,
     "url": "https://apify.com/danielmilevski9/telegram-channel-scraper?fpr=hs6s8"
   },
@@ -742,6 +742,22 @@
     "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/future_devloper/linkedin-jobs-pro?fpr=hs6s8"
+  },
+  {
+    "id": "8cGOHRBzPDRBIE6S2",
+    "name": "Obchodni Rejstrik Downloader",
+    "description": "Downloads data from Czech company registry https://or.justice.cz/",
+    "rating": 5.000000000000001,
+    "rating_count": 1,
+    "url": "https://apify.com/valek.josef/obchodni-rejstrik-downloader?fpr=hs6s8"
+  },
+  {
+    "id": "0mhKDdouiSRpLgsms",
+    "name": "Code Security & Risk Scan — Secrets & Vulnerabilities",
+    "description": "Scan public GitHub code or supplied files for secret indicators, risky patterns and dependency advisories with source locations and rule guidance. $0.10/completed scan. No model needed; optional customer-funded AI. Not a security guarantee.",
+    "rating": 5.000000000000001,
+    "rating_count": 1,
+    "url": "https://apify.com/automatron/code-kai-security-risk-scan?fpr=hs6s8"
   },
   {
     "id": "SEQBnEA5oe2R9Hgdj",
@@ -835,7 +851,7 @@
     "id": "k9TtKdq0MQthBnja1",
     "name": "Best Actor Finder",
     "description": "Finds and tests the best actors for a specific task.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/pranavpatel/best-actor-finder?fpr=hs6s8"
   },
@@ -843,17 +859,9 @@
     "id": "kMFja3BjKqZiO7pGc",
     "name": "Dataset(s) To Schema",
     "description": "Takes a Dataset ID(s) and outputs a JSON schema of the contents of the dataset into key value store.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/zuzka/dataset-to-schema?fpr=hs6s8"
-  },
-  {
-    "id": "8cGOHRBzPDRBIE6S2",
-    "name": "Obchodni Rejstrik Downloader",
-    "description": "Downloads data from Czech company registry https://or.justice.cz/",
-    "rating": 5,
-    "rating_count": 1,
-    "url": "https://apify.com/valek.josef/obchodni-rejstrik-downloader?fpr=hs6s8"
   },
   {
     "id": "6HnXW6TFczhL5sBZg",
@@ -939,7 +947,7 @@
     "id": "RN56X5nW0dvclOfI4",
     "name": "Google Shopping",
     "description": "Searches Google Shopping for a query, scrapes product listings with all identifiers",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/breathtaking_turtle/google-shopping?fpr=hs6s8"
   },
@@ -979,7 +987,7 @@
     "id": "M3a0oz4UCOZe1EVgj",
     "name": "OSM Overpass Hiking Trail Route Scraper",
     "description": "Query the Overpass API for OpenStreetMap hiking route relations by bounding box or region. Returns ODbL-licensed trail geometry: route names, distance, network level, way coordinates, and full OSM tags. The only license-clean trail corpus on Apify — safe for AI training and GIS use.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/jungle_synthesizer/osm-overpass-hiking-route-relation-scraper?fpr=hs6s8"
   },
@@ -995,7 +1003,7 @@
     "id": "fm6qY4Jiauz5fZe2Z",
     "name": "Telegram Groups Search Scraper",
     "description": "Search and rank Telegram groups by keyword. Get member counts, rankings, language, avatars, and Telegram links with automatic pagination. 📊",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/powerai/telegram-groups-search-scraper?fpr=hs6s8"
   },
@@ -1011,7 +1019,7 @@
     "id": "OBJ46J6xnE2Ih2sWZ",
     "name": "Leaked AI System Prompt Aggregator",
     "description": "Normalizes the scattered public GitHub collections of leaked/published AI system prompts (ChatGPT, Claude, Cursor, Devin, v0, Perplexity, and more) into one deduplicated dataset with product, vendor, version, and leak-date fields. Passive: reads only already-public repositories.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/jungle_synthesizer/leaked-system-prompt-collection-aggregator-scraper?fpr=hs6s8"
   },
@@ -1035,7 +1043,7 @@
     "id": "zYTA2Pu5GgQ4HhTr6",
     "name": "Email Verifier | 13 Verdicts, Spamtrap Detection | $0.15/1k",
     "description": "Email verification against 150M spamtraps, 70M complainers, 1M spambots and bot clickers, 3,500+ disposable domains monitored daily. 13 verdicts incl. typo and catch-all. From $0.15/1k, unknown results free, 25 free credits daily. Paste emails or a CSV URL. Bring your own SMTPing API key.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/smtping/email-verifier?fpr=hs6s8"
   },
@@ -1104,14 +1112,6 @@
     "url": "https://apify.com/pocesar/actor-testing?fpr=hs6s8"
   },
   {
-    "id": "0mhKDdouiSRpLgsms",
-    "name": "Code Security & Risk Scan — Secrets & Vulnerabilities",
-    "description": "Scan public GitHub code or supplied files for secret indicators, risky patterns and dependency advisories with source locations and rule guidance. $0.10/completed scan. No model needed; optional customer-funded AI. Not a security guarantee.",
-    "rating": 5,
-    "rating_count": 1,
-    "url": "https://apify.com/automatron/code-kai-security-risk-scan?fpr=hs6s8"
-  },
-  {
     "id": "JfdkZB3fyv6nc13KO",
     "name": "Instagram Followers Scrapper",
     "description": "Extract ONLY Instagram follower data at 500+ users/min. Proxy support, human behavior simulation, configurable pagination. Ideal for focused market research.",
@@ -1123,7 +1123,7 @@
     "id": "2IjnMrr8D8haQeh0B",
     "name": "AI Product Recommendation Agent",
     "description": "The AI Product Recommendation Agent helps users find the best products based on their needs using a simple query. It analyzes product listings, reviews, and ratings to provide well-informed recommendations.",
-    "rating": 1.69160087469136,
+    "rating": 1.691600874691361,
     "rating_count": 3,
     "url": "https://apify.com/matymar/ai-product-recommendation-agent?fpr=hs6s8"
   },
@@ -14034,7 +14034,7 @@
   {
     "id": "RsnPPdbfNzHHzX3lY",
     "name": "Hugging Face Trending AI Models & LLM API | 20 Free",
-    "description": "First 20 models FREE per run! Tracks trending Hugging Face open-weights LLMs and AI models by downloads, likes, license, and adoption score via API or MCP.",
+    "description": "First 20 models FREE per run! Tracks trending Hugging Face open-weights LLMs by downloads, likes, parameter size, GGUF/quant formats, and base model.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/lena0golovach/huggingface-ai-model-radar?fpr=hs6s8"
@@ -14054,5 +14054,125 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/mambalabs/form-5500-benefit-plans?fpr=hs6s8"
+  },
+  {
+    "id": "noq5zkrQfEk5QFJJ6",
+    "name": "GitHub Repo Technical Due-Diligence Auditor — OSS Risk MCP",
+    "description": "Fast (<15KB JSON) GitHub technical due-diligence for AI agents, VCs & engineering teams. Computes health score (0-100), grade (A-F), bus factor risk, 30d/90d commit velocity, SPDX commercial license risk, PR merge rate & release cadence. Native MCP by VerifySprint.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/fuchsia_mandala_i2j/github-repo-due-diligence?fpr=hs6s8"
+  },
+  {
+    "id": "nP60Lzh3cK5Ytcog7",
+    "name": "Pub.dev Dart & Flutter Packages Scraper — Scores & Likes",
+    "description": "Scrape Dart and Flutter packages from pub.dev API including pub points, 30-day downloads, likes, verified publisher domains, supported platforms, and GitHub repositories.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/spotless_studios/pub-dev-packages-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "cbgaIbB94wFD2fuaK",
+    "name": "Thai Payroll Calculator SSO & Tax (ประกันสังคม ภาษีเงินเดือน)",
+    "description": "Estimate Thai social security (SSO 5%, cap 875 baht) and monthly income tax withholding per employee, with allowances, tax brackets, net pay and employer cost. Bulk input, 2026 rules.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lumichan/thai-payroll-calculator?fpr=hs6s8"
+  },
+  {
+    "id": "calN3p3n3abGwNcC0",
+    "name": "OpenUPM Scraper - Unity Packages, Downloads and Stars",
+    "description": "Export Unity packages from the OpenUPM registry with monthly downloads, GitHub stars, latest version, release dates, minimum Unity version, license, keywords, author, repository and install command. Search by keyword, look up names, or list the most downloaded packages. No API key.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/turboextract/openupm-packages?fpr=hs6s8"
+  },
+  {
+    "id": "ajAeXiOWlJDKW7EPG",
+    "name": "GNOME Extensions Scraper - Shell Extensions and Downloads",
+    "description": "Export GNOME Shell extensions from extensions.gnome.org with downloads, popularity, rating, number of ratings, creator, supported GNOME versions, created and updated dates, homepage and screenshot. Search by keyword or list the most downloaded, newest or trending extensions. No API key.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/turboextract/gnome-extensions?fpr=hs6s8"
+  },
+  {
+    "id": "XumjQcYgd8tcx9OIF",
+    "name": "PokeAPI Pokemon Species, Stats, Moves & Evolutions Scraper",
+    "description": "Extract structured Pokemon catalog data from PokeAPI v2: base stats, types, abilities, moves, sprites, Pokedex flavor text, evolution chain URLs, and type/generation rosters.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/pokeapi-pokemon-catalog-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "RxYaBEde1bMe7I60Q",
+    "name": "CMS Provider Ownership & OIG Exclusion Intelligence",
+    "description": "Screen healthcare providers and organizations via NPPES NPI Registry v2.1, cross-check against the HHS OIG LEIE federal exclusion list, and enrich with CMS Medicare/PECOS enrollment and hospital/SNF ownership records.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/keithtjr/cms-provider-ownership-intelligence?fpr=hs6s8"
+  },
+  {
+    "id": "Ra11zr5DM7CztIJXu",
+    "name": "Nager.Date Global Public Holidays & Long Weekends Scraper",
+    "description": "Extract official public holidays, regional bank holidays, long weekends, upcoming worldwide holidays, and supported ISO country lists across 100+ countries via Nager.Date API v3.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/nager-public-holidays-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "NxSzHS8yFKyGzESmU",
+    "name": "Open-Meteo Weather Forecasts & Historical Climate Scraper",
+    "description": "Extract global weather forecasts, hourly/daily meteorological series, historical climate archive data, air quality metrics (PM2.5/PM10/AQI/UV), and geocoded elevation via Open-Meteo.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/open-meteo-weather-forecast-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "MVdhbXVDxn56DKUb6",
+    "name": "Nominatim & OpenStreetMap Geocoder and Places Scraper",
+    "description": "Forward geocode addresses, reverse geocode coordinates, and extract OpenStreetMap place IDs, bounding boxes, administrative addresses, and POI categories via Nominatim and Photon.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/nominatim-openstreetmap-geocoder-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "MVU0xknZEJhEPJOG4",
+    "name": "MusicBrainz Artists, Discographies & Recordings Scraper",
+    "description": "Search and extract MusicBrainz artists, release groups, recordings/tracks, ISRC/MBIDs, record labels, genres, and life-span metadata via the official MusicBrainz WS/2 API.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/trusted_tech_spot/musicbrainz-artists-releases-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "Lk4x3cDn5ZjLcUSut",
+    "name": "NuGet .NET Packages Scraper — Downloads & Maintainers",
+    "description": "Scrape .NET NuGet packages from the official Azure Search API including total downloads, verified flags, authors, owners, vulnerability counts, project URLs, and GitHub repos.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/spotless_studios/nuget-packages-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "FraJCp54dBudCmB2m",
+    "name": "Thunderbird Add-ons Scraper - Extensions, Users and Ratings",
+    "description": "Export Thunderbird extensions and themes from addons.thunderbird.net with daily users, ratings, reviews, categories, version, Thunderbird compatibility, created and updated dates, developer, homepage and support links. Search by keyword or category, or list the most used add-ons. No API key.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/turboextract/thunderbird-addons?fpr=hs6s8"
+  },
+  {
+    "id": "Eeu1r9zWMGh0B5iTR",
+    "name": "AWS Open Data Registry: Datasets, S3 ARNs & Tutorials",
+    "description": "Export the Registry of Open Data on AWS as structured dataset rows with managing organization, license, tags, update cadence, S3/SNS ARNs, regions, access flags, tutorials and tools. Filter by keyword, tag, organization, license and region.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/crawlyth-forge/aws-open-data-registry-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "4w8RmhDb8mwcVa6tK",
+    "name": "Thai Open Data (data.go.th) Search & Download ข้อมูลเปิด",
+    "description": "Search data.go.th, Thailand's government open data portal (ข้อมูลเปิดภาครัฐ), and download CSV, XLSX or JSON rows. Returns only licences open for commercial use.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lumichan/thai-open-data?fpr=hs6s8"
   }
 ]
