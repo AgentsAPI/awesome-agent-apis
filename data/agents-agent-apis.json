@@ -3,7 +3,7 @@
     "id": "iJcISG5H8FJUSRoVA",
     "name": "Google Maps Scraper $1.5/1k places 📍 with emails 📧",
     "description": "Extract data from thousands of Google Maps locations and businesses, including reviews, reviewer details, images, contact info, including full name, email, and job title, opening hours, prices & more. Export data, run via API, schedule and monitor runs, or integrate with other tools.",
-    "rating": 4.255969539110248,
+    "rating": 4.255969539110247,
     "rating_count": 113,
     "url": "https://apify.com/microworlds/crawler-google-places?fpr=hs6s8"
   },
@@ -19,7 +19,7 @@
     "id": "Uwpce1RSXlrzF6WBA",
     "name": "YouTube Video Transcript",
     "description": "This Apify Actor extracts full transcripts (with timestamps) and metadata from YouTube videos, including title, description, upload date, views, likes, channel info, and duration",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 23,
     "url": "https://apify.com/starvibe/youtube-video-transcript?fpr=hs6s8"
   },
@@ -43,7 +43,7 @@
     "id": "TwqHBuZZPHJxiQrTU",
     "name": "Reddit Scraper | All-In-One | $1.5 / 1K",
     "description": "Extract Reddit posts and full comment threads from searches, subreddits, user pages, and direct post URLs. Built for enterprise-grade speed, richest-in-class data coverage, advanced filtering, and clean JSON for market intelligence, sentiment analysis and analytics.",
-    "rating": 4.35057141321781,
+    "rating": 4.350571413217811,
     "rating_count": 26,
     "url": "https://apify.com/fatihtahta/reddit-scraper-search-fast?fpr=hs6s8"
   },
@@ -67,7 +67,7 @@
     "id": "N8vqwV9wL9wpIsLDz",
     "name": "Google Ads Scraper",
     "description": "Extract up to 400 ads per minute along with text, image and video ads from Google Ads, scraped from the ad library provided by the Google Ads Transparency Center. Gain access to ad details, ad copy, locations and more for a faster competitive edge.",
-    "rating": 4.966965162939559,
+    "rating": 4.966965162939558,
     "rating_count": 20,
     "url": "https://apify.com/silva95gustavo/google-ads-scraper?fpr=hs6s8"
   },
@@ -75,7 +75,7 @@
     "id": "7yRRcin7U0Q1Vn9U5",
     "name": "Tearsheet Pro: Stock Fundamentals API for AI Trading Agents",
     "description": "Fundamentals for AI trading agents in one tool call: 2,119 data points (~21K tokens of JSON) for 30,000+ stocks in 126 countries. Statements, estimates to FY+3, valuation, growth, ownership, segments, 260-day prices. MCP-ready; works with LangChain, CrewAI, TradingAgents. Pay per result.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 17,
     "url": "https://apify.com/workhard3000/tearsheet-pro?fpr=hs6s8"
   },
@@ -131,7 +131,7 @@
     "id": "hcPo0mbyQuWE4agKO",
     "name": "Threads Scraper",
     "description": "Scrape Threads posts by username or keyword with view counts on every post, likes, replies. Like/reply minimums, language filter, only-new-since-last-run monitoring, bio emails and phones. Typical run: 30 posts of one account in about 15 seconds. Example input: {\"usernames\":[\"time\"],\"maxPosts\":30}",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 12,
     "url": "https://apify.com/lergassy/threads-scraper?fpr=hs6s8"
   },
@@ -171,7 +171,7 @@
     "id": "RdVpyWtAn3wtH7RPn",
     "name": "Google Maps Emails Scraper",
     "description": "Scrape thousands of businesses from Google Maps with their emails and social media profiles. Search by keywords and locations, then automatically visit business websites to extract email addresses and social links in a single run. Built for lead generation and sales prospecting.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 11,
     "url": "https://apify.com/datarava/google-maps-emails-scraper?fpr=hs6s8"
   },
@@ -179,7 +179,7 @@
     "id": "1DIQeXp4uo7lkfIm2",
     "name": "AI Crawler Access Checker",
     "description": "Check if GPTBot, ClaudeBot, PerplexityBot and 13 more AI crawlers can access your sites. Bulk-audit robots.txt and llms.txt for up to 100 URLs: per-bot allow/block verdicts, AI visibility score, evidence and fix suggestions. Pay only for readable sites.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 11,
     "url": "https://apify.com/zinin/ai-crawler-access-checker?fpr=hs6s8"
   },
@@ -352,10 +352,18 @@
     "url": "https://apify.com/crawlergang/inaturalist-species-observations?fpr=hs6s8"
   },
   {
+    "id": "d6yLCjmdv0pS0qQin",
+    "name": "YouTube Transcript Scraper – Download Subtitles & Captions",
+    "description": "Extract transcripts, captions & subtitles from YouTube videos, channels or playlists — no API key. Timestamped or plain text, SRT/VTT export, 156-language translation, plus full video & channel metadata. Built for AI summaries, ChatGPT & research. Pay only for transcripts returned.",
+    "rating": 5,
+    "rating_count": 11,
+    "url": "https://apify.com/harshmaur/youtube-transcript-scraper?fpr=hs6s8"
+  },
+  {
     "id": "5wus03lsx69fdRbig",
     "name": "Google Flights Scraper",
     "description": "Google Flights scraper: search by origin, destination and date and get every itinerary with price, airline, duration, stops and times; also price calendar and booking links. $1 per 1,000 flights. Typical run: one route in about 6 seconds. Built for AI agents and MCP: route and date in, JSON out.",
-    "rating": 4.855065457926107,
+    "rating": 4.855065457926105,
     "rating_count": 11,
     "url": "https://apify.com/lergassy/google-flights-scraper?fpr=hs6s8"
   },
@@ -366,6 +374,14 @@
     "rating": 3.679335803049881,
     "rating_count": 16,
     "url": "https://apify.com/apify/influencer-discovery-agent?fpr=hs6s8"
+  },
+  {
+    "id": "5SUiq2I7K9yPP0J1K",
+    "name": "Indeed Jobs Scraper - Salary & Company Data ($0.25/1k)",
+    "description": "Scrape Indeed job listings by keyword, location, or any search URL across 60+ country sites - no API key, no login. Get salary (parsed min/max), company profile, hiring signals, and the full description as text, Markdown & HTML. Pay only per result. Works with AI Agents, MCP, n8n, Make & Zapier.",
+    "rating": 5,
+    "rating_count": 10,
+    "url": "https://apify.com/harshmaur/indeed-scraper?fpr=hs6s8"
   },
   {
     "id": "dLXH5Ia8gLsNjieKV",
@@ -387,7 +403,7 @@
     "id": "sxck9mShRCfmMOZ8S",
     "name": "OpenRouter",
     "description": "You can use any AI LLM model without accounts in AI providers. Use this Actor as a proxy for all requests. Use pay-per-event pricing to pay only for the real credit used.",
-    "rating": 4.918589994466573,
+    "rating": 4.918589994466572,
     "rating_count": 10,
     "url": "https://apify.com/apify/openrouter?fpr=hs6s8"
   },
@@ -403,7 +419,7 @@
     "id": "jpraRc4MCUh5ehbHV",
     "name": "All Jobs Scraper",
     "description": "Job scraper for 42 job boards in 98 countries: foundit, Bayt, ZipRecruiter, Reed, InfoJobs, Arbeitsagentur, Jobstreet, Totaljobs, jobs.ch, Greenhouse, Lever and Ashby. Search by keyword and country for title, company, location and apply link, plus salary and public employer contacts when listed.",
-    "rating": 4.199498066979033,
+    "rating": 4.199498066979034,
     "rating_count": 12,
     "url": "https://apify.com/agentx/all-jobs-scraper?fpr=hs6s8"
   },
@@ -435,7 +451,7 @@
     "id": "dOS0kffPpoDDMF9LE",
     "name": "Reddit Scraper — Posts, Comments, Search & AI Answers",
     "description": "Reddit posts, Reddit comments and Reddit AI Answers: a Reddit API alternative and Reddit MCP tool, no API key or login. Posts from subreddits, search and users, full comment threads with replies, Reddit Answers summaries with sources. Upvotes, flair, media and dates on every row.",
-    "rating": 4.962125415438975,
+    "rating": 4.962125415438974,
     "rating_count": 9,
     "url": "https://apify.com/openclawai/reddit-deep-scraper?fpr=hs6s8"
   },
@@ -520,18 +536,26 @@
     "url": "https://apify.com/sian.agency/smart-idealista-scraper?fpr=hs6s8"
   },
   {
-    "id": "adKHP2edekGJJLapT",
-    "name": "Sora Scraper",
-    "description": "Discover AI-generated video insights from OpenAI’s Sora 2 community—extract posts, media, user profiles, comments, and engagement metrics. Perfect for trend analysis, content curation, influencer tracking, and research. Fast, reliable, and fully customizable.",
-    "rating": 5,
+    "id": "Tb6PhwkU2VPsWCSua",
+    "name": "Dark Web Scraper",
+    "description": "Extract publicly exposed data, including crypto wallets, API keys, emails, phone numbers, and more from publicly accessible Tor (.onion) sites.",
+    "rating": 5.000000000000001,
     "rating_count": 7,
-    "url": "https://apify.com/lexis-solutions/sora-scraper?fpr=hs6s8"
+    "url": "https://apify.com/epctex/darkweb-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "A0RymJXiGndkXiuxg",
+    "name": "Yelp Leads & Business Scraper — Emails + Unlimited Reviews",
+    "description": "Yelp scraper for business leads: paste any Yelp search or business URL and get name, phone, website, address, hours, rating, categories and price level, plus unlimited reviews past Yelp's 3-review cap. Optional contact emails and AI review analysis. JSON, CSV or Excel. No browser.",
+    "rating": 5.000000000000001,
+    "rating_count": 7,
+    "url": "https://apify.com/memo23/yelp-scraper?fpr=hs6s8"
   },
   {
     "id": "nFXIOwTby2qdKrfGb",
     "name": "3d Print Generator",
     "description": "AI-powered text/image to 3D model generator. Create printable STL/GLB files with mesh validation,     \n  auto-repair, and printer optimization. Supports resin (SLA) and FDM printers. Quality levels from     \n  draft to ultra.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 7,
     "url": "https://apify.com/salesmart-srl/3d-print-generator?fpr=hs6s8"
   },
@@ -544,34 +568,18 @@
     "url": "https://apify.com/zinin/nfl-mlb-odds-movement-tracker?fpr=hs6s8"
   },
   {
-    "id": "Tb6PhwkU2VPsWCSua",
-    "name": "Dark Web Scraper",
-    "description": "Extract publicly exposed data, including crypto wallets, API keys, emails, phone numbers, and more from publicly accessible Tor (.onion) sites.",
-    "rating": 5.000000000000001,
-    "rating_count": 7,
-    "url": "https://apify.com/epctex/darkweb-scraper?fpr=hs6s8"
-  },
-  {
     "id": "K8l0Gs6zbd7vmBLDj",
     "name": "PagesJaunes.fr [Only $1💰] Leads with Emails & Phones Included",
     "description": "💰$1 per 1,000 leads, extract detailed business and professional data from PagesJaunes.fr. Whether you're a marketer, sales professional, or researcher, our scraper delivers accurate, structured data to help you identify leads, analyze market trends, and make data-driven decisions",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 7,
     "url": "https://apify.com/memo23/pagesjaunes-scraper-cheerio?fpr=hs6s8"
-  },
-  {
-    "id": "A0RymJXiGndkXiuxg",
-    "name": "Yelp Leads & Business Scraper — Emails + Unlimited Reviews",
-    "description": "Yelp scraper for business leads: paste any Yelp search or business URL and get name, phone, website, address, hours, rating, categories and price level, plus unlimited reviews past Yelp's 3-review cap. Optional contact emails and AI review analysis. JSON, CSV or Excel. No browser.",
-    "rating": 5,
-    "rating_count": 7,
-    "url": "https://apify.com/memo23/yelp-scraper?fpr=hs6s8"
   },
   {
     "id": "2K21joDTg3rofYgUL",
     "name": "Rag Knowledge Graph Builder",
     "description": "Transform websites into RAG-ready datasets. Crawls pages, chunks content into semantic segments (500-1000 tokens), and generates hypothetical questions for each chunk. No API key needed with native mode. Output: pre-indexed JSON optimized for AI retrieval with 3x better accuracy than raw text.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 7,
     "url": "https://apify.com/cspnair/rag-knowledge-graph-builder?fpr=hs6s8"
   },
@@ -635,7 +643,7 @@
     "id": "hbHN5jaDDfR6YNP4L",
     "name": "Google Ads Transparency Scraper — Landing Pages, 46 Markets",
     "description": "Search Google Ads by keyword, domain, advertiser URL or advertiser ID. Type a brand name and the scraper finds the matching advertisers, then scrapes every creative with real landing pages (OCR), dates, formats and multi-region coverage.",
-    "rating": 4.79598453431752,
+    "rating": 4.795984534317519,
     "rating_count": 7,
     "url": "https://apify.com/t2solutions/google-ads-transparency-scraper?fpr=hs6s8"
   },
@@ -643,7 +651,7 @@
     "id": "HTamu3sJlfdfH2flH",
     "name": "Threads Search Scraper — Keywords, Hashtags, Accounts",
     "description": "Search Meta Threads posts by keyword or hashtag: text, author, time, likes, replies, reposts, media, language and view counts. Filter by post language and minimum likes, last N days or after a date; keep posts with every word or any from a list. No login. Typical run: 30 posts in under a minute.",
-    "rating": 4.757652395825671,
+    "rating": 4.75765239582567,
     "rating_count": 7,
     "url": "https://apify.com/lergassy/threads-search-scraper?fpr=hs6s8"
   },
@@ -664,28 +672,20 @@
     "url": "https://apify.com/agentify/claude-code?fpr=hs6s8"
   },
   {
+    "id": "adKHP2edekGJJLapT",
+    "name": "Sora Scraper",
+    "description": "Discover AI-generated video insights from OpenAI’s Sora 2 community—extract posts, media, user profiles, comments, and engagement metrics. Perfect for trend analysis, content curation, influencer tracking, and research. Fast, reliable, and fully customizable.",
+    "rating": 5.000000000000001,
+    "rating_count": 6,
+    "url": "https://apify.com/lexis-solutions/sora-scraper?fpr=hs6s8"
+  },
+  {
     "id": "aypv72AiEsNAm9xjN",
     "name": "Multi-ATS Jobs + Company Emails Scraper",
     "description": "Live jobs from any company across 116 ATS platforms — Greenhouse, Lever, Ashby, Workday, iCIMS, Taleo, SuccessFactors, Dayforce, Paycom & more — fetched from the company's own ATS at run time, not a stale database. Incremental mode bills only new and changed roles. Emails optional.",
     "rating": 5.000000000000001,
     "rating_count": 6,
     "url": "https://apify.com/memo23/ats-jobs-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "isEqQn5XKtr3D3fRW",
-    "name": "Funda.nl | Only $0.75💰 | Search By Url or Keywords/Filters",
-    "description": "💰$0.75 per 1,000 results. Funda.nl scraper — paste any search or listing URL, or just type a city + price range. Full Funda detail payload per home: price, address, geo, energy label, VVE, cadastral data, photos. Plus neighborhood demographics + agent emails. $0.75/1,000. No login. JSON or CSV.",
-    "rating": 5,
-    "rating_count": 6,
-    "url": "https://apify.com/memo23/funda-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "w3SsQwBwZbiNZTNna",
-    "name": "Eventbrite Scraper",
-    "description": "Find public Eventbrite events by keyword, city, category, or date, or paste a search URL. Filter for free events and export event names, start times, time zones, listed prices, and ticket links to CSV or JSON for a local events calendar.",
-    "rating": 5,
-    "rating_count": 6,
-    "url": "https://apify.com/shahidirfan/Eventbrite-Scraper?fpr=hs6s8"
   },
   {
     "id": "VtmKAvJwKUr1xawm3",
@@ -702,22 +702,6 @@
     "rating": 5,
     "rating_count": 6,
     "url": "https://apify.com/zinin/intent-signal-aggregator?fpr=hs6s8"
-  },
-  {
-    "id": "ehcACV564oOpVOJUN",
-    "name": "Otodom Poland Property Listings Scraper",
-    "description": "Scrape Otodom.pl flats and houses for sale or rent in Warsaw or any Polish city: price in PLN, rooms, m², district, posting date, photos and listing URL. $2 per 1,000 results. No login.",
-    "rating": 5,
-    "rating_count": 6,
-    "url": "https://apify.com/zinin/otodom-warsaw?fpr=hs6s8"
-  },
-  {
-    "id": "VsR1Kmlj3RhIIsHHw",
-    "name": "Chotot Vietnam Listings Scraper",
-    "description": "Scrape Chợ Tốt (chotot.com) ads in Vietnam by region and category — real estate, rentals, vehicles, electronics and more: title, VND price, district, category, post time, photo and URL. $2 per 1,000 results. No login.",
-    "rating": 5,
-    "rating_count": 6,
-    "url": "https://apify.com/zinin/chotot-listings?fpr=hs6s8"
   },
   {
     "id": "Y9pG03jNzswG0bhOx",
@@ -771,7 +755,7 @@
     "id": "QNo4EnLhQ77U5VQf8",
     "name": "Indeed Comprehensive Crawler",
     "description": "The most comprehensive Indeed crawler Extract every field Indeed exposes: salary, job type, benefits, company rating & reviews, hiring insights, GPS coordinates, full company profile (CEO, revenue, industry, website), the real external apply URL. Search by URL, keyword or region across 60+ countries",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 6,
     "url": "https://apify.com/memo23/apify-indeed?fpr=hs6s8"
   },
@@ -779,25 +763,41 @@
     "id": "Wp9rLb1xk0Z6e3JX9",
     "name": "LinkedIn Profile Search Scraper",
     "description": "Find public LinkedIn profiles by job title, company, skill or location without a LinkedIn login or cookies. Returns name, headline, profile URL and location snippet as JSON, CSV or Excel. Built for lead generation, recruiting and market research.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 6,
     "url": "https://apify.com/akash9078/linkedin-profile-search-scraper?fpr=hs6s8"
   },
   {
-    "id": "d6yLCjmdv0pS0qQin",
-    "name": "YouTube Transcript Scraper – Download Subtitles & Captions",
-    "description": "Extract transcripts, captions & subtitles from YouTube videos, channels or playlists — no API key. Timestamped or plain text, SRT/VTT export, 156-language translation, plus full video & channel metadata. Built for AI summaries, ChatGPT & research. Pay only for transcripts returned.",
-    "rating": 5,
+    "id": "isEqQn5XKtr3D3fRW",
+    "name": "Funda.nl | Only $0.75💰 | Search By Url or Keywords/Filters",
+    "description": "💰$0.75 per 1,000 results. Funda.nl scraper — paste any search or listing URL, or just type a city + price range. Full Funda detail payload per home: price, address, geo, energy label, VVE, cadastral data, photos. Plus neighborhood demographics + agent emails. $0.75/1,000. No login. JSON or CSV.",
+    "rating": 4.999999999999999,
     "rating_count": 6,
-    "url": "https://apify.com/harshmaur/youtube-transcript-scraper?fpr=hs6s8"
+    "url": "https://apify.com/memo23/funda-scraper?fpr=hs6s8"
   },
   {
-    "id": "5SUiq2I7K9yPP0J1K",
-    "name": "Indeed Jobs Scraper - Salary & Company Data ($0.25/1k)",
-    "description": "Scrape Indeed job listings by keyword, location, or any search URL across 60+ country sites - no API key, no login. Get salary (parsed min/max), company profile, hiring signals, and the full description as text, Markdown & HTML. Pay only per result. Works with AI Agents, MCP, n8n, Make & Zapier.",
-    "rating": 5,
+    "id": "w3SsQwBwZbiNZTNna",
+    "name": "Eventbrite Scraper",
+    "description": "Find public Eventbrite events by keyword, city, category, or date, or paste a search URL. Filter for free events and export event names, start times, time zones, listed prices, and ticket links to CSV or JSON for a local events calendar.",
+    "rating": 4.999999999999999,
     "rating_count": 6,
-    "url": "https://apify.com/harshmaur/indeed-scraper?fpr=hs6s8"
+    "url": "https://apify.com/shahidirfan/Eventbrite-Scraper?fpr=hs6s8"
+  },
+  {
+    "id": "ehcACV564oOpVOJUN",
+    "name": "Otodom Poland Property Listings Scraper",
+    "description": "Scrape Otodom.pl flats and houses for sale or rent in Warsaw or any Polish city: price in PLN, rooms, m², district, posting date, photos and listing URL. $2 per 1,000 results. No login.",
+    "rating": 4.999999999999999,
+    "rating_count": 6,
+    "url": "https://apify.com/zinin/otodom-warsaw?fpr=hs6s8"
+  },
+  {
+    "id": "VsR1Kmlj3RhIIsHHw",
+    "name": "Chotot Vietnam Listings Scraper",
+    "description": "Scrape Chợ Tốt (chotot.com) ads in Vietnam by region and category — real estate, rentals, vehicles, electronics and more: title, VND price, district, category, post time, photo and URL. $2 per 1,000 results. No login.",
+    "rating": 4.999999999999999,
+    "rating_count": 6,
+    "url": "https://apify.com/zinin/chotot-listings?fpr=hs6s8"
   },
   {
     "id": "Eollc5FXxwfRBqkNX",
@@ -819,7 +819,7 @@
     "id": "oPNAxPxClQLxNeMta",
     "name": "Millions Of Businesses Leads With Email - Monthly Rental",
     "description": "Scrape up to 100k leads/month for $29.90.If you need large amounts of email leads, this version of businesses leads  from Google Maps is for you.  This is clone of this Actor: https://apify.com/xmiso_scrapers/millions-us-businesses-leads-with-emails-from-google-maps",
-    "rating": 4.811464644465027,
+    "rating": 4.811464644465028,
     "rating_count": 6,
     "url": "https://apify.com/xmiso_scrapers/flat-fee-monthly-rental-millions-us-businesses-leads-with-email?fpr=hs6s8"
   },
@@ -835,7 +835,7 @@
     "id": "WNG5tmUNEqbH18D3v",
     "name": "Amazon Review + Stats Scraper",
     "description": "Amazon Reviews + Stats Scraper collects reviews, ratings breakdown, review counts, and helpful-vote stats from Amazon product pages by ASIN. Export clean data to JSON/CSV for analysis, dashboards, or sentiment tracking.",
-    "rating": 4.137573785893451,
+    "rating": 4.137573785893452,
     "rating_count": 7,
     "url": "https://apify.com/wibuild.in/amazon-review-stats-scraper?fpr=hs6s8"
   },
@@ -848,10 +848,26 @@
     "url": "https://apify.com/agentx/all-video-scraper?fpr=hs6s8"
   },
   {
+    "id": "0NnXTfReiObLlG4Fa",
+    "name": "Instagram Scraper PPE",
+    "description": "Scrape Instagram user's profile details along with  Email/Phone details.",
+    "rating": 5.000000000000001,
+    "rating_count": 5,
+    "url": "https://apify.com/devil_port369-owner/instagram-scraper-ppe?fpr=hs6s8"
+  },
+  {
+    "id": "D7RUKIEjzlvyh06ct",
+    "name": "Bluesky Scraper",
+    "description": "Scrape Bluesky by handle, keyword or post URL: post text, likes, reposts, replies, author profile. Free sentiment per post, posts linking to a domain, replies under each post, only-new monitoring. Typical run: 30 posts in about 5 seconds. Built for AI agents and MCP: flat JSON rows in one call.",
+    "rating": 5.000000000000001,
+    "rating_count": 5,
+    "url": "https://apify.com/blueskyscraper/bluesky-scraper?fpr=hs6s8"
+  },
+  {
     "id": "9sKMV0mJEBL7aguKE",
     "name": "Reddit Comments Scraper",
     "description": "Extract detailed comments and discussion threads from Reddit instantly. Perfect for sentiment analysis, market research, and community monitoring. Get structured data from any post URL efficiently. Residential proxies are recommended for high-volume scraping stability.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/shahidirfan/reddit-comments-scraper?fpr=hs6s8"
   },
@@ -859,7 +875,7 @@
     "id": "WuRRLognFnFA1WHJs",
     "name": "TempMail OTP MCP",
     "description": "TempMail & OTP Extractor MCP server for AI Agents. Instantly generate temporary emails, auto-poll inboxes, and extract verification codes or activation links. Perfect for registration automation.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/rexreus/tempmail-otp-mcp?fpr=hs6s8"
   },
@@ -883,7 +899,7 @@
     "id": "nZP2O7uore6Rcitr5",
     "name": "Willhaben Vienna Real Estate Listings",
     "description": "Scrape Willhaben.at apartments for rent (Mietwohnungen) or sale (Eigentumswohnungen) in Vienna: price in EUR, rooms, m², district, coordinates, description, up to 5 photos and URL. No login.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 5,
     "url": "https://apify.com/zinin/willhaben-vienna?fpr=hs6s8"
   },
@@ -923,7 +939,7 @@
     "id": "TlT1NfTkQs2qfjzz4",
     "name": "Smart Event Scraper: Category, Date & Keyword Filter",
     "description": "Find every event that matters - Smart Event Scraper fetches events from 6 top platforms (Eventbrite, Meetup, AllEvents, District, EventsEye & ConferenceAlerts) into a single clean dataset. Filter by keyword, category, city, and date range to pull exactly the events you care about.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 5,
     "url": "https://apify.com/techforce.global/smart-event-scraper?fpr=hs6s8"
   },
@@ -939,7 +955,7 @@
     "id": "CZ8xMGxx6dU7wyT5m",
     "name": "Pattern Scraper Light",
     "description": "Bulk scrape patterns on websites",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/xmiso_scrapers/pattern-scraper-light?fpr=hs6s8"
   },
@@ -947,7 +963,7 @@
     "id": "D3edLjry0l0eAY0T2",
     "name": "YouTube Shorts/Videos - SRT/VTT/Whisper AI Fallback/Translate",
     "description": "Extract YouTube transcripts as SRT, VTT, JSON or plain text from any video, Short or embed. Captions first, with a Whisper AI fallback for caption-less videos. Auto-translate to 100+ languages, plus full metadata, engagement stats & optional MP4 download. $5 per 1,000 results.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/memo23/youtube-video-details-scraper?fpr=hs6s8"
   },
@@ -971,7 +987,7 @@
     "id": "gMpyLo1gOJVKTz8p5",
     "name": "eBay: Active & Sold Listings, Prices & Analytics (17 Markets)",
     "description": "Scrape eBay active & sold listings across 17 marketplaces. Search by keyword or URL — get prices, sold price & date, sell-through rate, condition, shipping, item specifics, identifiers (UPC/MPN), images & seller details. Fast/full-detail modes + change monitoring",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 5,
     "url": "https://apify.com/memo23/ebay-search-scraper-ppe?fpr=hs6s8"
   },
@@ -1000,14 +1016,6 @@
     "url": "https://apify.com/agentx/telegram-info-scraper?fpr=hs6s8"
   },
   {
-    "id": "0NnXTfReiObLlG4Fa",
-    "name": "Instagram Scraper PPE",
-    "description": "Scrape Instagram user's profile details along with  Email/Phone details.",
-    "rating": 5,
-    "rating_count": 5,
-    "url": "https://apify.com/devil_port369-owner/instagram-scraper-ppe?fpr=hs6s8"
-  },
-  {
     "id": "7zsPIYrMtCiPub9AU",
     "name": "Tap.az Azerbaijan Real Estate Listings",
     "description": "Scrape Tap.az apartment listings across Azerbaijan, Baku included: title, price in AZN, sale or rent, rooms, area, region, last update time, one photo and the listing link. Up to 20 result pages per run. Runs through an Apify Residential proxy in Azerbaijan, preset by default.",
@@ -1016,18 +1024,26 @@
     "url": "https://apify.com/zinin/tap-az-baku?fpr=hs6s8"
   },
   {
-    "id": "D7RUKIEjzlvyh06ct",
-    "name": "Bluesky Scraper",
-    "description": "Scrape Bluesky by handle, keyword or post URL: post text, likes, reposts, replies, author profile. Free sentiment per post, posts linking to a domain, replies under each post, only-new monitoring. Typical run: 30 posts in about 5 seconds. Built for AI agents and MCP: flat JSON rows in one call.",
+    "id": "p0fPxoRIMZGnhfKJb",
+    "name": "Reddit Scraper API",
+    "description": "Real-time Reddit API: send one HTTP request with keywords or Reddit links and get posts, comments, communities or user profiles back in seconds. No Reddit API key. Pay per result.",
     "rating": 5,
     "rating_count": 5,
-    "url": "https://apify.com/blueskyscraper/bluesky-scraper?fpr=hs6s8"
+    "url": "https://apify.com/harshmaur/reddit-scraper-api?fpr=hs6s8"
+  },
+  {
+    "id": "Bf6cxDqcG37Ro1BCm",
+    "name": "Reddit Topic Digest",
+    "description": "Type a topic or pick communities. Get the most upvoted Reddit threads of the last day or week, each with a short AI summary of the post and its top replies. A weekly digest for people and AI agents. Pay per thread.",
+    "rating": 4.999999999999999,
+    "rating_count": 5,
+    "url": "https://apify.com/harshmaur/reddit-topic-digest?fpr=hs6s8"
   },
   {
     "id": "4JbROcfPpiqRincIz",
     "name": "Amazon.com Reviews Easy Scraper - from $0.42/1000 rows",
     "description": "No monthly commitment, low memory, browserless, fast solution for scraping Amazon.com reviews. Currently supporting .com amazon site. Enjoy while it works",
-    "rating": 4.272653251049319,
+    "rating": 4.27265325104932,
     "rating_count": 6,
     "url": "https://apify.com/xmiso_scrapers/amazon-com-reviews-easy-scraper-pps?fpr=hs6s8"
   },
@@ -1067,7 +1083,7 @@
     "id": "vYhZNvISh70s4czXl",
     "name": "Dataset Query Engine",
     "description": "Use natural language queries to retrieve results from an Apify dataset.  \nThis Actor provides a query engine that loads a dataset, executes SQL queries, and synthesizes results.",
-    "rating": 4.625000000000001,
+    "rating": 4.624999999999999,
     "rating_count": 5,
     "url": "https://apify.com/jiri.spilka/dataset-query-engine?fpr=hs6s8"
   },
@@ -1091,7 +1107,7 @@
     "id": "mhhZLVmMRsMHCO6GR",
     "name": "Alibaba Scraper",
     "description": "Scrape Alibaba.com without a login: product search with price tiers, MOQ and supplier details, full product pages with specifications and variants, supplier lists with ratings and response rate, and buyers' requests for quotation (RFQ). Filters by price, country, Trade Assurance. API ready.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/blueskyscraper/alibaba-scraper?fpr=hs6s8"
   },
@@ -1099,7 +1115,7 @@
     "id": "DfdUgh7nBLKe78irv",
     "name": "Google Events | Scrape Google Events for AI Agents",
     "description": "Google Events API for Claude, ChatGPT, Cursor & other MCP-ready AI agents. Scrape Google Events search results — concerts, conferences, festivals, sports, theater, virtual events — with dates, venues, ticket links & locations. Filter by date, event type, country, language. Pay per page.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/johnvc/google-events-api---access-google-events-data?fpr=hs6s8"
   },
@@ -1107,7 +1123,7 @@
     "id": "UFSUQD7pWNwN3jExC",
     "name": "Complete SEO Audit Tool - Comprehensive Website SEO Analysis",
     "description": "SEO checker, analyzer and website audit tool: crawl a site and get a 0-100 SEO score per page, plus a site audit report. Technical and on-page SEO: meta tags, headings, page speed, Core Web Vitals, Lighthouse accessibility rules, broken links, images, schema markup, with fix hints, in JSON.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/smart-digital/complete-seo-audit-tool?fpr=hs6s8"
   },
@@ -1219,7 +1235,7 @@
     "id": "aPxwjQuMtA8cAfyb4",
     "name": "Arxiv Paper Intelligence",
     "description": "Search and extract ArXiv papers, abstracts, authors, and citations. Track research trends across any scientific field. AI-powered analysis.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 4,
     "url": "https://apify.com/viralanalyzer/arxiv-paper-intelligence?fpr=hs6s8"
   },
@@ -1227,7 +1243,7 @@
     "id": "0un3EtVEh2iGWoJQ8",
     "name": "Stackoverflow Intelligence",
     "description": "Scrape Stack Overflow questions, answers, tags, and user profiles. Analyze developer trends and technology adoption patterns.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 4,
     "url": "https://apify.com/viralanalyzer/stackoverflow-intelligence?fpr=hs6s8"
   },
@@ -1267,7 +1283,7 @@
     "id": "aMgKFivt7rPvytSbm",
     "name": "LinkedIn Profile Scraper — No Cookies",
     "description": "[$3/1K profiles] LinkedIn profiles without login or cookies: name, headline, current title and company, location, about, followers, connections, full experience with dates, education, website, latest posts. Missing and private profiles are free. No account at risk.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/lergassy/linkedin-profile-scraper?fpr=hs6s8"
   },
@@ -1275,7 +1291,7 @@
     "id": "eMVpbaJNU9VzMBGKE",
     "name": "Reddit [Only $0.50💰] Posts | Users | Scraper",
     "description": "Find what people say on Reddit about your brand, product or niche. Paste subreddit, post or profile links, or type keywords, and get posts with whole comment threads, scores and dates. Filters cut the noise, AI flags pain points and buyers, and repeat runs skip old posts. $0.50 per 1,000 rows.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/memo23/reddit-scraper?fpr=hs6s8"
   },
@@ -1283,7 +1299,7 @@
     "id": "SlMO2TlZAI9heF6BN",
     "name": "Instagram Ad Library Scraper — Ads by Keyword or Page",
     "description": "Scrape Instagram-only ads from Meta Ad Library by keyword, Page ID, or URL. No cookies. Apify AI, MCP, and Cursor ready.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/scrapeio/instagram-scraper-premium?fpr=hs6s8"
   },
@@ -1291,7 +1307,7 @@
     "id": "CTS2Fv7KyZuiQeSJ8",
     "name": "Telegram Chat Scraper",
     "description": "Telegram chat scraper for the message history of one public group, forum or channel. Paste its username or t.me link: message rows come oldest first with date and permalink, plus text, sender, views and reactions when shown. A missing chat or empty window gives one billed not_found row.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/agentx/telegram-chat-scraper?fpr=hs6s8"
   },
@@ -1315,7 +1331,7 @@
     "id": "YitQETumd4MTao6LJ",
     "name": "Semrush Scraper — Traffic, Authority, Backlinks & Top Websites",
     "description": "Turn any domain into structured Semrush SEO data — Authority Score, traffic, global/country/category ranks, backlinks, referring domains, top keywords and AI-search traffic. Also: top websites by country + industry, and keyword ideas from any seed. No Semrush seat or API key.",
-    "rating": 3.572951171938973,
+    "rating": 3.572951171938974,
     "rating_count": 5,
     "url": "https://apify.com/memo23/semrush-scraper?fpr=hs6s8"
   },
@@ -1355,23 +1371,15 @@
     "id": "nmdyrR62YooFl1bBS",
     "name": "LinkedIn Hiring Scraper",
     "description": "LinkedIn job scraper for 98 countries, no login or cookies. Search by keyword, city, radius, job type, posting date or remote only for title, company, location and job URL, plus applicant count, seniority level, job function, industry, salary and employer emails when listed.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/agentx/linkedin-hiring-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "kVnWpxsyjycHlEdoj",
-    "name": "National Rail Train Ticket & Connection Scraper",
-    "description": "Scrape live train connections, schedules, ticket prices, transfers, delays, and fares across the UK. Extract structured UK timetable data for travel apps, price monitoring, analytics, and AI agents.",
-    "rating": 5.000000000000001,
-    "rating_count": 3,
-    "url": "https://apify.com/jindrich.bar/national-rail-ticket-scraper?fpr=hs6s8"
   },
   {
     "id": "m22qEjpnfxa4H1ijE",
     "name": "Google Scholar | Research Papers, Citations & Author Profiles",
     "description": "Scrape Google Scholar: search papers, get citations (MLA, APA, BibTeX), author profiles with h-index, an author's publications, per-article citation history and co-author networks. Six modes for lit reviews, bibliometrics and AI agents. Also a Server Actor: GET /search over HTTP.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/johnvc/google-scholar-api?fpr=hs6s8"
   },
@@ -1379,7 +1387,7 @@
     "id": "qpRFnUn4i1fZdbWpe",
     "name": "LinkedIn Job Details Scraper",
     "description": "LinkedIn job details from job URLs or job IDs, no login: title, company, location, full job description, seniority, employment type, industries, applicants count, salary when posted, job poster, Easy Apply or external. One row per job; closed jobs return a free error row.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/blueskyscraper/linkedin-job-details-scraper?fpr=hs6s8"
   },
@@ -1387,7 +1395,7 @@
     "id": "UCzjtW1W8P8hKvP7V",
     "name": "Nexus-IQ: Enterprise-Grade Competitive Intelligence",
     "description": "Extract competitive intelligence and sentiment analysis from 16 sources using AI-powered hierarchical summarization.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/rexreus/Nexus-IQ?fpr=hs6s8"
   },
@@ -1395,7 +1403,7 @@
     "id": "kXhw4Xmi6UeTpGQAd",
     "name": "Immowelt Property Scraper",
     "description": "Unlock the German real estate market with this powerful tool. Effortlessly extract detailed listings for apartments, houses, and commercial properties from Immowelt. Perfect for market analysis, investment research, and competitive intelligence. Get accurate property data fast.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/shahidirfan/immowelt-property-scraper?fpr=hs6s8"
   },
@@ -1419,7 +1427,7 @@
     "id": "hNMSbfakJ5TWqJx3M",
     "name": "Krisha.kz Kazakhstan Real Estate Listings",
     "description": "Scrape Krisha.kz apartments and houses for sale or rent in Almaty, Astana, Shymkent or any Kazakhstan city: price in KZT, rooms, m², district and street, photo and listing URL. No login.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/zinin/krisha-kz?fpr=hs6s8"
   },
@@ -1440,18 +1448,10 @@
     "url": "https://apify.com/finmap/bitcoin-price?fpr=hs6s8"
   },
   {
-    "id": "yLaC0EoNjyMptfasp",
-    "name": "Threads User Posts Scraper API",
-    "description": "Collect public Threads posts from user profiles without login. Save post text, media URLs, engagement metrics, public view counts when available, hashtags, mentions, timestamps, and profile details for social listening, research, and monitoring.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/futurizerush/threads-user-posts-scraper-api?fpr=hs6s8"
-  },
-  {
     "id": "iWMmk7PNpSkZm81iW",
     "name": "Google Maps Review Classifier — complaints & replies · $0.5/1k",
     "description": "Google Maps reviews toolkit by LeoWorks — review analysis: complaints, praise, sentiment, reply queue. For leads use leoworks/google-maps-lead-qualifier. places = Maps URLs/IDs or names + location; datasetId = reviews. ~25 s/place, ~$1.10/1,000 (compass billed to you).",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/leoworks/google-maps-review-classifier?fpr=hs6s8"
   },
@@ -1488,14 +1488,6 @@
     "url": "https://apify.com/memo23/youtube-transcript-scraper?fpr=hs6s8"
   },
   {
-    "id": "6XfL2S4MSZXs7BKhO",
-    "name": "AI Model Comparison",
-    "description": "Compare responses from multiple AI models side by side and let AI analyze them to deliver the single best answer.",
-    "rating": 4.999999999999999,
-    "rating_count": 3,
-    "url": "https://apify.com/onescales/ai-model-comparison?fpr=hs6s8"
-  },
-  {
     "id": "aZu13c67xOK3O4boq",
     "name": "Dubai Real Estate Data Scraper",
     "description": "Bayut scraper and UAE property data API for Dubai and Abu Dhabi. Search for-sale and for-rent residential and commercial listings; return price, rent frequency, bedrooms, bathrooms, area in sqft, price per sqft, furnishing, completion status, permit number, photos and agency contacts.",
@@ -1507,7 +1499,7 @@
     "id": "8oY7W212BtWdduVBp",
     "name": "Email Finder API",
     "description": "Find work e-mail addresses from a person's name and their company or domain: the address, its layout, a confidence level, the evidence behind it and the mail provider. Export scraped data, run the scraper via API, schedule and monitor runs, or integrate with other tools or AI workflows.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/lergassy/email-finder-api?fpr=hs6s8"
   },
@@ -1515,7 +1507,7 @@
     "id": "WTktWf5RMdQbgg6d0",
     "name": "Google News Scraper · Full Article Bodies + Entities",
     "description": "Scrape Google News with full publisher article bodies, not just snippets. Decodes the CBM redirect to the publisher page, extracts Article JSON-LD (title, body, author, image, keywords), and runs entity extraction (orgs/tickers/locations). 4 input kinds. Flat per-article billing. Pure HTTP",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/memo23/google-news-scraper?fpr=hs6s8"
   },
@@ -1523,7 +1515,7 @@
     "id": "W2tevPiLZeuTLtcG7",
     "name": "TikTok Transcript",
     "description": "TikTok transcript extractor that transcribes the spoken audio, so it works on videos without captions or subtitles. Paste one link for the full script and timestamped segments in the detected language, with optional translation into 133 languages, plus caption, creator, views, likes and shares.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/agentx/tiktok-transcript?fpr=hs6s8"
   },
@@ -1539,7 +1531,7 @@
     "id": "WNUjlCROzqWUGQgfR",
     "name": "Eventbrite Scraper — Event & Organizer Data",
     "description": "Efficiently scrape and extract Eventbrite event data for market research, lead generation, and event aggregation. This Eventbrite Scraper provides structured data on event details, organizers, dates, venues, and pricing, with flexible filtering options by country, city, and category.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/aitorsm/eventbrite?fpr=hs6s8"
   },
@@ -1616,14 +1608,6 @@
     "url": "https://apify.com/blueskyscraper/skool-community-scraper?fpr=hs6s8"
   },
   {
-    "id": "gCHgOwrCrCYYOcqia",
-    "name": "YouTube Market Intelligence",
-    "description": "YouTube channel email finder by keyword. Search videos by relevance, views, rating or date and get each channel's name, handle, URL, subscribers, country, joined date, external links and emails found in public channel or video descriptions, plus video title, views, likes and comments when shown.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/agentx/youtube-market-intelligence?fpr=hs6s8"
-  },
-  {
     "id": "EnGTepJdNsPBRqwJV",
     "name": "LinkedIn Profile Email Finder",
     "description": "Find verified work e-mails on LinkedIn, no login or cookies: paste profile URLs or a CSV export, or search people by company, job title and location and get their e-mails in the same run. Every address is SMTP mailbox-checked: no verified mailbox, no e-mail charge. Full profile in each row.",
@@ -1638,14 +1622,6 @@
     "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/blueskyscraper/skool-posts-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "CV8JKMosNLDGqWjQo",
-    "name": "Tiktok Comment Scraper",
-    "description": "Collect comments and replies from public TikTok posts in a clean, ready-to-use dataset. Supports video posts, photo posts, multiple URLs per run, and short links.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/futurizerush/tiktok-comment-scraper?fpr=hs6s8"
   },
   {
     "id": "yURFFnfXvesWFFG26",
@@ -1670,14 +1646,6 @@
     "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/blueskyscraper/bluesky-posts-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "YtdmriZfdv1VFrnpF",
-    "name": "Skool Members Scraper",
-    "description": "Export members of any public Skool community without a login: name, bio, location, LinkedIn, Instagram, Facebook, X, YouTube, website, e-mails in the bio, level, points, role and join date. Admins, member search by keyword, only people with links. Optional followers and owned communities.",
-    "rating": 4.999999999999999,
-    "rating_count": 3,
-    "url": "https://apify.com/blueskyscraper/skool-members-scraper?fpr=hs6s8"
   },
   {
     "id": "UaMkJSpiRgiJDWVML",
@@ -1707,17 +1675,9 @@
     "id": "i1wBxAR0BzUdIKEhX",
     "name": "TikTok Video Downloader API",
     "description": "Download watermark-free TikTok videos from individual URLs or entire creator profiles. Supports bulk downloads, profile expansion, and structured TikTok metadata.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/lance_api/tiktok-video-downloader-api?fpr=hs6s8"
-  },
-  {
-    "id": "aKfaAUsqV0gfMim7R",
-    "name": "Chewy Product Reviews Scraper",
-    "description": "Every Chewy review, no CAPTCHA, no scrolling: just a product URL and a dataset.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/captivated_mix/chewy-reviews-scraper?fpr=hs6s8"
   },
   {
     "id": "mSDJZMVKllgbVFiDY",
@@ -1728,18 +1688,10 @@
     "url": "https://apify.com/blueskyscraper/1688-scraper?fpr=hs6s8"
   },
   {
-    "id": "xO9d32iQjbduePxUD",
-    "name": "Indeed Hiring Scraper",
-    "description": "Indeed job scraper for 62 countries, including the US, UK, Canada, India and Germany. Search by keyword, city, radius, job type, posting date or remote only for title, company, location, schedule and apply link, plus base or estimated pay, industry, size, revenue and employer emails when listed.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/agentx/indeed-hiring-scraper?fpr=hs6s8"
-  },
-  {
     "id": "3ncb3IgQJZkERvPIU",
     "name": "Pinterest [Only $1.9💰] PIN | Ideas | Profile | Board | Scraper",
     "description": "Pinterest scraper for keyword search, pins, video pins, boards, profiles, comments, pin.it links, Pinterest Trends, and a scheduled watch for new pins. Images, outbound links, saves, creator stats. JSON or CSV, no login.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 3,
     "url": "https://apify.com/memo23/pinterest-scraper?fpr=hs6s8"
   },
@@ -1750,14 +1702,6 @@
     "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/memo23/wellfound-jobs-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "CruN22zvQ2KMhHsVy",
-    "name": "LinkedIn Job Postings Scraper",
-    "description": "Scrape LinkedIn job postings without login by keyword and location: title, company, location, posting date, seniority, employment type, industries, applicants, salary, full description, job poster and apply type. Filters for date, remote, job type, experience. Export, schedule or call via API.",
-    "rating": 5,
-    "rating_count": 3,
-    "url": "https://apify.com/blueskyscraper/linkedin-job-postings-scraper?fpr=hs6s8"
   },
   {
     "id": "hjewwnFGmbKrwynTr",
@@ -1779,7 +1723,7 @@
     "id": "MN5EqnkUzWk9cyNLq",
     "name": "Reddit Search Scraper - Keyword & Brand Monitoring ($1.5/1k)",
     "description": "Search Reddit by keyword and scrape every matching post, comment, and subreddit. Monitor brand mentions, track topics, and find leads with sort and time-range filters — all of Reddit or one community. No API key, no login. Export CSV/Excel/JSON. From $1.50 per 1,000 results.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/harshmaur/reddit-search-scraper?fpr=hs6s8"
   },
@@ -1790,6 +1734,78 @@
     "rating": 5,
     "rating_count": 3,
     "url": "https://apify.com/blueskyscraper/bluesky-followers-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "kVnWpxsyjycHlEdoj",
+    "name": "National Rail Train Ticket & Connection Scraper",
+    "description": "Scrape live train connections, schedules, ticket prices, transfers, delays, and fares across the UK. Extract structured UK timetable data for travel apps, price monitoring, analytics, and AI agents.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/jindrich.bar/national-rail-ticket-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "yLaC0EoNjyMptfasp",
+    "name": "Threads User Posts Scraper API",
+    "description": "Collect public Threads posts from user profiles without login. Save post text, media URLs, engagement metrics, public view counts when available, hashtags, mentions, timestamps, and profile details for social listening, research, and monitoring.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/futurizerush/threads-user-posts-scraper-api?fpr=hs6s8"
+  },
+  {
+    "id": "6XfL2S4MSZXs7BKhO",
+    "name": "AI Model Comparison",
+    "description": "Compare responses from multiple AI models side by side and let AI analyze them to deliver the single best answer.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/onescales/ai-model-comparison?fpr=hs6s8"
+  },
+  {
+    "id": "gCHgOwrCrCYYOcqia",
+    "name": "YouTube Market Intelligence",
+    "description": "YouTube channel email finder by keyword. Search videos by relevance, views, rating or date and get each channel's name, handle, URL, subscribers, country, joined date, external links and emails found in public channel or video descriptions, plus video title, views, likes and comments when shown.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/agentx/youtube-market-intelligence?fpr=hs6s8"
+  },
+  {
+    "id": "CV8JKMosNLDGqWjQo",
+    "name": "Tiktok Comment Scraper",
+    "description": "Collect comments and replies from public TikTok posts in a clean, ready-to-use dataset. Supports video posts, photo posts, multiple URLs per run, and short links.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/futurizerush/tiktok-comment-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "YtdmriZfdv1VFrnpF",
+    "name": "Skool Members Scraper",
+    "description": "Export members of any public Skool community without a login: name, bio, location, LinkedIn, Instagram, Facebook, X, YouTube, website, e-mails in the bio, level, points, role and join date. Admins, member search by keyword, only people with links. Optional followers and owned communities.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/blueskyscraper/skool-members-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "aKfaAUsqV0gfMim7R",
+    "name": "Chewy Product Reviews Scraper",
+    "description": "Every Chewy review, no CAPTCHA, no scrolling: just a product URL and a dataset.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/captivated_mix/chewy-reviews-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "xO9d32iQjbduePxUD",
+    "name": "Indeed Hiring Scraper",
+    "description": "Indeed job scraper for 62 countries, including the US, UK, Canada, India and Germany. Search by keyword, city, radius, job type, posting date or remote only for title, company, location, schedule and apply link, plus base or estimated pay, industry, size, revenue and employer emails when listed.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/agentx/indeed-hiring-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "CruN22zvQ2KMhHsVy",
+    "name": "LinkedIn Job Postings Scraper",
+    "description": "Scrape LinkedIn job postings without login by keyword and location: title, company, location, posting date, seniority, employment type, industries, applicants, salary, full description, job poster and apply type. Filters for date, remote, job type, experience. Export, schedule or call via API.",
+    "rating": 4.999999999999999,
+    "rating_count": 3,
+    "url": "https://apify.com/blueskyscraper/linkedin-job-postings-scraper?fpr=hs6s8"
   },
   {
     "id": "JH1y3fIzVxmD9OLtP",
@@ -1827,7 +1843,7 @@
     "id": "5xID6Ev2airrYa5vY",
     "name": "YouTube Channel Email Extractor - Extract Creator Contact",
     "description": "YouTube Channel Email Scraper API. Extract business emails, phone numbers & social links\nfrom any YouTube creator. Bulk scraping, real-time results. Built for influencer outreach &\nlead generation.",
-    "rating": 4.750228449737469,
+    "rating": 4.75022844973747,
     "rating_count": 3,
     "url": "https://apify.com/datascoutapi/youtube-channel-email-extractor?fpr=hs6s8"
   },
@@ -1875,7 +1891,7 @@
     "id": "FQgNYzP14lkv7qCeG",
     "name": "Trendyol Scraper Products · Prices · Reviews & Seller Emails",
     "description": "Scrape Trendyol in Turkey and 33 more countries (Germany, Bulgaria, Greece, Romania, Poland, UAE, Saudi Arabia and more): products, prices, specs, reviews, and every seller's contact details (email, address, tax ID) for the main and all other sellers. Goes past the 5,000-result limit.",
-    "rating": 4.361773572122167,
+    "rating": 4.361773572122166,
     "rating_count": 3,
     "url": "https://apify.com/memo23/trendyol-scraper?fpr=hs6s8"
   },
@@ -1883,7 +1899,7 @@
     "id": "2ROTHRYbnplnLOE7O",
     "name": "Local Lead Generation Agent",
     "description": "Find truly local leads by scraping Instagram profiles based on search queries. Extract website links, contact details, emails, social media details. The AI agent matches and scores leads using LLMs via LangChain, explains scoring, and compiles the data into a common dataset for easy access and use.",
-    "rating": 4.330814609396908,
+    "rating": 4.330814609396909,
     "rating_count": 3,
     "url": "https://apify.com/apify/local-lead-generation-agent?fpr=hs6s8"
   },
@@ -1891,7 +1907,7 @@
     "id": "7wZe19XJ4Ldoo0p2C",
     "name": "Psychologytoday Scraper - Therapist, Psychiatrist Leads",
     "description": "Scrape PsychologyToday by state (or all) for therapists, psychiatrists, groups, and treatment-rehab. Returns name, title, address, phone, image, profile URL, locations, insurance/qualifications, specialties, client focus and emails extracted from the therapist’s site.",
-    "rating": 4.189017384454149,
+    "rating": 4.18901738445415,
     "rating_count": 3,
     "url": "https://apify.com/voyn/psychologytoday-scraper-therapist-psychiatrist-leads?fpr=hs6s8"
   },
@@ -1899,7 +1915,7 @@
     "id": "CIHbQb2sgYrumBIIJ",
     "name": "Y Combinator Jobs Scraper",
     "description": "Scrape Y Combinator startup job listings with salary, equity, visa sponsorship, founder data, and full descriptions. Filter by role and location. Job-centric output ready for recruiting, salary benchmarking, and startup research.",
-    "rating": 4.060888923153243,
+    "rating": 4.060888923153244,
     "rating_count": 3,
     "url": "https://apify.com/parsebird/yc-jobs-scraper?fpr=hs6s8"
   },
@@ -1907,7 +1923,7 @@
     "id": "wcdQUjVMgqn8c2fSI",
     "name": "Meta Ad Library Brand/Page Explorer (Premium)",
     "description": "Resolve any brand name to Meta/Facebook Page IDs with category, likes, avatar, verification, and Instagram handles. Feed pageId into Meta, Instagram, or WhatsApp Ad Library scrapers. Apify AI, MCP, Cursor ready.",
-    "rating": 2.168399241134175,
+    "rating": 2.168399241134174,
     "rating_count": 6,
     "url": "https://apify.com/scrapeio/facebook-ad-library-suggestions?fpr=hs6s8"
   },
@@ -1928,10 +1944,82 @@
     "url": "https://apify.com/devanshlive/arxiv-rag-extractor?fpr=hs6s8"
   },
   {
+    "id": "2zr3guTeAkuBJawgC",
+    "name": "X (Twitter) Post & Tweet Scraper - MCP & API for AI Agents, LLM",
+    "description": "Scrape X (Twitter) tweets and posts by keyword, hashtag, profile, list, URL or thread for OSINT and research. No X API key. JSON or CSV with text, author, engagement and media. $0.49 per 1,000 tweets, $0.46 with a Store discount; $0 for empty results. API and MCP. Unofficial, not affiliated with X.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/codeperfection/x-twitter-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "6ZoJABsTpj0fBWCE1",
+    "name": "Louisiana Contractor Leads Scraper (LSLBC) — with Emails",
+    "description": "Scrape license-verified contractor leads from Louisiana's LSLBC registry — company, license number, class, status, expiry, address, phone, and the contractor's own email published on the board record. Commercial, residential, home-improvement & mold. Full-state sweep or targeted search.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/memo23/louisiana-contractor-leads-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "EbbXL5TyTCy7vmDOi",
+    "name": "Threads Monitor",
+    "description": "Social listening tool for Meta Threads: monitor accounts, brands, competitors and hashtags and get only the posts you were not given before: author, text, time, likes, replies, reposts, views, media, links, mentions. Schedule runs, export the data, or integrate with other tools or AI workflows.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/lergassy/threads-monitor?fpr=hs6s8"
+  },
+  {
+    "id": "1zcjkO8dWZyZJeUDQ",
+    "name": "AI Document Assistant",
+    "description": "This actor analyzes uploaded documents using AI to extract and process information. It helps businesses quickly get answers from their documents and automate decision-making.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/devninja/ai-document-assistant?fpr=hs6s8"
+  },
+  {
+    "id": "NdRvVOvxh5hciKhfC",
+    "name": "LinkedIn Posts Scraper — Latest Posts",
+    "description": "LinkedIn posts scraper for company posts and profile posts by URL, no login or cookies: post text, date, likes, comment count, images, video, documents, hashtags, reposts, author and followers, plus articles and top comments of single posts. Built for scheduled monitoring.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/lergassy/linkedin-posts-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "kUdYbqWb337ZQExKw",
+    "name": "Bluesky Comments Scraper",
+    "description": "Scrape every reply under a Bluesky post — the whole comment tree with depth and parent, text, author, date, likes, images and links — plus the posts that quote it. Paste post URLs; big threads are opened branch by branch. Export JSON, CSV or Excel. No login, no API key.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/blueskyscraper/bluesky-comments-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "voJr59DfGCJigfewO",
+    "name": "Sreality Scraper · Czech Republic Real Estate Listings",
+    "description": "Scrape Sreality.cz, the Czech Republic's #1 property portal. Any sale or rent search URL returns price, Kč/m², disposition, address, GPS, photos and agency; deep mode adds the seller's phone and email. Or get Czech real-estate offices and brokers with email, mobile and IČO by region or city.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/memo23/sreality-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "MdCnYilhVu0miZEnq",
+    "name": "TripAdvisor Reviews [Only $0.45💰] Scraper",
+    "description": "TripAdvisor reviews, place data & hotel prices at $0.45/1k, 4x below the leader. Hotels, restaurants, attractions, tours & cruises: search a city or paste URLs or IDs. Filter reviews by rating, language & date, hotels by stars & price. Original text, Q&A, only new reviews. JSON, CSV.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/memo23/tripadvisor-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "A2kXKBteDaITbXxSE",
+    "name": "Crunchbase Company Scraper [$8💰] — Clean Structured Data",
+    "description": "Crunchbase four ways: live company scrape with no setup, the Instant Database of 300K+ profiles served in seconds, 19,000+ VC firms with contacts at no surcharge, and Crunchbase News articles that name the companies they cover. Funding Monitor returns only NEW rounds per run. $8/1k.",
+    "rating": 5.000000000000001,
+    "rating_count": 2,
+    "url": "https://apify.com/memo23/crunchbase-scraper?fpr=hs6s8"
+  },
+  {
     "id": "zgB00zL1fK8KCHZyU",
     "name": "Coupang Scraper — Products, Prices, Ratings by Keyword",
     "description": "Structured Coupang (쿠팡) product data for pricing, research or AI agents. Any Korean or English keyword or search URL returns name, KRW price, discount %, rating, review count, Rocket badge, rank, image and URL, about 60 products per search. Korean residential proxies built in, JSON or CSV.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/memo23/coupang-scraper?fpr=hs6s8"
   },
@@ -1939,7 +2027,7 @@
     "id": "r4PJ7ngsq4fPfaS8U",
     "name": "Domain.com.au Real Estate Agencies Scraper 🏢📊 - Cheap",
     "description": "🔍 Easily gather real estate Agencies data from Domain.com.au 🔓 — including thousands of Agencies from across Australia. Filter by location and collect detailed information about real estate agents.\nNo proxy required 🚫 — perfect for market research, lead generation and performance benchmarking.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/scrapestorm/domain-com-au-real-estate-agencies-scraper---cheap?fpr=hs6s8"
   },
@@ -1947,23 +2035,15 @@
     "id": "xbOf9rsHauiojAdnH",
     "name": "🌸 Tweets / X - Scraper",
     "description": "Extract anything from X (Twitter) with speed and precision. This smart scraper auto-detects what to collect—tweets, profiles, users, lists, or media—and delivers clean, structured data instantly. Just enter usernames, URLs, or keywords and let automation do the rest.",
-    "rating": 5.000000000000001,
-    "rating_count": 2,
-    "url": "https://apify.com/mikolabs/x-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "2zr3guTeAkuBJawgC",
-    "name": "X (Twitter) Post & Tweet Scraper - MCP & API for AI Agents, LLM",
-    "description": "Scrape X (Twitter) tweets and posts by keyword, hashtag, profile, list, URL or thread for OSINT and research. No X API key. JSON or CSV with text, author, engagement and media. $0.49 per 1,000 tweets, $0.46 with a Store discount; $0 for empty results. API and MCP. Unofficial, not affiliated with X.",
     "rating": 5,
     "rating_count": 2,
-    "url": "https://apify.com/codeperfection/x-twitter-scraper?fpr=hs6s8"
+    "url": "https://apify.com/mikolabs/x-scraper?fpr=hs6s8"
   },
   {
     "id": "n7ppgtM2MF7vWvKad",
     "name": "Threads Video Downloader",
     "description": "Extract video and image links from public Threads posts. Paste up to 20 post URLs, collect media URLs and post details, and export structured results. No login required.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/futurizerush/threads-video-downloader?fpr=hs6s8"
   },
@@ -1987,7 +2067,7 @@
     "id": "2iAIqeBWFNo2izOlT",
     "name": "Skyscanner.com scraper",
     "description": "💰$1 per 1000 results, unlimited extraction. Skyscanner Flight Scraper API — itineraries, fares, schedules & routes by flights URL or search filters. One-way, round-trip & multi-city. 180+ fields per itinerary: legs, segments, carriers, stops, layovers, Best/Cheapest/Fastest tags.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/memo23/skyscanner-scraper?fpr=hs6s8"
   },
@@ -1995,17 +2075,9 @@
     "id": "TkfI14JjZfdfldhzV",
     "name": "Facebook Search Scraper — People, Pages, Posts & More",
     "description": "The most complete Facebook search: people, pages, places, events, posts, videos and top — in one actor, no login and no cookies. Get names, URLs, profile pictures, verified badges, event dates, and post text with authors. Auto-paginates across results. Export to JSON, CSV or Excel.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/memo23/facebook-search-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "6ZoJABsTpj0fBWCE1",
-    "name": "Louisiana Contractor Leads Scraper (LSLBC) — with Emails",
-    "description": "Scrape license-verified contractor leads from Louisiana's LSLBC registry — company, license number, class, status, expiry, address, phone, and the contractor's own email published on the board record. Commercial, residential, home-improvement & mold. Full-state sweep or targeted search.",
-    "rating": 4.999999999999999,
-    "rating_count": 2,
-    "url": "https://apify.com/memo23/louisiana-contractor-leads-scraper?fpr=hs6s8"
   },
   {
     "id": "noFTmmLJUfOoK2NHI",
@@ -2035,7 +2107,7 @@
     "id": "NbbMqX8cLRCeA2OND",
     "name": "Pinterest Scraper",
     "description": "Pinterest scraper: search by keyword or scrape boards, profiles and pin URLs. Title, description, full-size image, outbound link, pin date, board and pinner. No login. Typical run: a 30-pin search in about 10 seconds. Example input: {\"searchQueries\":[\"kitchen ideas\"],\"maxPinsPerSource\":30}",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/lergassy/pinterest-scraper?fpr=hs6s8"
   },
@@ -2043,7 +2115,7 @@
     "id": "IfOPZdDKYdZj7E1A7",
     "name": "All Jobs Scraper",
     "description": "All-in-one job scraper that aggregates 26+ job boards. Indeed, Adzuna, USAJobs, Reed, Remotive, and more into one de-duplicated feed by keyword. Get title, company, salary, location, remote status, and posting date, ready for JSON, CSV, Excel, or API/webhook delivery into Notion, Slack, or Airtable.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/techforce.global/all-jobs-scraper?fpr=hs6s8"
   },
@@ -2128,14 +2200,6 @@
     "url": "https://apify.com/techforce.global/eventbrite-scraper?fpr=hs6s8"
   },
   {
-    "id": "EbbXL5TyTCy7vmDOi",
-    "name": "Threads Monitor",
-    "description": "Social listening tool for Meta Threads: monitor accounts, brands, competitors and hashtags and get only the posts you were not given before: author, text, time, likes, replies, reposts, views, media, links, mentions. Schedule runs, export the data, or integrate with other tools or AI workflows.",
-    "rating": 5,
-    "rating_count": 2,
-    "url": "https://apify.com/lergassy/threads-monitor?fpr=hs6s8"
-  },
-  {
     "id": "cGd3r3oHGAf1lCzlH",
     "name": "AI Newsletter Agent",
     "description": "An intelligent agent that automatically generates curated newsletters on any topic by collecting and aggregating content from multiple sources.",
@@ -2155,7 +2219,7 @@
     "id": "656fu8VtfBmTeBrgv",
     "name": "Wikipedia Article and Table Data Extractor",
     "description": "Extract English Wikipedia article text and wikitable data into one attributed JSON record, with HTML revision evidence and explicit free truncation notices.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/zinin/wikipedia-article-table-extractor?fpr=hs6s8"
   },
@@ -2163,7 +2227,7 @@
     "id": "AjjUEa1Sy1Si9duN3",
     "name": "Bilibili Video Scraper",
     "description": "Scrape Bilibili video data by URL or BV ID: title, views, likes, coins, favorites, shares, danmaku and comment counts, engagement rate, duration, tags, category, parts, publication date and uploader. Plus the Popular list and category rankings. No login, no cookies.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/bilibili-video-scraper?fpr=hs6s8"
   },
@@ -2171,23 +2235,15 @@
     "id": "L36Ve66T7GZQr48P9",
     "name": "Bilibili Scraper",
     "description": "Scrape Bilibili without a login: video stats (views, likes, coins, favorites, shares, danmaku), keyword search, uploader profiles with followers and all their videos, danmaku bullet comments with timestamps, top comments with replies, and trending lists. Speech-to-text without subtitles.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/bilibili-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "1zcjkO8dWZyZJeUDQ",
-    "name": "AI Document Assistant",
-    "description": "This actor analyzes uploaded documents using AI to extract and process information. It helps businesses quickly get answers from their documents and automate decision-making.",
-    "rating": 5,
-    "rating_count": 2,
-    "url": "https://apify.com/devninja/ai-document-assistant?fpr=hs6s8"
   },
   {
     "id": "cRpVzUjw5vs3wFVWa",
     "name": "Tiktok Url Expander",
     "description": "Follows redirects for one or many shortened TikTok (or any) URLs and returns the final resolved URL plus redirect chain.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/trinityhades/tiktok-url-expander?fpr=hs6s8"
   },
@@ -2198,14 +2254,6 @@
     "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/zinin/public-google-sheets-to-json?fpr=hs6s8"
-  },
-  {
-    "id": "NdRvVOvxh5hciKhfC",
-    "name": "LinkedIn Posts Scraper — Latest Posts",
-    "description": "LinkedIn posts scraper for company posts and profile posts by URL, no login or cookies: post text, date, likes, comment count, images, video, documents, hashtags, reposts, author and followers, plus articles and top comments of single posts. Built for scheduled monitoring.",
-    "rating": 5,
-    "rating_count": 2,
-    "url": "https://apify.com/lergassy/linkedin-posts-scraper?fpr=hs6s8"
   },
   {
     "id": "L8FMdiKphUOJMx9vp",
@@ -2219,7 +2267,7 @@
     "id": "wqcApjVGdOlaDv7ql",
     "name": "Rappi Restaurants & Stores Scraper",
     "description": "Scrapes restaurant and store listings from Rappi across 9 Latin American countries. Returns each listing as a flat row with name, rating, delivery details, and metadata. Filter by store type, Prime status, or free delivery.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/parseforge/rappi-scraper?fpr=hs6s8"
   },
@@ -2235,7 +2283,7 @@
     "id": "KfqWQR1vdE6drJ8WV",
     "name": "WebMD Doctor Scraper 🩺👨‍⚕️ - Faster & Cheaper",
     "description": "Gather WebMD doctor profiles by keywords 🩺. Access detailed profiles with names, specialties, reviews, locations 📍, photos 🖼️, appointment URLs 📅, and more. Ideal for analyzing healthcare, researching doctors, and collecting data for medical projects 📊. Perfect for professionals & enthusiasts.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/scrapestorm/webmd-doctor-scraper---faster-cheaper?fpr=hs6s8"
   },
@@ -2243,7 +2291,7 @@
     "id": "Wz9s3tYh16Pk8oqP4",
     "name": "Bilibili Search Scraper",
     "description": "Search Bilibili videos by keyword in Chinese or English: title, views, danmaku, comments, favorites, duration, publication date, tags, category and uploader, up to 1,000 per keyword. Sort by best match, views, newest, danmaku or favorites; filter by length and date.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/bilibili-search-scraper?fpr=hs6s8"
   },
@@ -2251,7 +2299,7 @@
     "id": "7nieHMujfaxjibhvi",
     "name": "LinkedIn Company Jobs Scraper",
     "description": "Scrape all open LinkedIn jobs of any company without login: paste a company URL, ID or name and get every job with title, location, posting date, seniority, employment type, applicants, salary and full description. Track hiring at competitors, clients or prospects; schedule for new jobs only.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/linkedin-company-jobs-scraper?fpr=hs6s8"
   },
@@ -2267,7 +2315,7 @@
     "id": "QFOBo7Mdjyt1fRbLB",
     "name": "Alibaba Supplier Scraper",
     "description": "Find Alibaba suppliers and manufacturers for any product, fastest responders first: country, years, badges, rating, response rate, orders, staff, factory size and contact link. Buyer reviews with buyer country. Only-new mode returns suppliers not seen in earlier runs.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/alibaba-supplier-scraper?fpr=hs6s8"
   },
@@ -2283,17 +2331,9 @@
     "id": "IKmmC6DR4mXenMzjn",
     "name": "1688 Products Scraper",
     "description": "Scrape 1688 search results by keyword in English or Chinese: English title, price in CNY and USD, MOQ tiers, units sold, repeat-buyer rate, the supplier with years, province and audit badges. Skip sponsored listings; monitoring returns only new products since last run.",
-    "rating": 5.000000000000001,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/blueskyscraper/1688-products-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "kUdYbqWb337ZQExKw",
-    "name": "Bluesky Comments Scraper",
-    "description": "Scrape every reply under a Bluesky post — the whole comment tree with depth and parent, text, author, date, likes, images and links — plus the posts that quote it. Paste post URLs; big threads are opened branch by branch. Export JSON, CSV or Excel. No login, no API key.",
-    "rating": 5,
-    "rating_count": 2,
-    "url": "https://apify.com/blueskyscraper/bluesky-comments-scraper?fpr=hs6s8"
   },
   {
     "id": "VDomxt0zSakAhxtdU",
@@ -2307,7 +2347,7 @@
     "id": "Apf6XnL8UgxgVqMUL",
     "name": "🚗 Cars.com Scraper: VIN, Price History, Dealer Data, Specs",
     "description": "Scrape Cars.com listings with VIN, price and price history, mileage, specs, photo gallery, EV battery health and dealer phones by department. Or switch to dealer list mode: every US Cars.com dealership with emails, phones, website, address, hours and rating, filtered by state, ZIP or brand.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/memo23/cars-scraper?fpr=hs6s8"
   },
@@ -2347,7 +2387,7 @@
     "id": "7TU8FpT0XXh3lg4hw",
     "name": "Sports Betting Odds API",
     "description": "Sports betting odds API: moneyline, spread and total per book — Pinnacle with the risk limit it accepts, DraftKings, Kalshi — plus arbitrage, value bets, opening lines, futures, player props from DraftKings, PrizePicks and Underdog. NFL, NBA, MLB, NHL, soccer, UFC. No API key.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/lergassy/sports-odds-api?fpr=hs6s8"
   },
@@ -2363,7 +2403,7 @@
     "id": "kye49HZog2eZrks6C",
     "name": "S3 to Markdown",
     "description": "Transform S3 documents into perfect AI training data! Converts PDFs, Word, Excel, images, audio to clean Markdown that LLMs love. Uses Microsoft's markitdown engine. Ideal for RAG systems, AI agents, and machine learning pipelines.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/consummate_hickory/s3FileToMarkdown?fpr=hs6s8"
   },
@@ -2379,7 +2419,7 @@
     "id": "4itLUnTdm8ZIxSDdF",
     "name": "PChome 爬蟲｜商品、價格、庫存一鍵下載（免 API）",
     "description": "PChome 爬蟲，免登入、免 token 抓 PChome 24h 商品：關鍵字搜尋列表與商品詳情，含標題、價格、原價、庫存、評分與圖片，輸出 JSON／CSV／Excel。支援批量關鍵字與商品 ID／網址，電商比價、選品、庫存監控必備。",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/claude_code_reviewer/pchome-scraper?fpr=hs6s8"
   },
@@ -2387,7 +2427,7 @@
     "id": "ZSO5876GsNKty2wdE",
     "name": "Flight Price Tracker — fares, price level & history",
     "description": "[$0.20/1K rows] Track flight prices on many routes in one run: a list of routes and dates in, one summary row per route out with the lowest fare, Googles low/typical/high verdict, typical price band and 60 days of price history. Schedule daily, alert on a drop. No run fee, no search fee.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/lergassy/flight-price-tracker?fpr=hs6s8"
   },
@@ -2435,7 +2475,7 @@
     "id": "MSkWeQkEEwfEbafH7",
     "name": "Email Finder & Verifier — Bulk Company & Domain Email Lookup",
     "description": "Find emails from a name + company domain, a LinkedIn profile, or a whole company, in bulk. Pick the decision-makers you want (founder, CEO, VP) and get names, titles, phones and B2B emails ranked by confidence. An optional SMTP check confirms the inbox exists. Pay only for verified contacts.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/memo23/email-finder?fpr=hs6s8"
   },
@@ -2472,14 +2512,6 @@
     "url": "https://apify.com/memo23/marktplaats-nl-scraper?fpr=hs6s8"
   },
   {
-    "id": "voJr59DfGCJigfewO",
-    "name": "Sreality Scraper · Czech Republic Real Estate Listings",
-    "description": "Scrape Sreality.cz, the Czech Republic's #1 property portal. Any sale or rent search URL returns price, Kč/m², disposition, address, GPS, photos and agency; deep mode adds the seller's phone and email. Or get Czech real-estate offices and brokers with email, mobile and IČO by region or city.",
-    "rating": 4.999999999999999,
-    "rating_count": 2,
-    "url": "https://apify.com/memo23/sreality-scraper?fpr=hs6s8"
-  },
-  {
     "id": "sIBIai9fLSlcPafvn",
     "name": "LinkedIn Posts Scraper [$1.5💰 No Cookies] Profiles + Companies",
     "description": "[Only $0.99💰]  Track any LinkedIn creator or company's posts — no login, no cookies. Get text, author, reactions with types, comment counts and media, plus a unique 0–100 engagement-quality score and a monitoring mode that returns only new posts on a schedule. Profiles, companies, post URLs",
@@ -2491,17 +2523,9 @@
     "id": "JqKyB0jFjeUQLFQeG",
     "name": "Ecommerce · Universal",
     "description": "The last ecommerce scraper you'll need. Our AI analyzes any store, builds a custom crawler, and delivers rich product data in a consistent schema.",
-    "rating": 5.000000000000001,
-    "rating_count": 2,
-    "url": "https://apify.com/extralt/ecommerce-universal?fpr=hs6s8"
-  },
-  {
-    "id": "MdCnYilhVu0miZEnq",
-    "name": "TripAdvisor Reviews [Only $0.45💰] Scraper",
-    "description": "TripAdvisor reviews, place data & hotel prices at $0.45/1k, 4x below the leader. Hotels, restaurants, attractions, tours & cruises: search a city or paste URLs or IDs. Filter reviews by rating, language & date, hotels by stars & price. Original text, Q&A, only new reviews. JSON, CSV.",
     "rating": 5,
     "rating_count": 2,
-    "url": "https://apify.com/memo23/tripadvisor-scraper?fpr=hs6s8"
+    "url": "https://apify.com/extralt/ecommerce-universal?fpr=hs6s8"
   },
   {
     "id": "FMMQhre381zsR66eM",
@@ -2515,7 +2539,7 @@
     "id": "USBmMumzMEx2eKaXn",
     "name": "YouTube Playlist Transcript Downloader ⚡ Bulk Extractor",
     "description": "Download every transcript from any YouTube playlist. Pass playlist URLs or IDs; get subtitles as plain text or timestamped segments, plus title, duration and view count per video, as JSON or CSV. Built for courses, tutorials and conference tracks. No API key.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/cleanfeed/youtube-playlist-transcript-downloader?fpr=hs6s8"
   },
@@ -2531,7 +2555,7 @@
     "id": "jSqkPD04NCwMZO4Uk",
     "name": "Glassdoor Hiring Scraper",
     "description": "Glassdoor.com job scraper for 23 countries, including the US, UK, India, Canada and Germany. Search by keyword, city, job type and posting date for title, company, location and apply link, plus pay estimate, company rating, revenue, founding year, easy apply and employer emails when listed.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/agentx/glassdoor-hiring-scraper?fpr=hs6s8"
   },
@@ -2547,7 +2571,7 @@
     "id": "pT9FBhNLFPWn3vwiM",
     "name": "Threads Profile API",
     "description": "One Threads username in, one row out: followers, name, bio, bio links, website, e-mails and phones from the bio, verification, linked Instagram and the latest post. Built for one call per account, from an agent, n8n or code.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/lergassy/threads-profile-api?fpr=hs6s8"
   },
@@ -2587,7 +2611,7 @@
     "id": "cMkA8rHY6QY2sba7K",
     "name": "Acquire.com Scraper",
     "description": "Extract public startup listings from Acquire.com—get financial performance, customer metrics, company overviews, and acquisition details. Ideal for acquirers, investors, analysts, and market researchers seeking structured acquisition marketplace insights.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/lexis-solutions/acquire-scraper?fpr=hs6s8"
   },
@@ -2595,7 +2619,7 @@
     "id": "NtjgBdDOC4WB772mx",
     "name": "France Travail Scraper",
     "description": "Extract job listings from France Travail—France’s official employment service—collect titles, locations, contract types, salaries, skills, and posting dates. Ideal for labor market research, recruitment intelligence, and job aggregation. Fast, structured, and customizable.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/lexis-solutions/france-travail-scraper?fpr=hs6s8"
   },
@@ -2603,7 +2627,7 @@
     "id": "tnzogqcBWKsc0NF8E",
     "name": "Github Issue Auto Fixer",
     "description": "Github Issue Auto Fixer is an AI-powered GitHub assistant that automatically scans your repo, detects issues, and fixes them. It creates a new branch, submits a pull request, comments on the issue, and emails you for review — keeping your code clean and up to date effortlessly.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/glitch/github-issue-auto-fixer?fpr=hs6s8"
   },
@@ -2635,7 +2659,7 @@
     "id": "WSCroeyd3cXfoJi6e",
     "name": "Article Extractor & News Scraper",
     "description": "Extract articles from any news site, blog, or webpage. Get title, full text, author, date, images & metadata using 7 extraction engines (Newspaper4k, Trafilatura, Goose3). Anti-bot bypass, proxy rotation, automatic fallback. Perfect for news monitoring, NLP datasets & content aggregation.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/web.harvester/article-extractor-news-scraper?fpr=hs6s8"
   },
@@ -2688,14 +2712,6 @@
     "url": "https://apify.com/memo23/teamblind-scraper?fpr=hs6s8"
   },
   {
-    "id": "A2kXKBteDaITbXxSE",
-    "name": "Crunchbase Company Scraper [$8💰] — Clean Structured Data",
-    "description": "Crunchbase four ways: live company scrape with no setup, the Instant Database of 300K+ profiles served in seconds, 19,000+ VC firms with contacts at no surcharge, and Crunchbase News articles that name the companies they cover. Funding Monitor returns only NEW rounds per run. $8/1k.",
-    "rating": 5.000000000000001,
-    "rating_count": 2,
-    "url": "https://apify.com/memo23/crunchbase-scraper?fpr=hs6s8"
-  },
-  {
     "id": "bwrTs2ExDctA9v3es",
     "name": "Smart Apify Actor Scraper (+70 Fields + Actor Quality Metrics)",
     "description": "Scrapes Apify Store actor listings by search term, category, pricing model, or maintainer. Returns each actor as a flat row with title, description, pricing, stats, and optional quality scores.",
@@ -2707,7 +2723,7 @@
     "id": "MpxqZgN453dgtbKIA",
     "name": "Remote Jobs Aggregator — 6 Boards [/w EMAILS💰]",
     "description": "One run = 2,000–3,000 unique live remote jobs from 7 boards — RemoteOK full-depth, WeWorkRemotely, Remotive, Himalayas, Jobicy, Arbeitnow, Relomote — deduplicated into one dataset with salary, geo eligibility, opt-in employer emails and relocation/visa jobs. $1.99/1K jobs. JSON or CSV.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/memo23/remote-jobs-aggregator?fpr=hs6s8"
   },
@@ -2747,7 +2763,7 @@
     "id": "rRpb4dNd8kvxrOmRT",
     "name": "YouTube Transcript Downloader ⚡ Bulk Scraper, No API Key",
     "description": "Download YouTube transcripts, subtitles and captions in bulk. Pass video URLs or IDs; get plain text, timestamped segments, video title, channel, duration and view count as JSON or CSV. No YouTube API key, no quota, no cap. Failed videos say why and are never charged.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/cleanfeed/youtube-transcript-downloader?fpr=hs6s8"
   },
@@ -2827,7 +2843,7 @@
     "id": "xOJWqAsrhwCKaxHj1",
     "name": "LinkedIn Jobs Scraper ⚡ No Login & Fast Data Export",
     "description": "Scrape LinkedIn job listings fast and without login! Extract job title, company, location, posting date, and more. Use filters for experience, work type, and date. Export results easily in CSV, JSON, or Excel. Perfect for recruiters, HR teams, and job seekers.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 2,
     "url": "https://apify.com/mr.data_scientist/linkedin-jobs-scraper?fpr=hs6s8"
   },
@@ -2859,7 +2875,7 @@
     "id": "iGVDpFk5uXMf0V9D4",
     "name": "New Job Posts Finder",
     "description": "Pulls every fresher and entry-level tech job posted in the last 24 hours across Naukri, Indeed, LinkedIn, Internshala, Foundit, and Hirist into one clean, structured list. Set your role and location, run it once, and get everything worth applying to — no account needed, no manual searching.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/spartany/new-job-posts-finder?fpr=hs6s8"
   },
@@ -3035,7 +3051,7 @@
     "id": "8Uw6bgZkBV2Cf7aKi",
     "name": "Google Ads Transparency Center Scraper: Ads and Impressions",
     "description": "See every ad a competitor runs on Google. Search by domain or advertiser ID and export image, HTML5, video, search and Shopping ads with dates and impressions per country. Filter by platform, format, date and several countries, and monitor only new ads on a schedule. No login.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/oski/google-ads-transparency-scraper?fpr=hs6s8"
   },
@@ -3043,7 +3059,7 @@
     "id": "H8w0BMb4f2ccjOmPy",
     "name": "UK Decision Maker Finder: Directors and Owners from Domains",
     "description": "Turn UK company websites into named decision makers from the official Companies House register: current directors with roles and start dates, owners with their share of the company, status, industry code and registered address, plus contacts published on the site. No guessed emails.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 2,
     "url": "https://apify.com/oski/uk-decision-maker-finder?fpr=hs6s8"
   },
@@ -3059,7 +3075,7 @@
     "id": "BaqXIaZJmLiNpqL1G",
     "name": "Reddit Subreddit Database — Audience Finder & Targeting Data",
     "description": "Reddit subreddit database — search or browse communities with subscriber counts, categories and descriptions, straight from Reddit's advertiser targeting catalogue. Plus geo, interest, device and carrier reference lists. No login or token. JSON/CSV.",
-    "rating": 4.949240652568616,
+    "rating": 4.949240652568615,
     "rating_count": 2,
     "url": "https://apify.com/memo23/reddit-subreddit-db-scraper?fpr=hs6s8"
   },
@@ -3091,7 +3107,7 @@
     "id": "SrIfcdrKs6VJr7M8W",
     "name": "Y Combinator jobs & companies scraper",
     "description": "💰 $1/1K One actor for Y Combinator jobs (Work at a Startup) and companies (Startup Directory). Paste any YC URL — auto-routed — or use filters. Companies in ~2 s per 100, clean schema. Optional founder enrichment: LinkedIn/Twitter URLs, company socials, open jobs. Full batch history to 2005.",
-    "rating": 4.617392818562494,
+    "rating": 4.617392818562495,
     "rating_count": 2,
     "url": "https://apify.com/memo23/y-combinator-scraper?fpr=hs6s8"
   },
@@ -3099,7 +3115,7 @@
     "id": "boM8VQ2kWWXeqAv4M",
     "name": "Meta Threads 爬蟲 - 用戶貼文和標籤搜尋",
     "description": "依關鍵字搜尋近期 Meta Threads 公開貼文、收集公開個人檔案中可取得的貼文、依關鍵字尋找相關帳號，或貼上貼文連結儲存那則貼文與作者的串文。免登入。可匯出貼文、公開可取得的觀看指標、媒體、互動指標與帳號資料。",
-    "rating": 4.578073401002398,
+    "rating": 4.578073401002397,
     "rating_count": 2,
     "url": "https://apify.com/futurizerush/meta-threads-scraper-zh-tw?fpr=hs6s8"
   },
@@ -3155,7 +3171,7 @@
     "id": "YK9EsWtqBMkqDk6qP",
     "name": "TikTok Scraper: Profiles, Videos, Hashtags, Search & Comments",
     "description": "One actor for TikTok instead of seven. Pick a mode and pass a list: accounts and their posts, a single post in full detail, a hashtag's video feed, keyword search, a video's comments with replies, or account discovery by keyword. Video rows share one shape across every mode. No login, no cookies.",
-    "rating": 4.443377362429858,
+    "rating": 4.443377362429859,
     "rating_count": 2,
     "url": "https://apify.com/memo23/tiktok-scraper?fpr=hs6s8"
   },
@@ -3163,7 +3179,7 @@
     "id": "Gk4FRje3i5ekYsQAe",
     "name": "Instagram Profile Scraper",
     "description": "Scrape all Instagram profile info. Just add one or more Instagram usernames and extract number of followers & follows, URLs, bio, posts, likes, counts, related profiles, captions, highlight reels. Export scraped data, run the scraper via API, schedule and monitor runs or integrate with other tools.",
-    "rating": 2.523699376595892,
+    "rating": 2.523699376595893,
     "rating_count": 4,
     "url": "https://apify.com/rakser/instagram-profile-scraper?fpr=hs6s8"
   },
@@ -3571,7 +3587,7 @@
     "id": "k9TtKdq0MQthBnja1",
     "name": "Best Actor Finder",
     "description": "Finds and tests the best actors for a specific task.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/pranavpatel/best-actor-finder?fpr=hs6s8"
   },
@@ -3619,7 +3635,7 @@
     "id": "DLYKCdjJ3xNRcMP2A",
     "name": "Boamp.fr Scraper",
     "description": "Effortlessly extract BOAMP.fr tender notices with normalized metadata for market intelligence, sales enablement, compliance, and data aggregation. Auto-detect URLs, smart pagination, and API-ready output for fast and reliable procurement analytics.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/lexis-solutions/boamp-fr-scraper?fpr=hs6s8"
   },
@@ -3651,7 +3667,7 @@
     "id": "6Bhm8NpruvgD2fJY1",
     "name": "HouseSigma Agents Scraper - Cheap 🔎🇨🇦👨‍💼🏠",
     "description": "Looking to collect real estate agent data from HouseSigma.ca ? 👨‍💼🔎🇨🇦\n\nWith this scraper you can extract detailed agent information including name, designation, province, profile URL, avatar, languages, homes sold, top cities & much more\n\nPerfect for lead generation & real estate datasets 📊",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/scrapestorm/housesigma-agents-scraper---cheap?fpr=hs6s8"
   },
@@ -3699,7 +3715,7 @@
     "id": "fNknf1Siz0ecCkjQe",
     "name": "NOS News Netherlands",
     "description": "The NOS News Scraper extracts news articles from NOS.nl, the Dutch public news broadcaster in the Netherlands. Scrape title, summary, date, URL and full text. Collect Dutch news content for analysis or archiving. \n\nDutch, Nederland, Holland, Nieuws, Nederlandse Omroep Stichting.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/harvestedge/nos-news-netherlands?fpr=hs6s8"
   },
@@ -3771,7 +3787,7 @@
     "id": "g9v7zFYcqKOI7nJOh",
     "name": "REMAX Real Estate Agents Scraper - Cheap 🏡👨‍💼",
     "description": "🔵 Easily collect property listings from RE/MAX\n\nProvide one or multiple search URLs and instantly extract key data: 🆔 Listing ID, 💲 Price, 🏠 Full Address, 🔗 Listing URL & more\n\nPerfect for CMAs, tracking listings, monitoring price changes, and staying ahead of the market 🚀📊",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/scrapestorm/remax-real-estate-agents-scraper---cheap?fpr=hs6s8"
   },
@@ -3787,7 +3803,7 @@
     "id": "X7v1vNq6LwGaTYtw9",
     "name": "ChunkHive - Advanced Code Chunker",
     "description": "Transform Git repositories and code files into structured, semantic chunks for AI training. AST-first parsing preserves module→class→function relationships with byte-level precision for RAG, embeddings, and agentic AI systems.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/agentahmed/chunkhive---advanced-code-chunker?fpr=hs6s8"
   },
@@ -3923,7 +3939,7 @@
     "id": "fWLQaf8ErfPKv53ac",
     "name": "Business Profile Enricher",
     "description": "Extract emails, phone numbers, owner names, services, and 15+ data points from any business website using AI. Works on any site — WordPress, Wix, Squarespace, custom builds. Feed it URLs directly or enrich a Google Maps Scraper dataset.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/menus-r-us/business-profile-enricher?fpr=hs6s8"
   },
@@ -3963,7 +3979,7 @@
     "id": "bJ7z3FxW8X6s0jqqZ",
     "name": "Dasoertliche.de Scraper",
     "description": "Extract comprehensive business listings from DasÖrtliche.de—including emails, business details, categories, ratings, and reviews. Perfect for lead generation, market research, and competitive analysis across Germany with this fast, easy-to-use Apify actor.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/lexis-solutions/dasoertliche-de-scraper?fpr=hs6s8"
   },
@@ -4195,7 +4211,7 @@
     "id": "Iei3c51WbI7eKwgSg",
     "name": "Example MCP Server",
     "description": "This is an example MCP Server Actor written in Typescript.\n\nIt doesn't do much; it just reads two numbers from its input, sums them, and pushes the result to the Actor's default dataset.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/apify/example-mcp-server?fpr=hs6s8"
   },
@@ -4227,7 +4243,7 @@
     "id": "AKfw6QNqW42TGCb3i",
     "name": "Auctions Yahoo Keyword Script",
     "description": "Scrape live auction listings from Yahoo Auctions Japan using keywords, capturing title, price, shipping, bids, time left, and images in structured JSON. Ideal for resellers, market researchers, and e-commerce analysts to track trends, monitor competitors, and automate auction data collection.",
-    "rating": 5.000000000000001,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/hello.datawizards/auctions-yahoo-keyword-script?fpr=hs6s8"
   },
@@ -4835,7 +4851,7 @@
     "id": "X7zcewkCUr93h8BVa",
     "name": "🌍 Remote Jobs Scraper — 6 Boards, Salaries USD",
     "description": "Scrape remote jobs from six public boards — WeWorkRemotely, RemoteOK, Remotive, Jobicy, Himalayas, Arbeitnow — plus 582 company career pages on Greenhouse and Ashby that no other remote-jobs scraper reads. One schema, every salary in USD per year, equity flagged. No API keys.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/iettiu/remote-jobs-scraper?fpr=hs6s8"
   },
@@ -4843,7 +4859,7 @@
     "id": "L6Ksm070bYMfKGcnH",
     "name": "🌐 Google News Scraper — Publishers, Real URLs",
     "description": "Search world news across Google News and top publisher feeds in one run. Every competitor reads one source; this merges Google News, BBC, NYT, Guardian and your own RSS into one schema — with real decoded article URLs and cross-source dedupe. No API keys.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/iettiu/news-aggregator?fpr=hs6s8"
   },
@@ -5355,7 +5371,7 @@
     "id": "DILG6P5rKhAKw7ZRa",
     "name": "Avvo.com lawyer directory scraper",
     "description": "💰$1 per 1,000 results – No limits. Turn Avvo.com into a structured US-attorney dataset. Pull name, firm, phone, full address with real coordinates, practice areas, languages, credentials, awards, hourly rate, and star ratings from any listing or attorney URL. JSON or CSV out, billed per result.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/memo23/avvo-scraper?fpr=hs6s8"
   },
@@ -5387,7 +5403,7 @@
     "id": "coaJxqdjTcvvUcNL1",
     "name": "Thisisl Reviews Spider",
     "description": "Thisisl Reviews Spider scrapes customer reviews from multiple URLs, extracting ratings, comments, and dates into structured JSON. Perfect for market research and sentiment analysis, it delivers high accuracy, scalability, and seamless Apify integration with robust error handling.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/getdataforme/thisisl-reviews-spider?fpr=hs6s8"
   },
@@ -5395,7 +5411,7 @@
     "id": "bk1kc8xzAkYKwXkNe",
     "name": "Menards Profile Scraper",
     "description": "Extract detailed product data from Menards.com effortlessly, including names, prices, descriptions, images, and availability. Ideal for market research, price monitoring, and competitive intelligence....",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/getdataforme/menards-profile-scraper?fpr=hs6s8"
   },
@@ -5403,7 +5419,7 @@
     "id": "6HZQ0H2hIbLiLO4O1",
     "name": "PsychologyToday.com Search and Details scraper",
     "description": "Scrape PsychologyToday by state, city or direct profile URL for therapists, psychiatrists, groups and treatment-rehab. Returns name, credentials, bio, address, phone, image, specialties, expertise, types of therapy, insurance carriers, license, client focus and nearby areas.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/memo23/psychologytoday-scraper?fpr=hs6s8"
   },
@@ -5411,7 +5427,7 @@
     "id": "W3VjMWsRA7DuyiGpF",
     "name": "Altassian Tools Info Parser Spider",
     "description": "The Altassian Tools Info Parser Spider efficiently extracts comprehensive data from Atlassian Marketplace listings, capturing details like product names, descriptions, pricing, and vendor information....",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/getdataforme/altassian-tools-info-parser-spider?fpr=hs6s8"
   },
@@ -5419,7 +5435,7 @@
     "id": "octykdMCvsfXz8dJP",
     "name": "Community First Yorkshire Jobs Scraper",
     "description": "Scrape jobs and other portfolio content from communityfirstyorkshire.org.uk via WP-JSON portfolio CPT. Filter by taxonomy (default jobs ≈ 6 vacancies). Title, full HTML, location, apply email/URL, best-effort closing date + salary regex. JSON or CSV out.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/memo23/cfy-scraper?fpr=hs6s8"
   },
@@ -5427,7 +5443,7 @@
     "id": "SBTQqx5CkQmFZI0Wp",
     "name": "Feedaty Reviews Scraper",
     "description": "Scrape merchant reviews from Feedaty.com, the Italian e-commerce review platform — full review text, star rating, date and language, plus each shop's average rating and total review count. Paste any Feedaty merchant URL or a bare domain. Pay per result; JSON, CSV or Excel.",
-    "rating": 5,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/memo23/feedaty-reviews-scraper?fpr=hs6s8"
   },
@@ -5443,7 +5459,7 @@
     "id": "Mu6ThWT2zEfog44th",
     "name": "novaResearch : Deep Scholar Gap Finder with AI insights",
     "description": "A Python-based scholar research tool which helps in identifying potential gaps post deep research & analysis within existing released research papers.From scholarly sources, rank papers, analyze trends, & identify evidence-backed research gaps.\n-Research trends \n-Identified Gaps & future directions_",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/abhish1ek/nova-research-deep-scholar?fpr=hs6s8"
   },
@@ -5451,7 +5467,7 @@
     "id": "BZZyt1WXCozwCccFE",
     "name": "Domain.com.au Agents Scraper - Low-cost💲🔥🇦🇺👤",
     "description": "Scrape real estate agent profiles from Domain.com.au 🔍🏡 across Australia. Extract agent names, agencies, locations, profile details, listings, and more using location-based filters. Ideal for lead generation, market research, agent benchmarking, CRM enrichment, and real estate intelligence 📊🚀",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/delectable_incubator/domain-com-au-agents-scraper-low-cost?fpr=hs6s8"
   },
@@ -5523,7 +5539,7 @@
     "id": "OROr4NCWqGZcsPkkd",
     "name": "WeWorkRemotely Jobs Scraper [Only $0.99💰]",
     "description": "Scrape WeWorkRemotely remote jobs with full descriptions included — no per-detail surcharge. Title, company, salary, employment type, eligible-countries list (200+ per job), external apply URL, optional employer emails. $0.99 per 1,000 rows. Auto-routes any WWR URL. JSON or CSV.",
-    "rating": 4.999999999999999,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/memo23/weworkremotely-jobs-scraper?fpr=hs6s8"
   },
@@ -5539,7 +5555,7 @@
     "id": "RJFqA5shoot8chgeP",
     "name": "Jobstreet & JobsDB Jobs Scraper · SE-Asia Salary & Filters",
     "description": "Scrape Jobstreet & JobsDB jobs across SE-Asia (MY, PH, SG, ID, VN, TH, HK). Paste any keyword/location search URL — returns title, company, location, salary, classification, work type, listing date, teaser & apply link as clean JSON/CSV. Pure HTTP, no browser",
-    "rating": 5.000000000000001,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/memo23/jobstreet-scraper?fpr=hs6s8"
   },
@@ -5547,7 +5563,7 @@
     "id": "jRSGlUA4pM3xTL21B",
     "name": "Rozee.pk Job Scraper — Jobs, Salaries, Skills & Companies",
     "description": "Scrape Rozee.pk job listings — pure HTTP, no browser. Search by keyword + city or paste direct job URLs. Each job: title, full description, company, city, salary (PKR), experience, education, career level, skills, category & apply URL. JSON/CSV.",
-    "rating": 4.999999999999999,
+    "rating": 5.000000000000001,
     "rating_count": 1,
     "url": "https://apify.com/memo23/rozee-scraper?fpr=hs6s8"
   },
@@ -5579,7 +5595,7 @@
     "id": "qtsTulpEBIjd3wcLg",
     "name": "Threads Replies Scraper — Conversations & Comments",
     "description": "Not just replies under a post: get the replies a Threads account wrote and what it reposted. Each reply comes with the post it answered; post URLs work too. Text, author, time, engagement, media, links and reply context on each row. No login, no browser.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/lergassy/threads-replies-scraper?fpr=hs6s8"
   },
@@ -5731,7 +5747,7 @@
     "id": "bt6fiYnxZ2nn9La0s",
     "name": "Otodom Scraper · Polish Property Listings & Agents · $2/1k",
     "description": "Scrape otodom.pl listings for sale or rent by search URL or by city with filters: address, price, price/m², rooms, GPS, photos, the agent's mobile and the agency phone. Or switch the output to agencies or agents: Poland's real-estate offices and agents with phone, email and website.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/memo23/otodom-scraper?fpr=hs6s8"
   },
@@ -5875,7 +5891,7 @@
     "id": "pFvwS2nmdgGaIH1nX",
     "name": "EasyJet Scraper — Flight Fares, Times & Seats",
     "description": "[Only $2/1K]  Scrape EasyJet flights by route and flexible date window — one-way or round-trip. Every flight is a row: fare + all fare families, flight number, exact departure & arrival times, duration, seats left, and a booking link. Filter by max price, sort by cheapest. JSON or CSV.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/memo23/easyjet-scraper?fpr=hs6s8"
   },
@@ -5899,7 +5915,7 @@
     "id": "XQQnXXM6JvLxxbxpH",
     "name": "Google Hotels Scraper & API - Prices, Deals & Insights",
     "description": "Scrape Google Hotels by destination, dates and guest country: nightly and total prices, ratings and coordinates. Optional details add every OTA rate with its booking link, room rates with cancellation and breakfast, price insights and review summary. CSV, JSON or API.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/surefeed/google-hotels-scraper?fpr=hs6s8"
   },
@@ -6043,7 +6059,7 @@
     "id": "cnM4zsSIs4xhDJo3O",
     "name": "Naukri Job Scraper",
     "description": "Scrape any job role from Naukri.com across any Indian city. Get title, company, salary, experience, and direct job links.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/scrapemaster_in/apify-actor?fpr=hs6s8"
   },
@@ -6139,7 +6155,7 @@
     "id": "m3TrKzGS2a7i3gzga",
     "name": "Amazon Review Classifier — complaints & returns · $0.5/1k",
     "description": "Amazon review analysis: complaints, return reasons, praise, sentiment. products = ASINs/URLs (collected by junglee, billed to you ~$6/1k; Free plan 10 reviews/run; ~$6.5/1k all-in), or datasetId from any scraper, or texts. For AliExpress use leoworks/aliexpress-reviews-classifier.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/leoworks/amazon-review-classifier?fpr=hs6s8"
   },
@@ -6235,7 +6251,7 @@
     "id": "fTnf1OW7qJWcE9WSg",
     "name": "UK Planning Applications Scraper: Building Leads by Postcode",
     "description": "Find new UK planning applications by postcode radius, council or map area. Address, description, type, status, dates, coordinates and the trades each job implies, from 400+ planning authorities, updated daily. Ready-made leads for builders, roofers and installers.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/oski/uk-planning-applications-scraper?fpr=hs6s8"
   },
@@ -6243,7 +6259,7 @@
     "id": "bOgw7IX7WfJw4nL75",
     "name": "Facebook Ad Library Scraper: Meta Ads, Creatives and Dates",
     "description": "Export ads from the Meta Ad Library for Facebook and Instagram. Search by keyword, Ad Library link or advertiser Page ID and filter by country, active status, ad type and media type. Get copy, media, call to action, landing URL and run dates. For competitor research and creative swipe files.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/oski/facebook-ad-library-scraper?fpr=hs6s8"
   },
@@ -6251,7 +6267,7 @@
     "id": "EydawCMLv3W3qiOzd",
     "name": "Website Contact Finder: Emails, Phones and Socials by Domain",
     "description": "Paste a list of company websites and get their contact details: emails (including hidden ones), phone numbers in international format, social profiles, postal address and contact form link. You pay only for websites where a contact is found.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/oski/website-contact-finder?fpr=hs6s8"
   },
@@ -6259,7 +6275,7 @@
     "id": "4xKVbJYrLj3feVE6B",
     "name": "Telegram Channel Scraper: Posts, Views and Media, No Login",
     "description": "Export posts from any public Telegram channel with no login, phone number or API key. Give it channel names, @handles or t.me links and filter by date. Get text, dates, view counts, links, forwards, media and subscriber counts. For channel monitoring, news tracking and AI summaries.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/oski/telegram-channel-scraper?fpr=hs6s8"
   },
@@ -6267,7 +6283,7 @@
     "id": "zerDYz3X0g4Y355s6",
     "name": "LinkedIn Jobs Scraper: Jobs, Salaries and Descriptions",
     "description": "Export LinkedIn job listings by keyword and location, or paste a LinkedIn jobs search link: title, company, salary range, full description, seniority, job type, applicants and posted date. Filter by date, remote and experience. No login. For recruiters and job market research.",
-    "rating": 5,
+    "rating": 4.999999999999999,
     "rating_count": 1,
     "url": "https://apify.com/oski/linkedin-jobs-scraper?fpr=hs6s8"
   },
@@ -6275,7 +6291,7 @@
     "id": "KzsWmdVn1lan25m6a",
     "name": "Cheapest Flights Scraper — Trip.com Split Plane Tickets",
     "description": "Finds cheaper flights by pricing a trip two ways on Trip.com: as one ticket, and as two tickets split at a hub (TPE→HKG→PRG). Returns the cheapest of each with total and per-ticket prices, every leg's flights and times, stopover hours, and self-transfer flags. USD by default; $3 per 1,000 results.",
-    "rating": 4.999999999999999,
+    "rating": 5,
     "rating_count": 1,
     "url": "https://apify.com/instinctive_headphone/cheapest-plane-tickets-scraper?fpr=hs6s8"
   },
@@ -6432,10 +6448,50 @@
     "url": "https://apify.com/laptime/website-content-crawler?fpr=hs6s8"
   },
   {
+    "id": "iXrkB13XLHtw1WQYX",
+    "name": "Instagram Hashtag Scraper: Reels, Views & Dates, $1.20/1K",
+    "description": "Instagram hashtag reels with view counts: 1,000 reels cost $0.19, no login, no start fee. Views on 20 of 20 reels in our 18 Nov 2026 test. Enter hashtags or keywords: top reels with views (plays), likes, comments, date, caption, hashtags and creator. Date window, min views or likes, only-new.",
+    "rating": 5,
+    "rating_count": 1,
+    "url": "https://apify.com/laptime/instagram-hashtag-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "qlkVbPbNswZbxe0cp",
+    "name": "TikTok Profile Scraper: Videos, Followers & Stats, $0.15/1K",
+    "description": "$0.15/1K videos, $0.50/1K profiles, no start fee, no login. TikTok usernames or links in, every public video with plays, likes, comments, shares, saves, date, caption, hashtags and sound out, plus exact followers, bio link and e-mail. Date windows, most viewed, only-new monitoring.",
+    "rating": 5,
+    "rating_count": 1,
+    "url": "https://apify.com/laptime/tiktok-profile-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "nNasrzpJakpJbP14V",
+    "name": "Facebook Video Search: Videos & Reels by Keyword, $1.99/1K",
+    "description": "$1.99 per 1,000 videos, no start fee, no login. 10 videos in about 10 seconds on Apify (3 Dec 2026). Search Facebook videos and reels by keyword: exact views and plays, reactions by type, comments, upload time, duration, channel and thumbnail. Top or latest, date window, min views, only reels.",
+    "rating": 5,
+    "rating_count": 1,
+    "url": "https://apify.com/laptime/facebook-video-search-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "Vz28FN8XXxb3vkPqX",
+    "name": "Taobao Scraper: Products, Prices & Sellers, $0.29/1K",
+    "description": "Taobao and Tmall search in English or Chinese, no login: 1,000 products cost $0.29, no start fee. 500 products in 16 s (3 Dec 2026). Keywords, shop, category and product links: title, price in CNY and USD, 30-day sales, shop, image. Seller scores, ships-from, English titles, price tracking.",
+    "rating": 5,
+    "rating_count": 1,
+    "url": "https://apify.com/laptime/taobao-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "9JUmJ9aIPKdBSMqHt",
+    "name": "Facebook Posts Scraper: Pages & Profiles, $0.99/1K",
+    "description": "$0.99 per 1,000 posts, no start fee, no login. 10 posts in about 9 seconds on Apify (3 Dec 2026). Public Facebook Page and profile posts: exact reactions by type, comments, shares, video views, text, links, photos, top comment, Page followers. Date window, type and keyword filters, only-new.",
+    "rating": 5,
+    "rating_count": 1,
+    "url": "https://apify.com/laptime/facebook-posts-scraper?fpr=hs6s8"
+  },
+  {
     "id": "lMdYYV23WdnyG0cAu",
     "name": "Parsera",
     "description": "Extract data from any website using just a URL and column descriptions",
-    "rating": 2.021276595744681,
+    "rating": 2.02127659574468,
     "rating_count": 3,
     "url": "https://apify.com/parsera-labs/parsera?fpr=hs6s8"
   },
@@ -38946,7 +39002,7 @@
   {
     "id": "GGMedoF7YqIPxyfap",
     "name": "Competitor Keywords Scraper — Ranked Keywords of Any Domain",
-    "description": "Ranked keywords of any domain or page on Google — position, ranking URL, search volume, CPC, keyword difficulty, search intent and estimated traffic, in 94 countries. Apify free plan: one domain per 24 hours. From $1.50 per 1,000 keywords plus a $0.03 lookup per domain; no rankings, no charge.",
+    "description": "Competitor keywords: the ranked keywords of any domain or page on Google — position, URL, search volume, CPC, keyword difficulty, intent and traffic, in 94 countries. Apify free plan: one domain per 24 hours. From $1.50 per 1,000 keywords plus a $0.03 lookup per domain; no rankings, no charge.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/steadyfetch/competitor-keywords-scraper?fpr=hs6s8"
@@ -40522,7 +40578,7 @@
   {
     "id": "fEBnL9mUQr81TGuh4",
     "name": "IIMJobs Jobs Scraper – MBA, Finance & Management Jobs India",
-    "description": "Scrape IIMJobs jobs in India: MBA, finance, consulting, CA/CFA and management roles by keyword, city, experience and date, or export the whole board (~170 jobs a day). Full description, salary (LPA), skills, applicants, AmbitionBox rating. Only-new mode for daily feeds. No login. From $2/1K jobs.",
+    "description": "Scrape IIMJobs jobs in India: MBA, finance, consulting, CA/CFA and management roles by keyword, city, experience and date, or export the whole board (~170 jobs a day). Full description, salary (LPA), skills, applicants, AmbitionBox rating. Only-new mode for daily feeds. No login. $5 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/iimjobs-jobs-scraper?fpr=hs6s8"
@@ -40594,7 +40650,7 @@
   {
     "id": "ADeJJ5VJCcUqYI87X",
     "name": "Oracle Jobs Scraper – Oracle HCM & Recruiting Cloud Career Site",
-    "description": "Oracle jobs from any Oracle Recruiting Cloud (Oracle Fusion HCM) career site, e.g. JPMorgan Chase, Marriott or Oracle, as JSON: title, locations, posted date, job function/family, full description, qualifications, apply URL. Paste a careers URL; keyword, location, 7/30-day filters. From $2/1K jobs.",
+    "description": "Oracle jobs from any Oracle Recruiting Cloud (Oracle Fusion HCM) career site, e.g. JPMorgan Chase, Marriott or Oracle, as JSON: title, locations, posted date, job function/family, full description, qualifications, apply URL. Paste a careers URL; keyword, location, 7/30-day filters. $5 per 1K jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/oracle-hcm-jobs-scraper?fpr=hs6s8"
@@ -41778,7 +41834,7 @@
   {
     "id": "GMe0nzJEhMj9PV8Mb",
     "name": "Instahyre Jobs Scraper | India Tech Jobs API with Descriptions",
-    "description": "$0.80 per 1,000 jobs, full description included | Scrape Instahyre India tech and startup jobs by skill, city, experience, company and company size, or export all ~12,700 open jobs. Only-new mode + skipJobIds for daily schedules. JSON API, no login, no proxy.",
+    "description": "Scrape Instahyre tech jobs in India: software and startup jobs by skill, city, experience, company and company size, or all ~12,700 open jobs with the full description. Only-new mode + skipJobIds for daily schedules. JSON API, no login, no proxy. $0.80 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/instahyre-jobs-scraper?fpr=hs6s8"
@@ -43370,7 +43426,7 @@
   {
     "id": "q1hOetk2h2sebleR2",
     "name": "Shine Jobs Scraper | Shine.com India Jobs API with Salaries",
-    "description": "$0.80 per 1,000 jobs, description included | Scrape Shine.com India jobs by keyword and city: full description, salary range, experience, skills, industry, function, posting and expiry dates. Experience and date filters, only-new mode for schedules. No login.",
+    "description": "Scrape Shine.com jobs in India by keyword and city: full description, salary range, experience, skills, industry, function, posting and expiry dates. Experience and date filters, only-new mode for daily schedules. No login. $0.80 per 1,000 jobs, description included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/shine-jobs-scraper?fpr=hs6s8"
@@ -43530,7 +43586,7 @@
   {
     "id": "B2p841zTWw3MlLWxy",
     "name": "Apna Jobs Scraper | India Jobs API (apna.co) with Salaries",
-    "description": "$0.80 per 1,000 jobs, description included | Scrape Apna (apna.co) India jobs by keyword, city, department, work mode, shift and education, or export the whole board (76,000+ jobs). Salary, area, experience, openings. Only-new mode. No login, no proxy.",
+    "description": "Scrape Apna (apna.co) jobs in India by keyword, city and department: work from home jobs, part time jobs, night shift, 10th or 12th pass and graduate roles, or the whole board (76,000+ jobs). Salary, area, experience, openings, description. Only-new mode. No login. $0.80 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/apna-jobs-scraper?fpr=hs6s8"
@@ -43554,7 +43610,7 @@
   {
     "id": "0wDRCeV4Gd3JjMGFC",
     "name": "Remote Jobs Scraper — Remote OK Listings, Salary Filter, Links",
-    "description": "100 Remote OK jobs (2026-12-03) in the published Remote OK snapshot (2026-12-03; Remote OK). Remote OK feed only; separate from ATS index. $0.001/job returned; start extra; usage included; failed results uncharged.",
+    "description": "100 Remote OK jobs (2026-12-04) in the published Remote OK snapshot (2026-12-04; Remote OK). Remote OK feed only; separate from ATS index. $0.001/job returned; start extra; usage included; failed results uncharged.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/hermeskd/remote-jobs?fpr=hs6s8"
@@ -44706,7 +44762,7 @@
   {
     "id": "xwVW54YeKxvNMEmaW",
     "name": "WorkIndia Jobs Scraper | India Jobs with Salary (workindia.in)",
-    "description": "$0.80 per 1,000 jobs | Scrape WorkIndia (workindia.in) jobs: title, employer, city, locality, PIN, monthly salary range, education, gender preference, work arrangement, category, skills, posting date, full description. Delivery, sales, telecaller, office jobs. Only-new mode. No login.",
+    "description": "Scrape WorkIndia (workindia.in) jobs in India: delivery, sales, telecaller and office jobs by city and category. Employer, locality, PIN, monthly salary range, education, work arrangement, skills, posting date, full description. Only-new mode. No login. $0.80 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/workindia-jobs-scraper?fpr=hs6s8"
@@ -45266,7 +45322,7 @@
   {
     "id": "3UpZjg2ohiuXiVqsk",
     "name": "Cutshort Jobs Scraper | India Tech & Startup Jobs (cutshort.io)",
-    "description": "$0.80 per 1,000 jobs | Scrape Cutshort (cutshort.io) startup and tech jobs: title, company profile, locations, remote policy, skills, experience range, salary range, posting date, full description. Filter by skill, city, keyword, remote, experience, salary, date. Only-new mode. No login.",
+    "description": "Scrape Cutshort (cutshort.io) startup jobs and tech jobs in India, remote jobs included: title, company profile, locations, remote policy, skills, experience and salary range, posting date, full description. Filter by skill, city, keyword, experience, salary. Only-new mode. $0.80 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/cutshort-jobs-scraper?fpr=hs6s8"
@@ -46698,7 +46754,7 @@
   {
     "id": "DOYOSKHQvhLynNBd7",
     "name": "Naukri Jobs Scraper – India Jobs API with Salary (LPA)",
-    "description": "$0.80 per 1,000 jobs, full details included | Naukri.com jobs by keyword, city, experience and date, or every new job on the board (~12,000 a day). Salary in LPA, skills, applicants, views, AmbitionBox rating, description. Only-new mode for daily feeds. No login, no proxy.",
+    "description": "Scrape Naukri jobs in India by keyword, city, experience, work mode (remote, hybrid, office) and date, or every new job on Naukri.com (~12,000 a day). Salary in LPA, skills, applicants, views, AmbitionBox rating, full description. Only-new mode for daily feeds. No login. $0.80 per 1,000 jobs.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_daemon/naukri-jobs-scraper?fpr=hs6s8"
@@ -47698,7 +47754,7 @@
   {
     "id": "jQQUCBbKu1CdpydRg",
     "name": "Website to Markdown Crawler: URL to Markdown for LLM & RAG",
-    "description": "Crawl a website or a list of URLs and get clean Markdown of the main content, with token counts. For LLM and RAG pipelines.",
+    "description": "Convert web pages to clean Markdown for LLMs, RAG and AI agents. Paste URLs or crawl a site, get the main content as Markdown with word counts and token estimates. Strips menus, footers and cookie banners. $1.20 per 1,000 pages, no start fee.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/johto.data/url-to-markdown?fpr=hs6s8"
@@ -53624,14 +53680,6 @@
     "url": "https://apify.com/corridordata/saas-pricing-page-structured-extractor?fpr=hs6s8"
   },
   {
-    "id": "p0fPxoRIMZGnhfKJb",
-    "name": "Reddit Scraper API",
-    "description": "Real-time Reddit API: send one HTTP request with keywords or Reddit links and get posts, comments, communities or user profiles back in seconds. No Reddit API key. Pay per result.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/harshmaur/reddit-scraper-api?fpr=hs6s8"
-  },
-  {
     "id": "o6jE4zQAHs4sWwBLA",
     "name": "Partiful MCP Server for Claude, ChatGPT and AI agents",
     "description": "Connect Partiful to Claude Code, ChatGPT, Cursor and any AI agent. Partiful MCP server, no API key from Partiful needed.",
@@ -54610,7 +54658,7 @@
   {
     "id": "hJEnrpwrHuqE1jp9E",
     "name": "Remote Jobs Aggregator: 6 Boards + Only New Jobs",
-    "description": "$0.1/1K jobs | Remote and work-from-home jobs from 6 boards in one run: Himalayas, Jobgether, Dynamite Jobs, RemoteOK, Remotive and We Work Remotely. 100,000+ postings from the last 30 days, up to 3,000 per run. No login or API key.",
+    "description": "$0.99/1K jobs | Remote and work-from-home jobs from 6 boards in one run: Himalayas, Jobgether, Dynamite Jobs, RemoteOK, Remotive and We Work Remotely. 100,000+ postings from the last 30 days, up to 3,000 per run. No login or API key.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/nomad-agent/remote-boards-scraper?fpr=hs6s8"
@@ -56046,14 +56094,6 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/laptime/reddit-search-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "Bf6cxDqcG37Ro1BCm",
-    "name": "Reddit Topic Digest",
-    "description": "Type a topic or pick communities. Get the most upvoted Reddit threads of the last day or week, each with a short AI summary of the post and its top replies. A weekly digest for people and AI agents. Pay per thread.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/harshmaur/reddit-topic-digest?fpr=hs6s8"
   },
   {
     "id": "6b5BhhIcWq0Rvzviv",
@@ -58264,14 +58304,6 @@
     "url": "https://apify.com/hexagone-data/careerjunction-scraper?fpr=hs6s8"
   },
   {
-    "id": "iXrkB13XLHtw1WQYX",
-    "name": "Instagram Hashtag Scraper: Reels, Views & Dates, $1.20/1K",
-    "description": "Instagram hashtag reels with view counts: 1,000 reels cost $0.19, no login, no start fee. Views on 20 of 20 reels in our 18 Nov 2026 test. Enter hashtags or keywords: top reels with views (plays), likes, comments, date, caption, hashtags and creator. Date window, min views or likes, only-new.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/laptime/instagram-hashtag-scraper?fpr=hs6s8"
-  },
-  {
     "id": "g0mbgjFgzQLlnNrJD",
     "name": "YouTube Niche & Competitor Scraper: Keywords & Rankings",
     "description": "[$0.8/1K] Audit YouTube search competition for any keyword: top-ranking videos, average views, channel dominance, title SEO patterns, and topic opportunity scores.",
@@ -59322,7 +59354,7 @@
   {
     "id": "cvNetLFFLuAhqiizx",
     "name": "Company Website Contacts: Emails, Phones, Socials",
-    "description": "Email scraper for company websites. Paste websites or domains and get published emails, phone numbers and company social links in one row per site. No employee-name or personal-profile enrichment. $1 per 1,000 pages, no start fee.",
+    "description": "Email scraper and contact extractor for company websites. Paste domains, get published emails, phone numbers and social links (LinkedIn, X, Facebook, Instagram, YouTube, TikTok) in one row per site. Checks /contact and /about first. $1 per 1,000 pages, no start fee.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/johto.data/website-contact-scraper?fpr=hs6s8"
@@ -59538,7 +59570,7 @@
   {
     "id": "rlVjosR0mMUXZb6kP",
     "name": "Token Holder Clusters",
-    "description": "Top holders, linked wallets and holder concentration for Solana, Ethereum and Hyperliquid tokens, with a risk score per token.",
+    "description": "Holder concentration and linked wallets for Solana, Ethereum, Hyperliquid and Bitcoin tokens. One report per token: top holders, exchange-funded clusters, perp whales on Hyperliquid and a 0-100 risk score. $0.015 per report, error rows free.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/johto.data/token-holder-clusters?fpr=hs6s8"
@@ -59570,7 +59602,7 @@
   {
     "id": "DaIFSbdiZp9ayUIhE",
     "name": "Hyperliquid Market Data",
-    "description": "Hyperliquid perpetuals data per coin: OHLCV candles, funding rate history, open interest, mark price and volume.",
+    "description": "Hyperliquid API data per coin: funding rate history, open interest (coins and USD), mark and oracle price, 24h volume and OHLCV candles. JSON for trading bots, funding dashboards, backtests and AI agents via MCP. No start fee.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/johto.data/hyperliquid-market-data?fpr=hs6s8"
@@ -60864,14 +60896,6 @@
     "url": "https://apify.com/adrisin/usaspending-contracts?fpr=hs6s8"
   },
   {
-    "id": "qlkVbPbNswZbxe0cp",
-    "name": "TikTok Profile Scraper: Videos, Followers & Stats, $0.15/1K",
-    "description": "$0.15/1K videos, $0.50/1K profiles, no start fee, no login. TikTok usernames or links in, every public video with plays, likes, comments, shares, saves, date, caption, hashtags and sound out, plus exact followers, bio link and e-mail. Date windows, most viewed, only-new monitoring.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/laptime/tiktok-profile-scraper?fpr=hs6s8"
-  },
-  {
     "id": "oDFtceaBcsSZ1q8IL",
     "name": "Polymarket & Kalshi Live Prediction-Market Odds Standby API",
     "description": "Sub-second Standby REST & /mcp API unifying Polymarket Gamma active markets and Kalshi v2 open contracts with implied probabilities, 24h volume & liquidity.",
@@ -60882,7 +60906,7 @@
   {
     "id": "o6nqERlThMOePWaV0",
     "name": "Shopify Store Leads & WooCommerce Stores List: Emails, Apps",
-    "description": "From $2.50/1K. Shopify store leads plus WooCommerce and Square Online stores: search 1.3M+ ecommerce stores by niche, country, currency and catalogue size, and get emails, phones, Instagram, TikTok, apps, theme and price range read live from each store. Or check and enrich your own domains.",
+    "description": "From $2.50/1K. Shopify store leads plus WooCommerce and Square Online stores: search 1.4M+ ecommerce stores by niche, country, currency and catalogue size, and get emails, phones, Instagram, TikTok, apps, theme and price range read live from each store. Or check and enrich your own domains.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/ocrad/shopify-woocommerce-store-leads?fpr=hs6s8"
@@ -60894,14 +60918,6 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/lagenuina_agency/app-store-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "nNasrzpJakpJbP14V",
-    "name": "Facebook Video Search: Videos & Reels by Keyword, $1.99/1K",
-    "description": "$1.99 per 1,000 videos, no start fee, no login. 10 videos in about 10 seconds on Apify (3 Dec 2026). Search Facebook videos and reels by keyword: exact views and plays, reactions by type, comments, upload time, duration, channel and thumbnail. Top or latest, date window, min views, only reels.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/laptime/facebook-video-search-scraper?fpr=hs6s8"
   },
   {
     "id": "gBvFq1wIBdbUYK1eQ",
@@ -60944,14 +60960,6 @@
     "url": "https://apify.com/steadyfetch/google-scholar-scraper?fpr=hs6s8"
   },
   {
-    "id": "Vz28FN8XXxb3vkPqX",
-    "name": "Taobao Scraper: Products, Prices & Sellers, $0.29/1K",
-    "description": "Taobao and Tmall search in English or Chinese, no login: 1,000 products cost $0.29, no start fee. 500 products in 16 s (3 Dec 2026). Keywords, shop, category and product links: title, price in CNY and USD, 30-day sales, shop, image. Seller scores, ships-from, English titles, price tracking.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/laptime/taobao-scraper?fpr=hs6s8"
-  },
-  {
     "id": "NgAaOJo8BgoS2WgWe",
     "name": "EU Secondhand Arbitrage · $2.50/1k",
     "description": "$2.50/1k · No proxies · Find cross-border secondhand arbitrage across Wallapop (ES), Kleinanzeigen (DE), Subito (IT), Marktplaats (NL) & Willhaben (AT) with net EUR spread.",
@@ -60970,7 +60978,7 @@
   {
     "id": "IB4v2EFemmiGgghAa",
     "name": "Web Search API for AI Agents – Live Results",
-    "description": "Live web search for agents, RAG and research: send queries, get ranked results with title, URL, domain and snippet as clean JSON, any country and language. Licensed search data, no CAPTCHAs, no blocks, every answer checked against your query. $0.004 per 10-result search, first 10 results free.",
+    "description": "Live web search for agents, RAG and research: send queries, get ranked results with title, URL, domain and snippet as clean JSON, any country and language. Licensed search data, no CAPTCHAs, no blocks, every answer checked against your query. $0.004 per 10-result search, first 3 results free.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/publicrows/web-search-api?fpr=hs6s8"
@@ -60990,14 +60998,6 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/adrisin/gleif-lei-companies?fpr=hs6s8"
-  },
-  {
-    "id": "9JUmJ9aIPKdBSMqHt",
-    "name": "Facebook Posts Scraper: Pages & Profiles, $0.99/1K",
-    "description": "$0.99 per 1,000 posts, no start fee, no login. 10 posts in about 9 seconds on Apify (3 Dec 2026). Public Facebook Page and profile posts: exact reactions by type, comments, shares, video views, text, links, photos, top comment, Page followers. Date window, type and keyword filters, only-new.",
-    "rating": 0,
-    "rating_count": 0,
-    "url": "https://apify.com/laptime/facebook-posts-scraper?fpr=hs6s8"
   },
   {
     "id": "1YAkT0xeH1QNwcgUL",
@@ -61070,5 +61070,125 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/rod_analytics/bulk-llm-runner?fpr=hs6s8"
+  },
+  {
+    "id": "zrWunsGifXOIcLLDh",
+    "name": "Royal Caribbean Cruise Finder",
+    "description": "Search Royal Caribbean's cruise catalog by destination, departure port, ship, sail dates and nights. Get every matching itinerary cheapest first, with ship, ports, sail dates, lowest fare and a booking link.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/bowmark-ai/royal-caribbean-cruise-finder?fpr=hs6s8"
+  },
+  {
+    "id": "oGzgS5LZLZr0hyyfR",
+    "name": "Scraper Finder — which Actor works today for any site",
+    "description": "Any site or data need ('zillow', 'trustpilot reviews', 'workday jobs') → the Actors that work TODAY, ranked by real usage and rating, plus share of broken scrapers, anti-bot protection, AI-bot policy and public APIs. Refreshed daily. Built for AI agents.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/oddlyclever/scraper-reliability-index?fpr=hs6s8"
+  },
+  {
+    "id": "dZlCuFjKKQ6TGbPmW",
+    "name": "Chaves na Mão Scraper - Brazil Real Estate & Price Drops",
+    "description": "Scrape chavesnamao.com.br, the Brazilian property portal: homes, land and commercial property for sale or rent in any city or neighborhood, with price in BRL, area, bedrooms, parking, condo fee, IPTU, agency, photos and details. Only new listings and price drops on scheduled runs. Pay per property.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/neverempty/chaves-na-mao-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "DaPY7yjGmBHIULZDj",
+    "name": "CVE Lookup by ID: CVSS Score, Severity and Exploit Status",
+    "description": "Look up CVE IDs such as CVE-2021-44228 and get each official record: CVSS score and severity, whether CISA reports it exploited in the wild, weakness types, affected versions and references.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/bowmark-ai/cve-vulnerability-lookup?fpr=hs6s8"
+  },
+  {
+    "id": "qWcd7BmWzKnBtIf3X",
+    "name": "VPN Dedicated IP Finder",
+    "description": "Find which VPN providers sell a dedicated static IP in a city or country. Compare Windscribe, Surfshark and PureVPN side by side: who sells there, the cheapest monthly price, every plan and the IP type.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/bowmark-ai/vpn-dedicated-ip-compare?fpr=hs6s8"
+  },
+  {
+    "id": "o4wkLWlE20jaKedep",
+    "name": "AliExpress Image Search Scraper — Find Products by Photo",
+    "description": "",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/blueskyscraper/aliexpress-image-search-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "kFff2HhdctodFe4AV",
+    "name": "Company Name Cleaner: Strip Inc, LLC & Match Duplicates",
+    "description": "Clean company names in bulk: strip legal suffixes (Inc, LLC, GmbH, S.A. de C.V., Sp. z o.o., 株式会社 and more), fix ALL CAPS, build a match key and flag duplicates. Offline rules, no registry lookup. Takes names, JSON objects or a dataset. Pay per name.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/data-done-right/company-name-cleaner?fpr=hs6s8"
+  },
+  {
+    "id": "jgQf4NdYzIoMr8Vaw",
+    "name": "Apple App Store Reviews, Charts & App API",
+    "description": "Fast Apple App Store reviews, top charts & app metadata scraper + real-time Multi-Tenant Server API. Multi-country sweeps, star filters, and date cutoffs — $0.40/1k reviews, zero proxies.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/liqihao/apple-app-store-intel?fpr=hs6s8"
+  },
+  {
+    "id": "gX884VVsAaAkEctN7",
+    "name": "SpyFu Scraper – Domain SEO & PPC Stats, Ad Budget, History",
+    "description": "SpyFu data for a list of domains: organic keywords, clicks and value, Google Ads keywords, paid clicks and estimated monthly ad budget, domain strength, top competitors, countries, monthly history back to 2006. Bulk, no login or API key. From $3 per 1,000 domains; domains without data are free.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/data_daemon/spyfu-seo-ppc-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "UmtYsXVfGHFH32yO0",
+    "name": "DNS Tech Stack Detector: SaaS Tools a Company Uses",
+    "description": "Find which SaaS tools a company uses from public DNS: TXT verification strings, MX, SPF, CNAME, NS and CAA records mapped to 119 vendors (Google Workspace, Microsoft 365, Stripe, Shopify, Okta, Zendesk, HubSpot). One row per domain with vendors, categories and email provider.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/data-done-right/dns-saas-stack-detector?fpr=hs6s8"
+  },
+  {
+    "id": "JqST0wCvdcob8DoGD",
+    "name": "Twitter Competitor Analysis: AI Winning Tweets & Profile Posts",
+    "description": "First 25 winning tweets free. Twitter competitor analysis: track competitor tweets and find top performing posts at 2× their account's norm, with why they won. We bill only per winning tweet. Free demo on any plan. Tweet Hunter alternative.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/rich_minds/x-winning-tweets-ai?fpr=hs6s8"
+  },
+  {
+    "id": "JePGT5EYowY5h9Ccr",
+    "name": "Google Play Reviews & App Intelligence API",
+    "description": "Fast Google Play Store reviews & app metadata scraper + real-time Multi-Tenant Server API. Exact install counts, star filters, developer replies, and date cutoffs — $0.40/1k reviews.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/liqihao/google-play-intel?fpr=hs6s8"
+  },
+  {
+    "id": "JRtDiFPgoso9rmSam",
+    "name": "Crypto Price in Any Currency: Live Exchange Rates",
+    "description": "Live price of any cryptocurrency in any currency. Give pairs like BTC/THB or \"ETH in EUR\" and get the price, the 24 hour change and when it was last updated. Also an MCP server.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/bowmark-ai/crypto-exchange-rates?fpr=hs6s8"
+  },
+  {
+    "id": "F22SuYDpc5BY11x4U",
+    "name": "YouTube Shorts Scraper - Trending Shorts, Hashtags & Views",
+    "description": "YouTube Shorts scraper for hashtag feeds, channels and Shorts search: exact views, likes, comment count, publish date, title, description, hashtags and the channel with subscribers. Find viral Shorts with minimum views and published-after filters. No API key, quota or login.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/apimy/youtube-shorts-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "6qB0z1GwXnYR66BT4",
+    "name": "SEC EDGAR Filings, Financials & Search API",
+    "description": "Fast SEC EDGAR 10-K, 10-Q, 8-K, Form 4 insider filings, XBRL financial KPIs & full-text search + real-time Multi-Tenant Server API. Ticker-to-CIK auto-resolution, zero proxies.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/liqihao/sec-edgar-intel?fpr=hs6s8"
   }
 ]
