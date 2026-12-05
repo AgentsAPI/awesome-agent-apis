@@ -928,14 +928,6 @@
     "url": "https://apify.com/memo23/apify-gartner-scraper-ppr?fpr=hs6s8"
   },
   {
-    "id": "5vaVcFMFnDyxcdtAU",
-    "name": "Crexi Property & Broker Data Scraper Pro",
-    "description": "Extract commercial real estate listings and broker data from Crexi for investment research and lead generation. Build CRE deal pipelines and broker contact datasets.",
-    "rating": 4.999999999999999,
-    "rating_count": 6,
-    "url": "https://apify.com/ahmed_jasarevic/crexi-property-broker-data-scraper-pro?fpr=hs6s8"
-  },
-  {
     "id": "CrtAGwgI5gNhHTCKL",
     "name": "Redfin.com | Search | Details with Email | Agent(s) | Scraper",
     "description": "Gain a competitive edge with our Redfin Scraper—effortlessly extract property listings and agent performance metrics with precision. Save time, eliminate duplicates, and access clean, structured data for smarter real estate decisions. 🚀",
@@ -966,6 +958,14 @@
     "rating": 5,
     "rating_count": 6,
     "url": "https://apify.com/parseforge/dnit-brazil-traffic-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "5vaVcFMFnDyxcdtAU",
+    "name": "Crexi Property & Broker Data Scraper Pro",
+    "description": "Extract commercial real estate listings and broker data from Crexi for investment research and lead generation. Build CRE deal pipelines and broker contact datasets.",
+    "rating": 4.999999999999999,
+    "rating_count": 6,
+    "url": "https://apify.com/ahmed_jasarevic/crexi-property-broker-data-scraper-pro?fpr=hs6s8"
   },
   {
     "id": "tqzqfIiXvKWCpbRiv",
@@ -1184,22 +1184,6 @@
     "url": "https://apify.com/powerai/facebook-page-photos-scraper?fpr=hs6s8"
   },
   {
-    "id": "i6v1PLsfabafMhOUU",
-    "name": "Meesho Reviews Scraper 🛍️",
-    "description": "Extract detailed product reviews from Meesho.com, including ratings, comments, review images, and author information. Perfect for market research, sentiment analysis, and product feedback monitoring.",
-    "rating": 4.999999999999999,
-    "rating_count": 4,
-    "url": "https://apify.com/easyapi/meesho-reviews-scraper?fpr=hs6s8"
-  },
-  {
-    "id": "1IdnS5lhArsyqBGwp",
-    "name": "Flow AI Agent",
-    "description": "Flow AI is a platform for building, deploying, and monetizing AI agents tailored for the Web3 ecosystem and their community. It enables users to gather insights from onchain and offchain data and run complex transactions.",
-    "rating": 4.999999999999999,
-    "rating_count": 4,
-    "url": "https://apify.com/flow-ai/flow-ai-agent?fpr=hs6s8"
-  },
-  {
     "id": "CZBHNvjaWtrEw9O9R",
     "name": "Handelsregister API",
     "description": "Access valuable key company data from the German Commercial Register in realtime from Handelsregister.de: shareholders, executives, addresses, court details, and official documents. Ideal for LegalTech, compliance, and due diligence workflows.",
@@ -1294,6 +1278,22 @@
     "rating": 5,
     "rating_count": 4,
     "url": "https://apify.com/devninja/facebook-post-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "i6v1PLsfabafMhOUU",
+    "name": "Meesho Reviews Scraper 🛍️",
+    "description": "Extract detailed product reviews from Meesho.com, including ratings, comments, review images, and author information. Perfect for market research, sentiment analysis, and product feedback monitoring.",
+    "rating": 4.999999999999999,
+    "rating_count": 4,
+    "url": "https://apify.com/easyapi/meesho-reviews-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "1IdnS5lhArsyqBGwp",
+    "name": "Flow AI Agent",
+    "description": "Flow AI is a platform for building, deploying, and monetizing AI agents tailored for the Web3 ecosystem and their community. It enables users to gather insights from onchain and offchain data and run complex transactions.",
+    "rating": 4.999999999999999,
+    "rating_count": 4,
+    "url": "https://apify.com/flow-ai/flow-ai-agent?fpr=hs6s8"
   },
   {
     "id": "iTiaAgy1XorGxqnqD",
@@ -2552,20 +2552,20 @@
     "url": "https://apify.com/easyapi/olx-search-results-scraper?fpr=hs6s8"
   },
   {
-    "id": "ra4h12WD00X65Slgd",
-    "name": "thebluebook scraper",
-    "description": "Our thebluebook.com scraper makes it simple to collect contractor profiles at scale. It automatically gathers URLs from all search pages and extracts complete details for every profile including company info, contacts, trades, certifications, and project history.",
-    "rating": 3,
-    "rating_count": 2,
-    "url": "https://apify.com/fayoussef/thebluebook-scraper?fpr=hs6s8"
-  },
-  {
     "id": "kT2dx4xoOebKw6uQB",
     "name": "G2 Product Reviews Scraper",
     "description": "Scrape product reviews and customer feedback from G2 for software products using our API wrapper service",
     "rating": 1.684913832054044,
     "rating_count": 5,
     "url": "https://apify.com/powerai/g2-product-reviews-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "ra4h12WD00X65Slgd",
+    "name": "thebluebook scraper",
+    "description": "Our thebluebook.com scraper makes it simple to collect contractor profiles at scale. It automatically gathers URLs from all search pages and extracts complete details for every profile including company info, contacts, trades, certifications, and project history.",
+    "rating": 3,
+    "rating_count": 2,
+    "url": "https://apify.com/fayoussef/thebluebook-scraper?fpr=hs6s8"
   },
   {
     "id": "Q5BFsGYRiLfP2SzGR",
@@ -29442,7 +29442,7 @@
   {
     "id": "5Ep2wups94pK7dPgF",
     "name": "HTTP Request",
-    "description": "Call any public API, one endpoint or thousands per run, and get one tidy row per call: status, headers, decoded body, timing and typed errors. Retries, proxy and webhook delivery included. Works with Clay, n8n, Make, Zapier and AI agents.",
+    "description": "Send HTTP requests to any public API, one call or thousands per run, or paste a cURL command. One tidy row per call: status, headers, decoded body, timing and typed errors. Works with Clay, n8n, Make, Zapier and AI agents.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/data_xplorer/http-request?fpr=hs6s8"
@@ -36662,5 +36662,157 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/robindesbios/bulk-http-request?fpr=hs6s8"
+  },
+  {
+    "id": "zMhgBwHsMrJ3vFbeU",
+    "name": "Ghost CMS Publisher",
+    "description": "Zero-browser Python Actor for slug-based post creation and updates via the Ghost Admin API v5 (httpx + HS256 JWT). Built for AI agents, MCP pipelines, and automated publishing.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/quickdraw/ghost-cms-publisher?fpr=hs6s8"
+  },
+  {
+    "id": "z7SShg8AX6Rgn4KDt",
+    "name": "x402 Paid API Directory: Prices, Usage & Networks",
+    "description": "x402 paid API directory from the x402 Bazaar: endpoints AI agents can pay per call, with USD price per call, payment network, 30-day paid calls and payers, HTTP method, input params and description. Filter by keyword, network, price or usage; monitor new endpoints.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/hydrocore/x402-paid-api-directory?fpr=hs6s8"
+  },
+  {
+    "id": "vszECgR23DCIgMbln",
+    "name": "Bulk HTTP Request Sender - Any Method, Headers, Body",
+    "description": "Send thousands of HTTP requests in one run: GET, POST, PUT, PATCH, DELETE with your own headers, query, JSON or form body. Get status, headers and body (JSON parsed) per request, with retries, redirects, proxy and webhook. Pay per answered request; no answer = free.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/neverempty/bulk-http-request-sender?fpr=hs6s8"
+  },
+  {
+    "id": "uMiJ4VSPHm0zkXW4U",
+    "name": "EDI 997 Receipt Reconciliation",
+    "description": "Match normalized receipt exports to sent transaction controls. Find missing, late, group-only, conflicting and orphan functional acknowledgments across gateways.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/technicaldost/edi-997-receipt-reconciliation?fpr=hs6s8"
+  },
+  {
+    "id": "o05EmbI2wCWTDzjaP",
+    "name": "Browser Support Lookup: Baseline Status & Versions",
+    "description": "Browser support lookup for CSS, HTML and JavaScript features from the official web-features Baseline data: Baseline status and dates, first Chrome, Edge, Firefox and Safari versions, your target-browser check, caniuse ids and spec links. Built for coding agents.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/hydrocore/web-feature-browser-support?fpr=hs6s8"
+  },
+  {
+    "id": "nZEsbdp9bGhfC7rMS",
+    "name": "Payment Amount Unit Migration Check",
+    "description": "Compare exact Stripe and Adyen wire amounts against supported operation-specific currency rules. Audit supplied QA cases offline.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/technicaldost/payment-amount-unit-migration-check?fpr=hs6s8"
+  },
+  {
+    "id": "mOb7bmQJ9SaPbNwTp",
+    "name": "YouTube to MinIO",
+    "description": "Download YouTube videos and Shorts to your own MinIO object storage. Enter the HTTPS S3 endpoint and bucket to deliver MP4 files up to 720p and receive each object key. Powered by TornadoAPI.io.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lax3n/youtube-to-minio?fpr=hs6s8"
+  },
+  {
+    "id": "hvSSPQHq1vASTAHjB",
+    "name": "Dataset Deduplicator: Merge Datasets and Remove Duplicates",
+    "description": "Join one or more of your Apify datasets into one and remove duplicate items, compared by the fields you name or as whole items. The first item of each group is kept, in input order. A wrong field name stops the run before any item is charged. Offline; no website is contacted.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/rambunctious_client/dataset-deduplicator?fpr=hs6s8"
+  },
+  {
+    "id": "e9rZ05ybOwBoHG5BL",
+    "name": "OFAC Organizational Sanctions & Crypto Wallet Screener",
+    "description": "Screen counterparties and blockchain wallets against 26,364 Zero-PII U.S. Treasury OFAC SDN organizational records (10,144 Entities, 1,570 Vessels, 342 Aircraft, 13,709 organizational AKAs, and 599 sanctioned digital currency wallet addresses). Natural persons 100% excluded.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/andque/ofac-organizational-sanctions-crypto-wallet-screener?fpr=hs6s8"
+  },
+  {
+    "id": "e4d23QHq0iappbveI",
+    "name": "Base64 Encoder & Decoder: File, Image, URL to Base64, Data URI",
+    "description": "Convert file and image URLs (PDF, PNG, JPG, any file up to 100 MB) and texts to Base64, URL-safe Base64 or data URIs, optionally resizing images for LLM vision APIs, or decode Base64 back to text and downloadable files.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/klyve1/base64-encoder-decoder?fpr=hs6s8"
+  },
+  {
+    "id": "acJf5e8wQ0IVnzXkk",
+    "name": "Dataset Filter: Keep or Remove Items by Field Conditions",
+    "description": "Filter the items of one or more Apify datasets with plain conditions such as price < 100, title contains phone or email is not empty. Keep the matching items or remove them. A wrong field name stops the run before any item is charged. Offline; no website is contacted.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/rambunctious_client/dataset-filter?fpr=hs6s8"
+  },
+  {
+    "id": "aUvX5QY2zO4wtHEkz",
+    "name": "Linear Issue Upserter",
+    "description": "Create or update deduplicated issues in Linear via the official api.linear.app/graphql API. Zero-browser Python Actor built for CI pipelines, workflow automations, and AI/MCP agents.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/quickdraw/linear-issue-upserter?fpr=hs6s8"
+  },
+  {
+    "id": "aMEN7ve6kk7lcZXcm",
+    "name": "YouTube to Backblaze B2",
+    "description": "Archive YouTube videos and Shorts in Backblaze B2 Cloud Storage. Supply a B2 application key and bucket region to deliver MP4 files and get their object keys. Powered by TornadoAPI.io.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lax3n/youtube-to-backblaze-b2?fpr=hs6s8"
+  },
+  {
+    "id": "PEYqfd7E0Ku3wOFA3",
+    "name": "HTTP Request Runner: Bulk API Calls, Pagination, Free Errors",
+    "description": "Call a list of URLs or API endpoints in one run and get one clean row per response: pagination followed, JSON fields extracted into flat columns, only changed responses on a schedule. $0.70 per 1,000 successful responses; errors, timeouts and blocked URLs are free. No start fee.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/pierpaolo_v80/bulk-http-request-runner?fpr=hs6s8"
+  },
+  {
+    "id": "M0esHjmUT7nVgO32t",
+    "name": "YouTube to Azure Blob Storage",
+    "description": "Download YouTube videos to an Azure Blob Storage container as MP4 files up to 720p. Use a container SAS or storage account key, then find each blob by its returned path. Powered by TornadoAPI.io.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lax3n/youtube-to-azure-blob?fpr=hs6s8"
+  },
+  {
+    "id": "Ifb5NxsaYNsBKd6cf",
+    "name": "YouTube to Wasabi",
+    "description": "Send YouTube downloads to Wasabi Hot Cloud Storage as MP4 files up to 720p. Enter the bucket region and use the returned object keys to locate your media. Powered by TornadoAPI.io.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/lax3n/youtube-to-wasabi?fpr=hs6s8"
+  },
+  {
+    "id": "GyeVct1DpTBOQsmG0",
+    "name": "Currency Exchange Rates Lookup: ECB FX & Convert",
+    "description": "Currency exchange rates lookup from official European Central Bank reference rates: convert amounts (100 USD to EUR), any base currency, past dates or a daily series, with inverse rate, 1-day and 30-day change. 30 currencies.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/hydrocore/currency-exchange-rates-lookup?fpr=hs6s8"
+  },
+  {
+    "id": "4jHCFgCw7FsLqJJXu",
+    "name": "Hazard Alerts Lookup: Weather Warnings & Earthquakes",
+    "description": "Hazard alerts lookup for any city or lat,lon: active NWS weather warnings (US) and recent USGS earthquakes nearby, with severity, magnitude, distance, times and a one-line risk level per location. One call per list of places.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/hydrocore/location-hazard-alerts?fpr=hs6s8"
+  },
+  {
+    "id": "2Lfhu2drJjyKchPbl",
+    "name": "Dataset Field Picker: Select, Rename and Flatten Fields",
+    "description": "Give the items of one or more Apify datasets a new shape: keep only the fields you name, rename them, pull nested values up by their path, remove fields and flatten nested objects. One row per item, in input order. Offline; no website is contacted.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/rambunctious_client/dataset-field-picker?fpr=hs6s8"
   }
 ]

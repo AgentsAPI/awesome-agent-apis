@@ -3,7 +3,7 @@
 
 **Organized APIs by Open Source**
 
-**1786 APIs in this category**
+**1795 APIs in this category**
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -103,6 +103,7 @@
 | [Obchodni Rejstrik Downloader](https://apify.com/valek.josef/obchodni-rejstrik-downloader?fpr=hs6s8) | ⭐️ 5.0 (1) | Downloads data from Czech company registry https://or.justice.cz/ |
 | [Code Security & Risk Scan — Secrets & Vulnerabilities](https://apify.com/automatron/code-kai-security-risk-scan?fpr=hs6s8) | ⭐️ 5.0 (1) | Scan public GitHub code or supplied files for secret indicators, risky patterns and dependency advisories with source locations and rule guidance. $0.10/completed scan. No model needed; optional customer-funded AI. Not a security guarantee. |
 | [Dataset Image Downloader & Uploader](https://apify.com/lukaskrivka/images-download-upload?fpr=hs6s8) | ⭐️ 5.0 (1) | Download image files from image URLs in your datasets and save them to a Zip file, Key-Value store, or directly your AWS S3 bucket. |
+| [OSM Overpass Hiking Trail Route Scraper](https://apify.com/jungle_synthesizer/osm-overpass-hiking-route-relation-scraper?fpr=hs6s8) | ⭐️ 5.0 (1) | Query the Overpass API for OpenStreetMap hiking route relations by bounding box or region. Returns ODbL-licensed trail geometry: route names, distance, network level, way coordinates, and full OSM tags. The only license-clean trail corpus on Apify — safe for AI training and GIS use. |
 | [LinkedIn Profile Comments Scraper (No Cookies) ✅ $2 per 1k](https://apify.com/harvestapi/linkedin-profile-comments?fpr=hs6s8) | ⭐️ 5.0 (1) | Extract LinkedIn profile comments, as well as comment social activities such as likes and reactions. No cookies or account required, fast response times |
 | [Sitemap Sniffer](https://apify.com/vaclavrut/sitemap-sniffer?fpr=hs6s8) | ⭐️ 5.0 (1) | Sitemap sniffer will check the most used variants of sitemaps and you can use that for crawling. This will just save you time so you don't have to check manually. |
 | [OCR for Google Maps pins](https://apify.com/danielmilevski9/google-maps-pins-map-ocr?fpr=hs6s8) | ⭐️ 5.0 (1) | Actor will try to find pins specified exactly by sprite https://github.com/apify-alexey/gmaps-ocrpin/blob/main/pin.png and store coordinates of the pins found in dataset and OUTPUT |
@@ -130,7 +131,6 @@
 | [✨ WordPress Content Extractor](https://apify.com/ramman/wordpress-content-extractor?fpr=hs6s8) | ⭐️ 5.0 (1) | 🔍Easily scrape and export posts, pages, metadata, images, and comments from any WordPress site. ✨ WordPress content to JSON, CSV, or TXT — instantly. |
 | [Torrent Scraper](https://apify.com/ondrejklinovsky/torrent-scraper?fpr=hs6s8) | ⭐️ 5.0 (1) | Scrape information about torrents from popular torrent sites. Download the data in JSON, CSV, and Excel. |
 | [Python Example](https://apify.com/apify/python-example?fpr=hs6s8) | ⭐️ 5.0 (1) | Example Actor written in Python, showing how to read the Actor input and push to the Actor's default dataset. |
-| [OSM Overpass Hiking Trail Route Scraper](https://apify.com/jungle_synthesizer/osm-overpass-hiking-route-relation-scraper?fpr=hs6s8) | ⭐️ 5.0 (1) | Query the Overpass API for OpenStreetMap hiking route relations by bounding box or region. Returns ODbL-licensed trail geometry: route names, distance, network level, way coordinates, and full OSM tags. The only license-clean trail corpus on Apify — safe for AI training and GIS use. |
 | [Create Mini Actor](https://apify.com/valek.josef/create-mini-actor?fpr=hs6s8) | ⭐️ 4.99 (1) |  |
 | [Telegram Groups Search Scraper](https://apify.com/powerai/telegram-groups-search-scraper?fpr=hs6s8) | ⭐️ 5.0 (1) | Search and rank Telegram groups by keyword. Get member counts, rankings, language, avatars, and Telegram links with automatic pagination. 📊 |
 | [CEO, Founder & Leadership Email Finder by Domain](https://apify.com/aeonkosmos/ceo-founder-email-finder-by-domain?fpr=hs6s8) | ⭐️ 5.0 (1) | Find CEO and founder work emails from one company domain. Returns only addresses matching the requested company domain. |
@@ -1793,6 +1793,15 @@
 | [JSR Packages Scraper - JavaScript Registry, Scores, Downloads](https://apify.com/turboextract/jsr-packages?fpr=hs6s8) |  | Export packages from JSR, the JavaScript and TypeScript registry, with JSR score, dependents, dependencies, 30 day downloads, latest version, runtime support (Deno, Node, Bun, browsers, Workers) and GitHub repository. Search by keyword, look up scopes, or list the most used packages. No API key. |
 | [Openverse Creative Commons Image & Audio Finder](https://apify.com/dataspryva/openverse-creative-commons-image-and-audio-finder?fpr=hs6s8) |  | Search Openverse for Creative Commons images or audio by keyword, license, provider and format, or fetch a specific item by ID, with attribution text included. |
 | [AniList Anime & Manga Rankings, Scores & Studios Scraper](https://apify.com/trusted_tech_spot/anilist-anime-manga-database-scraper?fpr=hs6s8) |  | Search and extract AniList anime and manga catalogs, trending/popular rankings, scores, episode counts, studios, genres, tags, and artwork via GraphQL v2. |
+| [F-Droid Scraper: Open-Source Android Apps](https://apify.com/juntdoe/fdroid-apps?fpr=hs6s8) |  | Export the F-Droid catalogue of free and open-source Android apps. Filter by keyword, category, license or date and get version, permissions, APK size, SDK levels, source code link and anti-features for each app. |
+| [Open VSX Extensions Scraper (VS Code, Cursor, VSCodium)](https://apify.com/juntdoe/open-vsx-extensions?fpr=hs6s8) |  | Search the Open VSX Registry, the extension marketplace used by Cursor, VSCodium, Windsurf, Gitpod and Eclipse Theia. Returns downloads, ratings, versions, categories, license and repository for each extension. |
+| [OSV Open-Source Dependency Vulnerability Scanner](https://apify.com/filoler/osv-dependency-vulnerability-scanner?fpr=hs6s8) |  | Scan npm, PyPI, Go, Maven, Cargo, NuGet, and RubyGems packages (or paste package.json / requirements.txt) for known CVEs and fixed versions via OSV.dev. |
+| [Flathub Scraper: Linux Apps, Installs & Metadata](https://apify.com/juntdoe/flathub-apps?fpr=hs6s8) |  | Search Flathub, the Linux app store, or list popular, trending, new and verified apps. Returns installs, license, developer, categories, latest version and links for each app, with optional install statistics by country and distro. |
+| [Thai Annual Vehicle Tax Calculator (ภาษีรถประจำปี รถยนต์)](https://apify.com/lumichan/thai-vehicle-tax?fpr=hs6s8) |  | Estimate Thai annual vehicle tax under the Motor Vehicle Act B.E. 2522 for cars, vans, pickups and motorcycles: engine cc or weight rate, age discount, EV rate and late surcharge. Bulk input. |
+| [Thai Loan Calculator: Flat to Effective Rate (ดอกเบี้ยเช่าซื้อ)](https://apify.com/lumichan/thai-loan-calculator?fpr=hs6s8) |  | Convert Thai flat-rate car hire-purchase and personal loan quotes to the effective (reducing-balance) rate, or the reverse. Monthly instalment, totals, VAT, legal cap check and optional schedule. |
+| [Thai Property Transfer Fee & Tax (ค่าโอนบ้าน ที่ดิน)](https://apify.com/lumichan/thai-property-transfer-fee?fpr=hs6s8) |  | Estimate the Land Department costs of transferring Thai land, a house or a condo: transfer fee, mortgage fee, specific business tax or stamp duty, and withholding income tax. Bulk input, reduced 0.01% rate when it applies. |
+| [Thai Electricity Bill Calculator (คำนวณค่าไฟ กฟน. กฟภ. ค่า Ft)](https://apify.com/lumichan/thai-electricity-bill?fpr=hs6s8) |  | Estimate Thai electricity bills for MEA and PEA in bulk: progressive energy blocks, service charge, Ft and 7% VAT per row, with the tariff sources. Estimate only; the official bill wins. |
+| [Thai Severance Pay Calculator (คำนวณค่าชดเชย เลิกจ้าง)](https://apify.com/lumichan/thai-severance-pay?fpr=hs6s8) |  | Estimate Thai severance pay under the Labour Protection Act (section 118, 2019 amendment), pay in lieu of notice, unused annual leave pay and the tax-exempt part of severance. Bulk input. |
 
 ---
 

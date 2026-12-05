@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/github/stars/AgentsAPI/awesome-agent-apis?style=social" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=AgentsAPI.awesome-agent-apis&title=Visitors" />
   <img src="https://img.shields.io/badge/Categories-17-blue?logo=adafruit" />
-  <img src="https://img.shields.io/badge/APIs-328379-blue?logo=chainguard" />
+  <img src="https://img.shields.io/badge/APIs-330079-blue?logo=chainguard" />
   <img src="https://img.shields.io/badge/Updated-today-00c853?logo=rubocop" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?logo=googlegemini" />
 </p>
@@ -59,23 +59,23 @@ With these APIs, your agents can:
 
 ## 📚 API Categories
 
-- 🤖 [Agents](agents-agent-apis) - 7,649 APIs
-- 🤖 [AI](ai-agent-apis) - 23,204 APIs
-- 🤖 [Automation](automation-agent-apis) - 59,077 APIs
-- 🤖 [Developer Tools](developer-tools-agent-apis) - 46,226 APIs
-- 🤖 [Ecommerce](ecommerce-agent-apis) - 27,152 APIs
-- 🤖 [Integrations](integrations-agent-apis) - 4,583 APIs
-- 🤖 [Jobs](jobs-agent-apis) - 14,951 APIs
-- 🤖 [Lead Generation](lead-generation-agent-apis) - 55,418 APIs
-- 🤖 [MCP Servers](mcp-servers-agent-apis) - 5,128 APIs
-- 🤖 [News](news-agent-apis) - 8,729 APIs
-- 🤖 [Open Source](open-source-agent-apis) - 1,786 APIs
-- 🤖 [Other](other-agent-apis) - 14,039 APIs
-- 🤖 [Real Estate](real-estate-agent-apis) - 9,423 APIs
-- 🤖 [SEO Tools](seo-tools-agent-apis) - 12,005 APIs
-- 🤖 [Social Media](social-media-agent-apis) - 25,212 APIs
-- 🤖 [Travel](travel-agent-apis) - 5,873 APIs
-- 🤖 [Videos](videos-agent-apis) - 7,924 APIs
+- 🤖 [Agents](agents-agent-apis) - 7,674 APIs
+- 🤖 [AI](ai-agent-apis) - 23,337 APIs
+- 🤖 [Automation](automation-agent-apis) - 59,364 APIs
+- 🤖 [Developer Tools](developer-tools-agent-apis) - 46,496 APIs
+- 🤖 [Ecommerce](ecommerce-agent-apis) - 27,283 APIs
+- 🤖 [Integrations](integrations-agent-apis) - 4,602 APIs
+- 🤖 [Jobs](jobs-agent-apis) - 15,045 APIs
+- 🤖 [Lead Generation](lead-generation-agent-apis) - 55,823 APIs
+- 🤖 [MCP Servers](mcp-servers-agent-apis) - 5,158 APIs
+- 🤖 [News](news-agent-apis) - 8,759 APIs
+- 🤖 [Open Source](open-source-agent-apis) - 1,795 APIs
+- 🤖 [Other](other-agent-apis) - 14,074 APIs
+- 🤖 [Real Estate](real-estate-agent-apis) - 9,480 APIs
+- 🤖 [SEO Tools](seo-tools-agent-apis) - 12,061 APIs
+- 🤖 [Social Media](social-media-agent-apis) - 25,275 APIs
+- 🤖 [Travel](travel-agent-apis) - 5,901 APIs
+- 🤖 [Videos](videos-agent-apis) - 7,952 APIs
 
 
 ---
@@ -83,7 +83,7 @@ With these APIs, your agents can:
 ## 🔥 Explore Agent APIs by Category
 
 ### 🤖 Agents
-📦 **7,649 APIs in this category** • [View all →](agents-agent-apis)
+📦 **7,674 APIs in this category** • [View all →](agents-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -103,7 +103,7 @@ With these APIs, your agents can:
 | [⭐️ FREE Reddit Scraper Pro](https://apify.com/spry_wholemeal/reddit-scraper?fpr=hs6s8) | ⭐️ 4.84 (15) | Free Reddit scraper that does what the paid ones do but better. No API keys needed, no usage fees. Pairs with ready-made n8n workflow templates for lead gen and content research. |
 | [Meta (Facebook) Ad Library Scraper - Fast & Reliable](https://apify.com/whoareyouanas/meta-ad-scraper?fpr=hs6s8) | ⭐️ 4.97 (14) | Scrape Facebook and Instagram ads from the Meta Ad Library by keyword, Page ID, Ad Library URL or ad ID. Get ad copy, headlines, CTAs, landing pages, image and video URLs, platforms, start dates and days running. Filter by country, status, ad type, media and language. Export to CSV, Excel or JSON. |
 | [Company Organization Leads Finder similar to Apollo Linkedin](https://apify.com/braveleads/company-organization-finder-apollo-linkedin?fpr=hs6s8) | ⭐️ 4.99 (13) | Filter by industry, revenue, size, and more. Built to match the depth of Apollo, LinkedIn, and ZoomInfo. |
-| [Threads Scraper](https://apify.com/lergassy/threads-scraper?fpr=hs6s8) | ⭐️ 4.99 (12) | Scrape Threads posts by username or keyword with view counts on every post, likes, replies. Like/reply minimums, language filter, only-new-since-last-run monitoring, bio emails and phones. Typical run: 30 posts of one account in about 15 seconds. Example input: {"usernames": "time" ,"maxPosts":30} |
+| [Threads Scraper](https://apify.com/lergassy/threads-scraper?fpr=hs6s8) | ⭐️ 5.0 (12) | Scrape Threads posts by username or keyword with view counts on every post, likes, replies. Like/reply minimums, language filter, only-new-since-last-run monitoring, bio emails and phones. Typical run: 30 posts of one account in about 15 seconds. Example input: {"usernames": "time" ,"maxPosts":30} |
 | [NIH RePORTER Scraper](https://apify.com/crawlergang/nih-reporter-grants-scraper?fpr=hs6s8) | ⭐️ 5.0 (11) | Scrape NIH research projects, publications, and clinical studies from the NIH Research Portfolio Online Reporting Tools (RePORTER). Search by keyword, PI, organization, fiscal year, activity code, and agency. |
 | [Bankrate Financial Rates Scraper](https://apify.com/crawlergang/bankrate-scraper?fpr=hs6s8) | ⭐️ 5.0 (11) | Scrape current financial rates from Bankrate.com - mortgage rates, savings account rates, CD rates, auto loan rates, and personal loan rates from hundreds of banks and lenders. |
 | [Greenhouse Jobs Scraper](https://apify.com/crawlergang/greenhouse-jobs-scraper?fpr=hs6s8) | ⭐️ 5.0 (11) | Scrape job listings from Greenhouse.io company boards. Get all jobs from one or more companies, or fetch specific job details by ID - with location, departments, salary, and apply links. |
@@ -116,7 +116,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 AI
-📦 **23,204 APIs in this category** • [View all →](ai-agent-apis)
+📦 **23,337 APIs in this category** • [View all →](ai-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -149,7 +149,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Automation
-📦 **59,077 APIs in this category** • [View all →](automation-agent-apis)
+📦 **59,364 APIs in this category** • [View all →](automation-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -182,7 +182,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Developer Tools
-📦 **46,226 APIs in this category** • [View all →](developer-tools-agent-apis)
+📦 **46,496 APIs in this category** • [View all →](developer-tools-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -215,7 +215,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Ecommerce
-📦 **27,152 APIs in this category** • [View all →](ecommerce-agent-apis)
+📦 **27,283 APIs in this category** • [View all →](ecommerce-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -248,7 +248,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Integrations
-📦 **4,583 APIs in this category** • [View all →](integrations-agent-apis)
+📦 **4,602 APIs in this category** • [View all →](integrations-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -281,7 +281,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Jobs
-📦 **14,951 APIs in this category** • [View all →](jobs-agent-apis)
+📦 **15,045 APIs in this category** • [View all →](jobs-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -314,7 +314,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Lead Generation
-📦 **55,418 APIs in this category** • [View all →](lead-generation-agent-apis)
+📦 **55,823 APIs in this category** • [View all →](lead-generation-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -347,7 +347,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 MCP Servers
-📦 **5,128 APIs in this category** • [View all →](mcp-servers-agent-apis)
+📦 **5,158 APIs in this category** • [View all →](mcp-servers-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -380,7 +380,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 News
-📦 **8,729 APIs in this category** • [View all →](news-agent-apis)
+📦 **8,759 APIs in this category** • [View all →](news-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -413,7 +413,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Open Source
-📦 **1,786 APIs in this category** • [View all →](open-source-agent-apis)
+📦 **1,795 APIs in this category** • [View all →](open-source-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -446,7 +446,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Other
-📦 **14,039 APIs in this category** • [View all →](other-agent-apis)
+📦 **14,074 APIs in this category** • [View all →](other-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -479,7 +479,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Real Estate
-📦 **9,423 APIs in this category** • [View all →](real-estate-agent-apis)
+📦 **9,480 APIs in this category** • [View all →](real-estate-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -512,7 +512,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 SEO Tools
-📦 **12,005 APIs in this category** • [View all →](seo-tools-agent-apis)
+📦 **12,061 APIs in this category** • [View all →](seo-tools-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -545,7 +545,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Social Media
-📦 **25,212 APIs in this category** • [View all →](social-media-agent-apis)
+📦 **25,275 APIs in this category** • [View all →](social-media-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -578,7 +578,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Travel
-📦 **5,873 APIs in this category** • [View all →](travel-agent-apis)
+📦 **5,901 APIs in this category** • [View all →](travel-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -611,7 +611,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Videos
-📦 **7,924 APIs in this category** • [View all →](videos-agent-apis)
+📦 **7,952 APIs in this category** • [View all →](videos-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|

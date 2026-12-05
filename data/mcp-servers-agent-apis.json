@@ -419,7 +419,7 @@
     "id": "D7RUKIEjzlvyh06ct",
     "name": "Bluesky Scraper",
     "description": "Scrape Bluesky by handle, keyword or post URL: post text, likes, reposts, replies, author profile. Free sentiment per post, posts linking to a domain, replies under each post, only-new monitoring. Typical run: 30 posts in about 5 seconds. Built for AI agents and MCP: flat JSON rows in one call.",
-    "rating": 5.000000000000001,
+    "rating": 5,
     "rating_count": 5,
     "url": "https://apify.com/blueskyscraper/bluesky-scraper?fpr=hs6s8"
   },
@@ -11146,7 +11146,7 @@
   {
     "id": "EmXJMBaKn5SccxM9x",
     "name": "LinkedIn Company Search Scraper",
-    "description": "Search public LinkedIn company pages by keyword, industry and location. Each row has company name, LinkedIn URL and industry, with optional enrichment (employee count, HQ, website, founded year, followers) and an employee-count band filter. No login or cookies.",
+    "description": "Find LinkedIn companies by keyword, industry, size and location. Free match count, many searches per run, watch mode for new companies, similar companies, and optional details: exact headcount, website, founded year and head office. No login.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/khadinakbar/linkedin-company-search-scraper?fpr=hs6s8"
@@ -11354,7 +11354,7 @@
   {
     "id": "Vdzi1BTanokjIx4ap",
     "name": "TikTok Profile Videos Scraper",
-    "description": "Scrape public TikTok profile videos by username or URL: captions, views, likes, music, hashtags, download links. Date range and new-only monitoring. No login.",
+    "description": "Get every public video from TikTok profiles by username, URL or user id: views, likes, saves, captions, music, hashtags, subtitle and download links. Date, likes and keyword filters, reposts, liked videos, new-video monitoring and a stats row per profile. No login.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/khadinakbar/tiktok-profile-videos-scraper?fpr=hs6s8"
@@ -14138,7 +14138,7 @@
   {
     "id": "zA8hxayBmGReWmPXk",
     "name": "Facebook Video Downloader - Reels & MP4 Links",
-    "description": "Download public Facebook videos, Reels, Watch pages and video posts by URL, with direct media links and normalized metadata. Optionally save capped MP4 files to run storage, with no Facebook login or cookies.",
+    "description": "Get direct HD and SD download links for public Facebook videos and Reels, with link expiry, views, likes, shares, reactions, hashtags, author and a ready embed code. Paste links, video IDs or an earlier run's results. No login. Dead or private links are free.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/khadinakbar/facebook-video-downloader?fpr=hs6s8"
@@ -15602,7 +15602,7 @@
   {
     "id": "l8tWbQWpLePJ9uMVu",
     "name": "Leboncoin Scraper - Listings, Prices & Sellers",
-    "description": "Scrape public Leboncoin listings from search URLs or keywords for French marketplace research, price tracking and lead discovery. Returns price, location, seller, images, attributes, source URL and scrape time.",
+    "description": "Scrape public Leboncoin listings from search URLs, ad URLs or keywords for French marketplace research, price tracking and lead lists. Price, location, seller, images, attributes, GPS. From $0.0006 per listing, usage included.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/khadinakbar/leboncoin-scraper?fpr=hs6s8"
@@ -18802,7 +18802,7 @@
   {
     "id": "4N5gVlxyADb7GwCcQ",
     "name": "Reddit Historical Archive Scraper — RAG & Comment Search",
-    "description": "Archive historical Reddit posts and comments for RAG and research, searching by date, subreddit, author, post or comment body beyond live listings. Each row is RAG-ready with document ID, chunk text, source URL, created date and provenance.",
+    "description": "Historical Reddit posts and comments for RAG and research: search by date window, subreddit, user, post, post keyword or comment text. Keyword searches never dead-end: a live-search fallback covers them. RAG-ready rows with documentId, chunkText and source URL.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/khadinakbar/reddit-archive-scraper?fpr=hs6s8"
@@ -37570,7 +37570,7 @@
   {
     "id": "wSrbgwU2Kp5kkJMGf",
     "name": "Google Ads Transparency Center Scraper & API + MCP",
-    "description": "Google Ads Transparency Center API on Apify: give a competitor's website, get its Google ads as JSON rows: headline, CTA, visible URL, first/last shown, days active, winning ads, new launches, promo codes, EU impressions. $1 per 1,000 ads, ad copy included; empty runs are not charged.",
+    "description": "From $1 / 1,000 ads. Google Ads Transparency Center API & Scraper: give a competitor's website, get its Google ads as JSON rows (headline, CTA, dates, EU impressions). Empty runs are not charged. Independent tool, not affiliated with Google.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/xsi/google-ads-transparency?fpr=hs6s8"
@@ -38754,7 +38754,7 @@
   {
     "id": "nxavf9bpQZOsDS8ue",
     "name": "UK Contract Winners: Contracts Finder + Companies House",
-    "description": "Who won UK public contracts? Contracts Finder and Find a Tender awards in one table, complete over long date ranges, with supplier Companies House numbers, an expiring-contracts (re-tender) mode and delta runs. Official open data (OGL). MCP-ready.",
+    "description": "Who won UK public contracts, and which are up for re-tender? Contracts Finder + Find a Tender awards in one table, with supplier Companies House numbers. For bid teams: incumbents, expiring contracts, competitor wins. Delta runs, long date ranges. Official open data (OGL). MCP-ready.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/zaphod-b/uk-contract-winners?fpr=hs6s8"
@@ -39098,7 +39098,7 @@
   {
     "id": "TdPxtlW15KSpcG7hN",
     "name": "Shop Products from Shopify and WooCommerce",
-    "description": "Read the whole product catalogue of Shopify and WooCommerce shops: prices, stock, variants, categories and images, with new, repriced and removed products worked out since your last run. $1.50 per 1,000 products.",
+    "description": "Shopify and WooCommerce products read live from each shop's public catalogue: prices, stock, variants, categories and images. Run it again and it works out which products are new, repriced or removed since the last run. $1.50 per 1,000 products.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/admiralcapy/shop-products?fpr=hs6s8"
@@ -39154,7 +39154,7 @@
   {
     "id": "qsaasz16vSWJcfXzi",
     "name": "Academic Paper Search and Research Briefs",
-    "description": "Search academic papers across OpenAlex, Crossref and PubMed, merged by DOI with abstracts, authors, venues, citation counts and open-access links, plus a research brief with a DOI on every line. $5 per 1,000 papers.",
+    "description": "Academic papers from OpenAlex, Crossref and PubMed, searched in one run and merged into one row each: abstract, authors, venue, citation count and open-access link, plus a research brief with a DOI on every line. $5 per 1,000 papers.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/admiralcapy/academic-research?fpr=hs6s8"
@@ -39610,7 +39610,7 @@
   {
     "id": "BBz7e9R2N3mz8lh6L",
     "name": "Mellow Visual Trademark & Design Watch",
-    "description": "Search 213,651 UKIPO trademarks and WIPO Hague designs (118,600+ indexed logo views) by registration ID visual similarity (DINOv2 + OpenCLIP), brand name, phonetic match, or Nice/Locarno class. Docs at mellowdata.net.",
+    "description": "Search 210,140 UKIPO trade marks and 90,292 indexed logo images by visual similarity (DINOv2 and OpenCLIP), brand name, phonetic match, or Nice class.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/mellowbot/mellow-visual-trademark-watch?fpr=hs6s8"
@@ -40058,7 +40058,7 @@
   {
     "id": "XZRCcrE5EliU4e9Mo",
     "name": "Multi-ATS Jobs Feed & MCP ($1.5/1k): Greenhouse, Lever, Ashby",
-    "description": "Search 18,685+ live open jobs across 165+ company boards on Greenhouse, Lever, Ashby & SmartRecruiters with parsed USD salaries, remote flags, seniority & 50+ tech skills. $1.50/1k jobs, MCP ready.",
+    "description": "Search 18,710+ live open jobs across 165+ company boards on Greenhouse, Lever, Ashby & SmartRecruiters with parsed USD salaries, remote flags, seniority & 50+ tech skills. $1.50/1k jobs, MCP ready.",
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/mellowbot/multi-ats-tech-jobs-api?fpr=hs6s8"
@@ -41022,5 +41022,245 @@
     "rating": 0,
     "rating_count": 0,
     "url": "https://apify.com/titan_coder/trustpilot-reviews-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "wdsw3JTm2eks8ukbN",
+    "name": "Company Verification, VAT (VIES) & LEI (GLEIF) Checker",
+    "description": "Verify companies before doing business. Validate EU VAT numbers against VIES, look up LEI records in GLEIF, or search companies by name. Batch up to 50 checks per call, with a status field on every row.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/chun_yung_lo/vat-lei-company-verification?fpr=hs6s8"
+  },
+  {
+    "id": "uAvaPADlJ9FmhZxnc",
+    "name": "Keyword Autocomplete API (Google, YouTube, Amazon & DDG)",
+    "description": "Zero-browser, $0-proxy multi-engine keyword autocomplete & long-tail SEO API (256MB RAM) querying Google Search, YouTube, Amazon & DuckDuckGo in parallel with A-Z/question expansion, search intent classification, cross-engine consensus & Standby REST /mcp.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/studio001/keyword-autocomplete-multiengine-api?fpr=hs6s8"
+  },
+  {
+    "id": "pFaVca2cr6b03gNvY",
+    "name": "Booking.com Hotel Scraper · Prices & Ratings by City",
+    "description": "Scrape Booking.com hotels by city or URL — prices, ratings, coordinates and listings. Beats the 1,000 result cap. Companion Actors: Booking Email Scraper and Booking Availability (day-by-day rates). Free plan: 20 hotels/run. AI-agent & MCP ready. No login.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/corent1robert/booking-hotel-search?fpr=hs6s8"
+  },
+  {
+    "id": "ox2KXybJqBrjcoAhS",
+    "name": "DexScreener Token Pairs & Liquidity (MCP)",
+    "description": "Extract real-time DexScreener token prices, USD liquidity, 24h trading volume, buy/sell ratios, FDV, socials & rug-risk flags across Solana, Base & ETH.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/forlex/dexscreener-crypto-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "kdal4iwB71vCKLxag",
+    "name": "Polymarket & Kalshi Prediction Markets MCP",
+    "description": "Stream live Polymarket & Kalshi prediction market odds, implied probabilities, volume, liquidity & cross-market arbitrage spreads via HTTP + MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/forlex/prediction-markets-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "jjqq3erOazVsa9GOk",
+    "name": "SAM.gov Federal Contracts & RFPs API (MCP)",
+    "description": "Extract US federal contract solicitations, grants, RFPs, NAICS codes, set-asides, deadlines & contracting officer emails from SAM.gov via official HAL+JSON + MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/forlex/sam-gov-contracts-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "jG8b5qAiaBkfE9Erl",
+    "name": "Workday, Personio & Enterprise Career Jobs Scraper (MCP)",
+    "description": "Keyword-first Fortune 500 & European corporate job listings API across built-in Workday, Personio & BambooHR boards (NVIDIA, Salesforce, Adobe, Cisco, Mastercard, AstraZeneca, Ferrari, Boeing + custom Workday/Personio URLs). $1.50/1k in Rust 128 MB.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/cetus/workday-personio-career-jobs-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "ifsZxj02MvleBqm8b",
+    "name": "Google Patents & IP Claims Intel API ($1.50/1K)",
+    "description": "Zero-browser, $0-proxy Google Patents & IP Claims API ($1.50/1K Gold, 256MB RAM) querying official Google Patents XHR search JSON and patent SSR pages for abstracts, claims excerpts, assignees, inventors, CPC codes, citations & PDF URLs + Standby MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/studio001/google-patents-claims-intel-api?fpr=hs6s8"
+  },
+  {
+    "id": "iOxg63hjr9fu9eQrw",
+    "name": "RSS, Atom & Sitemap Feed to Clean LLM Markdown Extractor",
+    "description": "Monitor any RSS/Atom feed, XML sitemap, or article URL and extract clean, boilerplate-free Markdown ready for AI Agents, RAG, and n8n/Make pipelines — with date filtering, token estimates & zero browser overhead.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/tsfm/feed-sitemap-to-markdown?fpr=hs6s8"
+  },
+  {
+    "id": "h3zVkPdfWkTTObgM8",
+    "name": "Startup Funding & SEC Form D Tracker (MCP)",
+    "description": "Track newly funded US startups from SEC EDGAR Form D filings with offering amounts, industry groups, executives & officer contacts via HTTP + MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/forlex/startup-funding-formd-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "gAHxfTCBiKgTFIp5x",
+    "name": "Google Patents Search, Claims & PDF (MCP)",
+    "description": "Extract Google Patents filings, inventors, assignees, CPC classifications, abstracts, PDF links, claims & citations via 256 MB HTTP API & MCP Server.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/forlex/google-patents-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "bDAbSdunqgOkVTs5x",
+    "name": "Chrome, Shopify & WordPress App Leads & Reviews Scraper",
+    "description": "3-in-1 SaaS & Plugin Marketplace Intelligence: extract founder/publisher verified emails (EU DSA), active installs/users, ratings, pricing & listing metadata across Chrome Web Store, Shopify App Store & WordPress Plugin Directory ($2.50/1k in Rust 128 MB).",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/cetus/chrome-shopify-wordpress-app-leads-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "Xg6sYKQIzpTtAao1n",
+    "name": "GitHub Stargazers, Contributors & B2B Tech Leads Scraper",
+    "description": "Extract B2B developer, CTO & founder leads from target GitHub repositories or trending open-source projects. Captures usernames, full names, company, location, personal/company websites, X/LinkedIn links, and public commit/website emails without API rate-limit failures ($2.50/1k in Rust 128 MB).",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/cetus/github-stargazers-developer-leads-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "WB17dIfM6MJP2LzXJ",
+    "name": "Website SEO, AI-Search (GEO), Tech Stack & Security Auditor",
+    "description": "Bulk audit websites in one fast pass: Technical SEO (0-100), AI-Search / GEO readiness (JSON-LD, llms.txt, GPTBot/ClaudeBot), 60+ Tech Stack & Shopify intel, SSL & MX/SPF/DMARC, plus B2B sales triggers. Failed domains are never charged.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/tsfm/website-seo-geo-tech-auditor?fpr=hs6s8"
+  },
+  {
+    "id": "VL7X3bhUPi3K7zXjJ",
+    "name": "USPTO Patent Maintenance Fee Checker — Patent Status",
+    "description": "Automates USPTO patent maintenance fee lookup, payment windows, and status verification for US patent numbers and application numbers to prevent accidental patent abandonment.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/risimwell/uspto-patent-maintenance-fee-checker?fpr=hs6s8"
+  },
+  {
+    "id": "SOzsX8j7rlwlIx6ln",
+    "name": "NIST NVD CVSS Vulnerability Checker",
+    "description": "Query and fetch latest NIST NVD Common Vulnerabilities and Exposures (CVE) records, CVSS scores, vector strings, and patch references directly from the official NIST NVD API v2.0.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/risimwell/nist-nvd-cvss-vulnerability-checker?fpr=hs6s8"
+  },
+  {
+    "id": "PE0D9Qoyqoby7fKfD",
+    "name": "Shopify Store Scraper: Products, Discounts, Stock & Apps",
+    "description": "Fast Shopify product, pricing, discount %, variant stock & installed app/pixel scraper for any public Shopify store. Extracts full catalog + store intelligence at $0.80/1,000 products with zero browser overhead.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/tsfm/shopify-store-catalog-app-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "Kpa3Kncf56zgJuZ8r",
+    "name": "France B2B & Public Tenders MCP Server (BOAMP + SIRENE)",
+    "description": "Standby MCP Server exposing French BOAMP public tenders and official government company search (API Recherche Entreprises) with Pay-Per-Event billing.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/capable_coach/mcp-france-b2b-opendata?fpr=hs6s8"
+  },
+  {
+    "id": "JqZ4fbyebcBVwGndQ",
+    "name": "EUDAMED Medical Device Registry Scraper",
+    "description": "Extract medical device registrations, Basic UDI-DI codes, manufacturer information, compliance certificates, and risk classifications from the official EUDAMED EU database.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/risimwell/eudamed-medical-device-registry-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "I4h1nE9nVDhYVumok",
+    "name": "EU Tender Radar: Open + Early-Warning Tenders from TED",
+    "description": "Open EU public tenders and early-warning prior information notices from TED in one de-duplicated feed, one row per procedure. Filter by country, CPV, value, keyword and days to deadline; daily new-only alerts. Official EU open data. MCP-ready.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/zaphod-b/eu-tender-radar?fpr=hs6s8"
+  },
+  {
+    "id": "ES9h7iUB0DOlsOpOe",
+    "name": "Podcast Shows & RSS Episodes Intel API ($1.20/1K)",
+    "description": "Zero-browser, $0-proxy Podcast Shows & RSS Episodes API ($1.20/1K Gold, 256MB RAM) querying official Apple iTunes Podcast Search/Lookup APIs and parsing live RSS XML feeds for show metadata, audio URLs, durations, show notes & Podcasting 2.0 transcript URLs + Standby MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/studio001/podcast-rss-episodes-intel-api?fpr=hs6s8"
+  },
+  {
+    "id": "DFCizeDauRViMHwAv",
+    "name": "UK Tender Radar: Open + Early-Warning Public Tenders",
+    "description": "Open UK public tenders and early-warning notices (pipeline, market engagement, planned procurement) from Contracts Finder and Find a Tender in one de-duplicated feed. Filter by keyword, CPV, value, postcode and days to deadline; daily new-only alerts. Official open data (OGL). MCP-ready.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/zaphod-b/uk-tender-radar?fpr=hs6s8"
+  },
+  {
+    "id": "Btx9uMGL3PJlYNTKj",
+    "name": "App Store & Google Play Intel, Charts & Reviews (MCP)",
+    "description": "Pure-HTTP Apple App Store and Google Play intelligence at 256MB RAM. Search apps, track top charts, extract ratings and reviews via Batch API or Standby Streamable HTTP MCP Server.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/salmon_chaparral/mobile-app-store-intel?fpr=hs6s8"
+  },
+  {
+    "id": "BbocbM7zr5cYECCDg",
+    "name": "US Federal Contracts & Grants API (USAspending & Grants.gov)",
+    "description": "Zero-browser, $0-proxy US Federal Contracts & Grants Intelligence API (256MB RAM) unifying USAspending.gov federal awards & Grants.gov open funding opportunities with award amounts, agencies, recipients, NAICS/PSC, deadlines, deduplication & Standby REST /mcp.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/studio001/us-federal-contracts-grants-api?fpr=hs6s8"
+  },
+  {
+    "id": "ANeybu42KxJAGknCV",
+    "name": "Yahoo Finance Scraper: Stock Quotes & Price History API",
+    "description": "Yahoo Finance scraper and MCP tool: live stock quotes (price, change, day and 52-week range, volume) and daily, weekly or monthly price history (OHLC, adjusted close) for stocks, ETFs, indices, crypto and forex. Tickers or company names. Pay per quote and per price bar + start fee.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/plainrows/yahoo-finance-scraper?fpr=hs6s8"
+  },
+  {
+    "id": "9gIdr67JEnybfmmhV",
+    "name": "Travel MCP Server · Booking.com + Airbnb for AI Agents",
+    "description": "MCP server that gives your AI agent live travel data: Booking.com hotel search with prices and ratings, Airbnb listings and day-by-day availability. 3 simple tools, pay per tool call. No login, no API key.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/corent1robert/travel-mcp-server?fpr=hs6s8"
+  },
+  {
+    "id": "6aU9tBZlmdGTWcd5v",
+    "name": "Polymarket & Kalshi Live Odds API (MCP)",
+    "description": "Fast HTTP-only prediction markets API combining live odds, probabilities, 24h volume, liquidity, and spreads from Polymarket and Kalshi. Built for AI agents (MCP), quant researchers, and n8n/Make monitors.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/swiftpipe/prediction-markets-mcp?fpr=hs6s8"
+  },
+  {
+    "id": "6974aSU3bYjLPti3O",
+    "name": "SEC EDGAR Filings, XBRL Financials & Form 4 Insider Scraper",
+    "description": "Extract official SEC EDGAR filings (10-K, 10-Q, 8-K, Form 4, 13F) and normalized XBRL financials (Revenue, Net Income, Assets, Cash, Diluted EPS) for any US public company by ticker or CIK.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/tsfm/sec-edgar-filings-financials?fpr=hs6s8"
+  },
+  {
+    "id": "3xbkEd5Xq13ha1Wpx",
+    "name": "UK Visa Sponsor Checker: Licensed Sponsors Lookup & Monitor",
+    "description": "Check a list of company names against the UK Home Office register of licensed visa sponsors, with fuzzy matching and a confidence score. Filter by town, route or rating, or get sponsors added, removed or changed since your last run. Official GOV.UK data, OGL v3.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/vncntlabs/uk-visa-sponsors?fpr=hs6s8"
+  },
+  {
+    "id": "3B9y0WlRkHgyXc4BI",
+    "name": "Apple App Store Apps & Reviews Intel API ($1.50/1K)",
+    "description": "Zero-browser, $0-proxy Apple App Store API ($1.50/1K Gold, 256MB RAM) extracting iOS/macOS app search rankings, bundle/ID metadata, pricing, ratings, versions & live paginated customer reviews via official iTunes Search & RSS JSON APIs + Standby MCP.",
+    "rating": 0,
+    "rating_count": 0,
+    "url": "https://apify.com/studio001/apple-app-store-apps-reviews-api?fpr=hs6s8"
   }
 ]
