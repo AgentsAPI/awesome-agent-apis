@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/github/stars/AgentsAPI/awesome-agent-apis?style=social" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=AgentsAPI.awesome-agent-apis&title=Visitors" />
   <img src="https://img.shields.io/badge/Categories-17-blue?logo=adafruit" />
-  <img src="https://img.shields.io/badge/APIs-335370-blue?logo=chainguard" />
+  <img src="https://img.shields.io/badge/APIs-340237-blue?logo=chainguard" />
   <img src="https://img.shields.io/badge/Updated-today-00c853?logo=rubocop" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?logo=googlegemini" />
 </p>
@@ -60,20 +60,20 @@ With these APIs, your agents can:
 ## 📚 API Categories
 
 - 🤖 [Agents](agents-agent-apis) - 7,750 APIs
-- 🤖 [AI](ai-agent-apis) - 23,863 APIs
-- 🤖 [Automation](automation-agent-apis) - 60,215 APIs
-- 🤖 [Developer Tools](developer-tools-agent-apis) - 47,241 APIs
-- 🤖 [Ecommerce](ecommerce-agent-apis) - 27,785 APIs
+- 🤖 [AI](ai-agent-apis) - 24,094 APIs
+- 🤖 [Automation](automation-agent-apis) - 61,700 APIs
+- 🤖 [Developer Tools](developer-tools-agent-apis) - 48,366 APIs
+- 🤖 [Ecommerce](ecommerce-agent-apis) - 28,113 APIs
 - 🤖 [Integrations](integrations-agent-apis) - 4,627 APIs
 - 🤖 [Jobs](jobs-agent-apis) - 15,371 APIs
-- 🤖 [Lead Generation](lead-generation-agent-apis) - 56,791 APIs
+- 🤖 [Lead Generation](lead-generation-agent-apis) - 58,372 APIs
 - 🤖 [MCP Servers](mcp-servers-agent-apis) - 5,280 APIs
 - 🤖 [News](news-agent-apis) - 8,898 APIs
 - 🤖 [Open Source](open-source-agent-apis) - 1,817 APIs
 - 🤖 [Other](other-agent-apis) - 14,233 APIs
 - 🤖 [Real Estate](real-estate-agent-apis) - 9,629 APIs
 - 🤖 [SEO Tools](seo-tools-agent-apis) - 12,297 APIs
-- 🤖 [Social Media](social-media-agent-apis) - 25,529 APIs
+- 🤖 [Social Media](social-media-agent-apis) - 25,646 APIs
 - 🤖 [Travel](travel-agent-apis) - 5,984 APIs
 - 🤖 [Videos](videos-agent-apis) - 8,060 APIs
 
@@ -116,7 +116,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 AI
-📦 **23,863 APIs in this category** • [View all →](ai-agent-apis)
+📦 **24,094 APIs in this category** • [View all →](ai-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -149,7 +149,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Automation
-📦 **60,215 APIs in this category** • [View all →](automation-agent-apis)
+📦 **61,700 APIs in this category** • [View all →](automation-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -182,7 +182,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Developer Tools
-📦 **47,241 APIs in this category** • [View all →](developer-tools-agent-apis)
+📦 **48,366 APIs in this category** • [View all →](developer-tools-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -215,7 +215,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Ecommerce
-📦 **27,785 APIs in this category** • [View all →](ecommerce-agent-apis)
+📦 **28,113 APIs in this category** • [View all →](ecommerce-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -314,7 +314,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Lead Generation
-📦 **56,791 APIs in this category** • [View all →](lead-generation-agent-apis)
+📦 **58,372 APIs in this category** • [View all →](lead-generation-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
@@ -330,8 +330,8 @@ With these APIs, your agents can:
 | [LinkedIn Profile Scraper + Email ✅ No Cookies](https://apify.com/harvestapi/linkedin-profile-scraper?fpr=hs6s8) | ⭐️ 4.69 (93) | Extract detailed information from LinkedIn profiles in bulk, including complete work experience, education history, skills and more. No cookies or account required. |
 | [🏯 Tweet Scraper V2 - X / Twitter Scraper](https://apify.com/apidojo/tweet-scraper?fpr=hs6s8) | ⭐️ 3.83 (194) | Lightning-fast search, URL, list, and profile scraping, with customizable filters. At $0.40 per 1000 tweets, and 30-80 tweets per second, it is ideal for researchers, entrepreneurs, and businesses! Get comprehensive insights from Twitter (X) now! |
 | [Skip Trace](https://apify.com/one-api/skip-trace?fpr=hs6s8) | ⭐️ 4.38 (106) | Locate hard-to-find individuals with our powerful skip trace/tracing API. TruePeopleSearch, Fastpeoplesearch, Lead Finder, Truthfinder, Spokeo, BeenVerified, PeopleFinders. Please leave 5 stars ⭐️ if found useful. If you do not receive any results, please contact: 📬 support@realtyapi.io |
-| [LinkedIn Profile Search Scraper No Cookies ✅ Find all people 📧](https://apify.com/harvestapi/linkedin-profile-search?fpr=hs6s8) | ⭐️ 4.39 (102) | Search for LinkedIn profiles with filters and extract detailed profile information, including work experience, education history, location, and more. No cookies or account required. |
 | [✨Leads Finder - $1.5/1k leads with Emails Apollo Alternative](https://apify.com/code_crafter/leads-finder?fpr=hs6s8) | ⭐️ 3.32 (538) | ✅ Affordable alternative to ZoomInfo, Lusha & Apollo. ✅ Get Business email, 📞Mobile Number, Personal email, LinkedIn profiles, company details etc.. |
+| [LinkedIn Profile Search Scraper No Cookies ✅ Find all people 📧](https://apify.com/harvestapi/linkedin-profile-search?fpr=hs6s8) | ⭐️ 4.39 (102) | Search for LinkedIn profiles with filters and extract detailed profile information, including work experience, education history, location, and more. No cookies or account required. |
 | [Google Maps Scraper $1.5/1k places 📍 with emails 📧](https://apify.com/microworlds/crawler-google-places?fpr=hs6s8) | ⭐️ 4.25 (113) | Extract data from thousands of Google Maps locations and businesses, including reviews, reviewer details, images, contact info, including full name, email, and job title, opening hours, prices & more. Export data, run via API, schedule and monitor runs, or integrate with other tools. |
 | [Leads Scraper ✅ $1/1k with EMAILS ✅ Apollo LinkedIn Profile](https://apify.com/peakydev/leads-scraper-ppe?fpr=hs6s8) | ⭐️ 3.9 (150) | ✅ - Cheap ways to Extract leads with verified ☎️ Mobile ✅ Work & Personal Emails. Similar to Apollo, ZoomInfo, Lusha, LinkedIn Google Maps |
 | [Profile Posts Scraper for LinkedIn No Cookies](https://apify.com/apimaestro/linkedin-profile-posts?fpr=hs6s8) | ⭐️ 4.84 (65) | Scrape LinkedIn posts data for a given LinkedIn profile including post content, reactions, comments count, and media attachments |
@@ -342,7 +342,7 @@ With these APIs, your agents can:
 | [🔥 LinkedIn Jobs Scraper](https://apify.com/bebity/linkedin-jobs-scraper?fpr=hs6s8) | ⭐️ 4.37 (73) | ℹ️ Designed for both personal and professional use, simply enter your desired job title and location to receive a tailored list of job opportunities. Try it today! |
 | [Facebook Pages Scraper](https://apify.com/apify/facebook-pages-scraper?fpr=hs6s8) | ⭐️ 4.69 (56) | Extract basic data from multiple Facebook Pages or Profiles. Extract Facebook page details, website, email, address, messenger, likes, followers, rating, ad running status, and other public data. Export scraped data, schedule scraper via API, integrate with other tools or AI workflows. |
 | [LinkedIn Profile Posts Scraper (No Cookies)⚡$2 per 1k](https://apify.com/harvestapi/linkedin-profile-posts?fpr=hs6s8) | ⭐️ 4.59 (57) | Extract posts from LinkedIn profiles, including content, media, engagement, reactions, comments, and more. No cookies or account required. |
-| [Linkedin Post Search Scraper (No Cookies)](https://apify.com/harvestapi/linkedin-post-search?fpr=hs6s8) | ⭐️ 4.68 (54) | Search LinkedIn Posts with advanced filters by target profiles or companies. No cookies or account required. |
+| [🟢 Leads Finder -$1/1k leads like apollo, linkedIn](https://apify.com/olympus/b2b-leads-finder?fpr=hs6s8) | ⭐️ 4.02 (79) | ✅ Extract premium leads from your favorite b2b platform ✅ Work & Personal Emails ✅ 📞 Phone |
 
 ---
 
@@ -545,7 +545,7 @@ With these APIs, your agents can:
 ---
 
 ### 🤖 Social Media
-📦 **25,529 APIs in this category** • [View all →](social-media-agent-apis)
+📦 **25,646 APIs in this category** • [View all →](social-media-agent-apis)
 
 | API | Rating | Description |
 |-----|--------|-------------|
